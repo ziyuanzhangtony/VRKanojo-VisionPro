@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3dd46531893515619526290236503881, type: 3}
+  m_Name: navi_event
+  m_EditorClassIdentifier:
+  list:
+  - list:
+    - 管理番号
+    - 内容
+    - アセットバンドル
+    - ファイル
+  - list:
+    - 0
+    - オープニング
+    - adv/00.unity3d
+    - navi_00
+  - list:
+    - 1
+    - 自室説明
+    - adv/00.unity3d
+    - navi_01
+  - list:
+    - 2
+    - 注意
+    - adv/00.unity3d
+    - navi_02
+  - list:
+    - 3
+    - キャラ選択
+    - adv/00.unity3d
+    - navi_03
+  - list:
+    - 4
+    - H開始前
+    - adv/00.unity3d
+    - navi_04
+  - list:
+    - 5
+    - チュートリアル終了
+    - adv/00.unity3d
+    - navi_05
+  - list:
+    - 6
+    - 実績説明
+    - adv/00.unity3d
+    - navi_06
+  - list:
+    - 7
+    - H前イベント1回目
+    - adv/00.unity3d
+    - navi_07
+  - list:
+    - 8
+    - H前イベント2回目
+    - adv/00.unity3d
+    - navi_08
+  - list:
+    - 9
+    - H前イベント3回目
+    - adv/00.unity3d
+    - navi_09

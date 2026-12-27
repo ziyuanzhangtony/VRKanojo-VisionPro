@@ -1,0 +1,2978 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3dd46531893515619526290236503881, type: 3}
+  m_Name: vk_adv_00_000_06_01
+  m_EditorClassIdentifier:
+  list:
+  - list:
+    - '@tag'
+    - シナリオ ゴキブリ出現
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@vk init'
+    - cf_J_Hand_Ring01_R,cf_J_Root,cf_J_Hand_s_R,cf_J_Hand_s_L,cf_J_Hand_Index01_R,cf_J_LegUp00_L,cf_J_Hand_Thumb03_R,cf_J_Head,cf_J_Hand_Middle01_R,props
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@cam pos'
+    - Pos=0.569,1.22,-1.3
+    - Rot=0,0,0
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set pos'
+    - Pos=0,0.018,0
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set skirt cloth'
+    - Reset=true
+    - External=0,0,0
+    - Random=0,0,0
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@env'
+    - sound/data/env.unity3d
+    - env_release
+    - fade=0.0
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set facial expression'
+    - 首=3
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - ///@set anime
+    - vk_00_043_00
+    - Cross=1
+    - Loop=true
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - ///水飲み中＿ループ
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@init item anime'
+    - init
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_tray_00_001_10
+    - im_tray_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_book_00_000_11
+    - im_book_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_glassF_00_039_00
+    - im_glassF_hand
+    - female
+    - cf_J_Hand_Middle01_R
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@play item anime'
+    - play
+    - anim=vk_00_043_00
+    - Cross=1
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - vk_00_043_00
+    - FaceAnimeName=vk_face_00_043_00
+    - loop=true
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 0.5
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set skirt cloth'
+    - Cloth=true
+    - External=0,0,0
+    - Random=0,0,0
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 0.5
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@fade in'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - ///@set anime
+    - vk_00_041_00
+    - Cross=1
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - ///②水飲み＿分岐机の下選択ゴキブリ
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@init item anime'
+    - init
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_tray_00_001_10
+    - im_tray_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_book_00_000_11
+    - im_book_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_glassF_00_041_00
+    - im_glassF_hand
+    - female
+    - cf_J_Hand_Middle01_R
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_glassF_00_041_11
+    - im_glassF_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_bug_00_041_11
+    - im_bug_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@play item anime'
+    - play
+    - anim=vk_00_041_00
+    - Cross=1
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 0.56
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_012_00
+    - delay=0
+    - Target=00_02
+  - list:
+    - 人体音
+    - SEPosition=chaF00
+    - 
+    - 
+    - 
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_012_01
+    - delay=0
+    - Target=00_02
+  - list:
+    - 椅子音
+    - SEPosition=00_02
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_012_02
+    - delay=0
+    - Target=00_02
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 0.54
+    - 
+    - 
+  - list:
+    - '@voice'
+    - vk_00_041_01
+    - FaceAnimeName=vk_face_00_041_01
+  - list:
+    - '@voice add'
+    - 2
+    - どうして机の下を見ているの・・・
+    - Why are you looking under the desk?
+    - 5
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 8
+    - キャー！虫！嫌！無理無理虫無理！
+    - Agh! A bug! No way, no way! No bugs!
+    - 3
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 12
+    - こっち来ないで！だめ―！嫌だ！
+    - No, don't come this way! Please!
+    - 6
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 19
+    - お願い何とかしてお願い！
+    - Please, do something, PLEASE!
+    - 5
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 1
+    - 
+    - 
+  - list:
+    - '@set skirt cloth'
+    - Cloth=true
+    - External=0,-20,5
+    - Random=0,0,0
+  - list:
+    - '@wait'
+    - 6
+    - 
+    - 
+  - list:
+    - '@set skirt cloth'
+    - Cloth=true
+    - External=-10,-15,7.5
+    - Random=0,0,0
+  - list:
+    - ※se ゴキブリ這いずり音　未設定ダミー
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - ///@se
+    - sound/data/se.unity3d
+    - se00_012_03
+    - delay=0
+    - Target=00_02
+  - list:
+    - ///虫音
+    - SEPosition=00_02
+  - list:
+    - '@wait'
+    - 0.5
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@change cloth mate'
+    - mat/chara_00.unity3d
+    - cf_m_top_01_01
+    - S_CTOP_T_DEF
+    - O_top00_a
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 3
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set skirt cloth'
+    - Reset=true
+    - External=0,0,0
+    - Random=0,0,0
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 4.5
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set skirt cloth'
+    - Cloth=true
+    - External=0,1,10
+    - Random=0,0,0
+  - list:
+    - '@wait'
+    - 7.45
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice end'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - ///@set anime
+    - vk_00_047_00
+    - Cross=1
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - ///ゴキブリ＿確認待ちループ
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set skirt cloth'
+    - Cloth=true
+    - External=0,1,10
+    - Random=0,0,0
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@init item anime'
+    - init
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_tray_00_001_10
+    - im_tray_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_book_00_000_11
+    - im_book_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_glassF_00_000_12
+    - im_glassF_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_bug_00_047_00
+    - im_bug_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@play item anime'
+    - play
+    - anim=vk_00_047_00
+    - Cross=1
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - vk_00_047_00
+    - FaceAnimeName=vk_face_00_047_00
+    - loop=true
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 1.7
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@look select'
+    - lookSelect005_00
+    - Pos=0.732,0.324,-0.81
+    - Rot=-66.12,180,0
+    - Scale=1,1,1
+    - jump2=lookSelect005_01
+    - Pos2=-0.642,0.204,-0.908
+    - Rot2=0,88.76,0
+    - setscale2=1,1,1
+    - jump3=lookSelect005_02
+    - Pos3=-0.712,0.642,0.54
+    - Rot3=0,152.6,0
+    - setscale3=1,1,1
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+  - list:
+    - '@tag'
+    - lookSelect005_01
+  - list:
+    - '@tag'
+    - lookSelect005_02
+  - list:
+    - ///@set anime
+    - vk_00_049_00
+    - Cross=1
+  - list:
+    - ///ゴキブリ＿確認願い
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set skirt cloth'
+    - Cloth=true
+    - External=0,1,10
+    - Random=0,0,0
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@init item anime'
+    - init
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_tray_00_001_10
+    - im_tray_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_book_00_000_11
+    - im_book_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_glassF_00_000_12
+    - im_glassF_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_bug_00_049_00
+    - im_bug_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@play item anime'
+    - play
+    - anim=vk_00_049_00
+    - Cross=1
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 0.84
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - vk_00_049_00
+    - FaceAnimeName=vk_face_00_049_00
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 0
+    - お願いします、何とかしてください
+    - Please, do something.
+    - 5
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 1
+  - list:
+    - 椅子座り音
+    - SEPosition=00_02
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_002_01
+    - delay=0
+    - Target=00_02
+  - list:
+    - '@wait'
+    - 2
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 椅子音
+    - SEPosition=00_02
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_002_02
+    - delay=0
+    - Target=00_02
+  - list:
+    - '@wait'
+    - 3.5
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice end'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - ///@set anime
+    - vk_00_047_00
+    - Cross=1
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - ///ゴキブリ＿確認待ちループ
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set skirt cloth'
+    - Cloth=true
+    - External=0,1,10
+    - Random=0,0,0
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@init item anime'
+    - init
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_tray_00_001_10
+    - im_tray_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_book_00_000_11
+    - im_book_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_glassF_00_000_12
+    - im_glassF_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_bug_00_047_00
+    - im_bug_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@play item anime'
+    - play
+    - anim=vk_00_047_00
+    - Cross=1
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - vk_00_047_00
+    - FaceAnimeName=vk_face_00_047_00
+    - loop=true
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 1
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@look select'
+    - lookSelect005_03
+    - Pos=0.732,0.324,-0.81
+    - Rot=-66.12,180,0
+    - Scale=1,1,1
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+  - list:
+    - 
+  - list:
+    - '@tag'
+    - lookSelect005_00
+  - list:
+    - '@tag'
+    - lookSelect005_03
+  - list:
+    - ///@set anime
+    - vk_00_047_00
+    - Cross=1
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - ///ゴキブリ＿確認待ちループ
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set skirt cloth'
+    - Cloth=true
+    - External=0,1,10
+    - Random=0,0,0
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@init item anime'
+    - init
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_tray_00_001_10
+    - im_tray_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_book_00_000_11
+    - im_book_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_glassF_00_000_12
+    - im_glassF_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_bug_00_047_00
+    - im_bug_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@play item anime'
+    - play
+    - anim=vk_00_047_00
+    - Cross=1
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - vk_00_002_00
+    - FaceAnimeName=vk_face_00_002_00
+    - loop=true
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 2
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+  - list:
+    - ///@set anime
+    - vk_00_048_00
+    - Cross=1
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - ///ゴキブリ＿退散
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set skirt cloth'
+    - Cloth=true
+    - External=0,1,10
+    - Random=0,0,0
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - ※　目線を一度下を見てから上げたい
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@init item anime'
+    - init
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_tray_00_001_10
+    - im_tray_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_glassF_00_000_12
+    - im_glassF_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_bug_00_048_11
+    - im_bug_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@play item anime'
+    - play
+    - anim=vk_00_048_00
+    - Cross=1
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 1.5
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 椅子きしみ音
+    - SEPosition=00_02
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_002_00
+    - delay=0
+    - Target=00_02
+  - list:
+    - '@wait'
+    - 1
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - vk_00_048_10
+    - FaceAnimeName=vk_face_00_048_00
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 0
+    - もうどこか行ったみたいですね
+    - It looks like it ran away...
+    - 3
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 3.5
+    - 追い払ってくれてありがとうございます
+    - Thank you for chasing it away.
+    - 4
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 8
+    - もう出てきませんように・・・もう本当に怖かったです
+    - I hope it doesn't come back. I was really scared.
+    - 8
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 18.5
+    - 見ちゃだめ！びしょ濡れだよ着替えなきゃ
+    - Don't look! I'm soaked, I have to change!
+    - 7
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 28
+    - 着替えたいので、あっち向いてください
+    - I want to change clothes, so turn that way.
+    - 5
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 1
+    - 
+    - 
+  - list:
+    - '@set skirt cloth'
+    - Reset=true
+    - External=0,0,0
+    - Random=0,0,0
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 3.5
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 椅子きしみ音
+    - SEPosition=00_02
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_002_02
+    - delay=0
+    - Target=00_02
+    - 
+  - list:
+    - '@wait'
+    - 1
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 椅子音
+    - SEPosition=00_02
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_002_01
+    - delay=0
+    - Target=00_02
+    - 
+  - list:
+    - '@wait'
+    - 3
+  - list:
+    - 椅子下りる音
+    - SEPosition=00_02
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_002_00
+    - delay=0
+    - Target=00_02
+  - list:
+    - '@wait'
+    - 24.5
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice end'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@jump'
+    - lookSelect004_end
+  - list:
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+  - list:
+    - '@tag'
+    - lookSelect004_end
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set anime'
+    - vk_00_050_00
+    - Cross=1
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 着替え見ない＿行動待ちループ
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@init item anime'
+    - init
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_tray_00_001_10
+    - im_tray_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_book_00_000_11
+    - im_book_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_glassF_00_000_12
+    - im_glassF_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@play item anime'
+    - play
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - vk_00_050_00
+    - FaceAnimeName=vk_face_00_050_00
+    - loop=true
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 0.5
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - ※　※首ふり判定で見てない確認したい
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@select'
+    - 4
+    - 「あっち向いてください！」
+    - '"Please turn that way!"'
+    - Pos=-250,0,0
+    - Rot=0,0,0
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@tag'
+    - No_4
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set anime'
+    - vk_00_052_00
+    - Cross=1
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - むこうを向いて願い
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@init item anime'
+    - init
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_tray_00_001_10
+    - im_tray_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_book_00_000_11
+    - im_book_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_glassF_00_000_12
+    - im_glassF_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@play item anime'
+    - play
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 3.5
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - vk_00_052_00
+    - FaceAnimeName=vk_face_00_052_00
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 0
+    - 少しの間でいいのであっち向いて、お願いします
+    - Just for a minute... Look that way... Please?
+    - 6
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 8
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice end'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@jump'
+    - End_10
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+  - list:
+    - '@tag'
+    - Yes_4
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@tag'
+    - End_10
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set anime'
+    - vk_00_050_00
+    - Cross=1
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 着替え見ない＿行動待ちループ
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@init item anime'
+    - init
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_tray_00_001_10
+    - im_tray_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_book_00_000_11
+    - im_book_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_glassF_00_000_12
+    - im_glassF_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@play item anime'
+    - play
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - vk_00_050_00
+    - FaceAnimeName=vk_face_00_050_00
+    - loop=true
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 1
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - ※首ふり判定で見てない確認したい
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@look select'
+    - lookSelect006_00
+    - Pos=2.596,1.324,0.671
+    - Rot=0,-139.3,0
+    - Scale=1,1,1
+    - 
+    - 
+    - 
+  - list:
+    - 
+  - list:
+    - 
+  - list:
+    - '@tag'
+    - lookSelect006_00
+  - list:
+    - '@set anime'
+    - vk_00_051_01
+    - Cross=1
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 脱衣
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - ※　脱衣シーンをフェードで演出しているが他に方法が無いか？
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@init item anime'
+    - init
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_tray_00_001_10
+    - im_tray_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_book_00_000_11
+    - im_book_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_glassF_00_000_12
+    - im_glassF_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@play item anime'
+    - play
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 1.2
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - vk_00_051_10
+    - FaceAnimeName=vk_face_00_051_00
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 1
+    - ごそ、ごそ（服を脱いでいる音）
+    - '*Rustle, rustle*'
+    - 10
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 19
+    - あれ、外れない・・・
+    - Huh? It won't come off...
+    - 4
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 27
+    - お願い、ここに来てホック外してください
+    - Um, could you help me unhook this?
+    - 6
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 1
+  - list:
+    - ブラウス脱ぎ音
+    - SEPosition=00_10
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_013_00
+    - delay=0
+    - Target=00_10
+  - list:
+    - スカート脱ぎ音
+    - SEPosition=00_10
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_013_01
+    - delay=0
+    - Target=00_10
+  - list:
+    - '@wait'
+    - 3
+  - list:
+    - '@fade out'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - ※　フェードアウト後、上着とスカートを脱いだ下着姿にしたい
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@cloth state'
+    - 0
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 9
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set anime'
+    - vk_00_051_02
+    - Cross=1
+  - list:
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@fade in'
+  - list:
+    - '@wait'
+    - 1
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_013_02
+    - delay=0
+    - 
+  - list:
+    - '@wait'
+    - 18
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice end'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set anime'
+    - vk_00_053_00
+    - Cross=1
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - ホック外し＿接近待ちループ
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@init item anime'
+    - init
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_tray_00_001_10
+    - im_tray_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_book_00_000_11
+    - im_book_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_glassF_00_000_12
+    - im_glassF_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@play item anime'
+    - play
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - vk_00_053_00
+    - FaceAnimeName=vk_face_00_053_00
+    - loop=true
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 1
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@look select'
+    - lookSelect007_00
+    - Pos=0.34,1.151,-0.407
+    - Rot=0,180,0
+    - Scale=1,1,1
+    - jump2=lookSelect007_01
+    - Pos2=2.104,0.713,-0.096
+    - Rot2=0,232.3,0
+    - setscale2=1,1,1
+    - jump3=lookSelect007_02
+    - Pos3=-1.723,0.944,0.603
+    - Rot3=0,130,0
+    - setscale3=1,1,1
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@tag'
+    - lookSelect007_01
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@tag'
+    - lookSelect007_02
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set anime'
+    - vk_00_054_00
+    - Cross=1
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - ホック外し＿近寄り願い
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@init item anime'
+    - init
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_tray_00_001_10
+    - im_tray_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_book_00_000_11
+    - im_book_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_glassF_00_000_12
+    - im_glassF_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@play item anime'
+    - play
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 4
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - vk_00_054_00
+    - FaceAnimeName=vk_face_01_054_00
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 0
+    - あの、近くに来て・・・
+    - Come closer...
+    - 5
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 8
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice end'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set anime'
+    - vk_00_053_00
+    - Cross=1
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - ホック外し＿接近待ちループ
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@init item anime'
+    - init
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_tray_00_001_10
+    - im_tray_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_book_00_000_11
+    - im_book_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_glassF_00_000_12
+    - im_glassF_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@play item anime'
+    - play
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - vk_00_053_00
+    - FaceAnimeName=vk_face_00_053_00
+    - loop=true
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 1
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@look select'
+    - lookSelect008_00
+    - Pos=0.34,1.151,-0.407
+    - Rot=0,180,0
+    - Scale=1,1,1
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@tag'
+    - lookSelect007_00
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@tag'
+    - lookSelect008_00
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 背中に移動
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@fade out'
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@cam pos'
+    - Pos=0.298,1.329,-0.793
+    - Rot=0,0,0
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 1
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@fade in'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set anime'
+    - vk_00_055_00
+    - Cross=1
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - ホック外して
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@init item anime'
+    - init
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_tray_00_001_10
+    - im_tray_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_book_00_000_11
+    - im_book_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_glassF_00_000_12
+    - im_glassF_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@play item anime'
+    - play
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 3.5
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - vk_00_055_00
+    - FaceAnimeName=vk_face_00_055_00
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 0
+    - はい、ここです、わかりますか？
+    - Yeah, it's right here. Can you feel it?
+    - 6
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 5.5
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice end'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set anime'
+    - vk_00_056_00
+    - Cross=1
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 外し待ち待機ループ
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@init item anime'
+    - init
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_tray_00_001_10
+    - im_tray_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_book_00_000_11
+    - im_book_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_glassF_00_000_12
+    - im_glassF_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@play item anime'
+    - play
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - vk_00_056_00
+    - FaceAnimeName=vk_face_00_056_00
+    - loop=true
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 2.5
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - ホック外しお触りシーン
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@scene change'
+    - Interactive
+    - command/00.unity3d
+    - vk_interactive_00_000
+    - 06
+    - command/00.unity3d
+    - vk_adv_00_000
+    - 07

@@ -1,0 +1,286 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: sakura_m_body_bace
+  m_Shader: {fileID: 4800000, guid: 99333924861726843a9705a6f08aa0d0, type: 3}
+  m_ShaderKeywords: _BUMPMODE_PARALLAX _DETAIL_ON
+  m_LightmapFlags: 1
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  m_SavedProperties:
+    serializedVersion: 2
+    m_TexEnvs:
+    - first:
+        name: _BumpMap
+      second:
+        m_Texture: {fileID: 2800000, guid: 631ce9db0b8398f49a43fc950a397845, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _DecalTex
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _DetailAlbedoMap
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 200, y: 200}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _DetailMask
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _DetailMaterialMap
+      second:
+        m_Texture: {fileID: 2800000, guid: 68d583bfdc5970a4f9578a1137304106, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _DetailNormalMap
+      second:
+        m_Texture: {fileID: 2800000, guid: 1e4edbd9c628c7c42a03bc123d66f104, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _DissolveTex
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _EmissionMap
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _IncandescenceMap
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _MainTex
+      second:
+        m_Texture: {fileID: 2800000, guid: 4c4fce9cbfc7fba48ad83e91342e76ea, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _RimTex
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _SpecTex
+      second:
+        m_Texture: {fileID: 2800000, guid: 36b59b5c7ea386f4d9a5722c409f99fa, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _SssBrdfTex
+      second:
+        m_Texture: {fileID: 2800000, guid: b5d51f692f6590d4888d3f53180198c1, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _TeamColorMaskMap
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+    - first:
+        name: _BaseColorVertexTint
+      second: 0
+    - first:
+        name: _BumpScale
+      second: 1
+    - first:
+        name: _Decal
+      second: 0
+    - first:
+        name: _DecalAlphaVertexTint
+      second: 0.339
+    - first:
+        name: _DecalSpecularity
+      second: 1
+    - first:
+        name: _DecalTexUV
+      second: 0
+    - first:
+        name: _DecalWeight
+      second: 0
+    - first:
+        name: _DetailAlbedoMapUV
+      second: 0
+    - first:
+        name: _DetailFalloff
+      second: 0.01
+    - first:
+        name: _DetailMode
+      second: 0
+    - first:
+        name: _DetailNormalMapScale
+      second: 0.33
+    - first:
+        name: _DetailOcclusion
+      second: 0.438
+    - first:
+        name: _DetailT
+      second: 1
+    - first:
+        name: _DetailWeight
+      second: 1
+    - first:
+        name: _Dissolve
+      second: 0
+    - first:
+        name: _DissolveCutoff
+      second: 0
+    - first:
+        name: _DissolveEdgeWidth
+      second: 0.01
+    - first:
+        name: _DissolveGlowWeight
+      second: 1
+    - first:
+        name: _DissolveTexUV
+      second: 0
+    - first:
+        name: _Emission
+      second: 0
+    - first:
+        name: _EmissionWeight
+      second: 1
+    - first:
+        name: _IncandescenceMapUV
+      second: 0
+    - first:
+        name: _Lightmapping
+      second: 1
+    - first:
+        name: _MainPhysicalProperties
+      second: 0
+    - first:
+        name: _MainTexUV
+      second: 0
+    - first:
+        name: _MainTextures
+      second: 0
+    - first:
+        name: _Metal
+      second: 0
+    - first:
+        name: _Occlusion
+      second: 1
+    - first:
+        name: _Rim
+      second: 0
+    - first:
+        name: _RimBias
+      second: 0
+    - first:
+        name: _RimPower
+      second: 4
+    - first:
+        name: _RimTexUV
+      second: 0
+    - first:
+        name: _RimWeight
+      second: 1
+    - first:
+        name: _Roughness
+      second: 0.438
+    - first:
+        name: _SkinScatteringProperties
+      second: 0
+    - first:
+        name: _Specularity
+      second: 1
+    - first:
+        name: _SssBumpBlur
+      second: 0.7
+    - first:
+        name: _SssMaskCutoff
+      second: 0.33
+    - first:
+        name: _SssScale
+      second: 1
+    - first:
+        name: _TeamColor
+      second: 0
+    - first:
+        name: _TeamColorMasksAsTint
+      second: 0
+    - first:
+        name: _TransDistortion
+      second: 1
+    - first:
+        name: _TransPower
+      second: 1
+    - first:
+        name: _TransWeight
+      second: 1
+    - first:
+        name: _TransmissionProperties
+      second: 0
+    m_Colors:
+    - first:
+        name: _Color
+      second: {r: 1, g: 1, b: 1, a: 1}
+    - first:
+        name: _DecalColor
+      second: {r: 1, g: 1, b: 1, a: 0}
+    - first:
+        name: _DetailAlbedoMapVelocity
+      second: {r: 0, g: 0, b: 0, a: 0}
+    - first:
+        name: _DissolveGlowColor
+      second: {r: 1, g: 1, b: 1, a: 1}
+    - first:
+        name: _EmissionColor
+      second: {r: 0, g: 0, b: 0, a: 1}
+    - first:
+        name: _IncandescenceMapVelocity
+      second: {r: 0, g: 0, b: 0, a: 0}
+    - first:
+        name: _MainTexVelocity
+      second: {r: 0, g: 0, b: 0, a: 0}
+    - first:
+        name: _RimColor
+      second: {r: 1, g: 1, b: 1, a: 1}
+    - first:
+        name: _RimTexVelocity
+      second: {r: 0, g: 0, b: 0, a: 0}
+    - first:
+        name: _SssColorBleedAoWeights
+      second: {r: 0.4, g: 0.15, b: 0.13, a: 0}
+    - first:
+        name: _SssTransmissionAbsorption
+      second: {r: -8, g: -40, b: -64, a: 0}
+    - first:
+        name: _TeamColor0
+      second: {r: 1, g: 1, b: 1, a: 1}
+    - first:
+        name: _TeamColor1
+      second: {r: 1, g: 1, b: 1, a: 1}
+    - first:
+        name: _TeamColor2
+      second: {r: 1, g: 1, b: 1, a: 1}
+    - first:
+        name: _TeamColor3
+      second: {r: 1, g: 1, b: 1, a: 1}
+    - first:
+        name: _TeamColorMasks
+      second: {r: 1, g: 1, b: 1, a: 0}

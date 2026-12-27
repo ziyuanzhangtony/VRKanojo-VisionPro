@@ -1,0 +1,345 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3dd46531893515619526290236503881, type: 3}
+  m_Name: vk_adv_00_001_02_01
+  m_EditorClassIdentifier:
+  list:
+  - list:
+    - '@tag'
+    - 追加シナリオ　洗い中バットエンド
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@vk init'
+    - cf_J_Hand_Ring01
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@cam pos'
+    - Pos=0.418,1.1,0.606
+    - Rot=0,180,0
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set pos'
+    - Pos=0.082,0,0.137
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set skirt cloth'
+    - Reset=true
+    - External=0,0,0
+    - Random=0,0,0
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set anime'
+    - vk_01_001_00_start
+    - Cross=0
+    - Loop=true
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 1
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set skirt cloth'
+    - Cloth=true
+    - External=0,0,0
+    - Random=0,0,0
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@env'
+    - sound/data/env.unity3d
+    - env_bathroom
+    - fade=0.0
+  - list:
+    - '@DynamicBonePtn'
+    - BreastL
+    - 1
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@DynamicBonePtn'
+    - BreastR
+    - 1
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@load map'
+    - 3
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@cloth state'
+    - 3
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 0.5
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - さよなら
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set anime'
+    - vk_01_010_12
+    - Cross=0
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 1
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@fade in'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 0.5
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - h_i_01_010_12_00
+    - FaceAnimeName=vk_face_01_010_12_00
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 0
+    - 洗うの手伝わないで、いじわるするからもう出る！・・・じゃあね
+    - Do not help me wash, I will go away so I will already be out! ···See ya
+    - 6
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 4.3
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@fade out'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice end'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - //タイトルへ戻る
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@scene change'
+    - Title
+    - Command/00.unity3d
+    - vk_interactive_00_000
+    - 00
+    - Command/00.unity3d
+    - vk_adv_00_000
+    - 00
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list: []
+  - list: []
+  - list: []
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 

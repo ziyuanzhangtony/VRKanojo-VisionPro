@@ -1,0 +1,1416 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3dd46531893515619526290236503881, type: 3}
+  m_Name: MainTutorial_00
+  m_EditorClassIdentifier:
+  list:
+  - list:
+    - '@tag'
+    - シナリオ　はじめ
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@main tutorial init'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@cam pos'
+    - Pos=0.569,1.22,-1.3
+    - Rot=0,0,0
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 1
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@env'
+    - sound/data/env.unity3d
+    - env_release
+    - fade=0.0
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@fade in'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@event'
+    - 最初
+    - MainTutorial00_0000
+    - Here is a simple operation explanation.
+    - NextTimer=3
+    - TimerPos=0,-144,-114
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@event'
+    - 01
+    - MainTutorial00_0001
+    - First of all, the gaze icon is explained.
+    - NextTimer=4
+    - TimerPos=0,-144,-114
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@look select'
+    - lookSelect000_end
+    - Pos=-1.728,1.129,0.598
+    - Rot=0,133,0
+    - Scale=1,1,1
+    - ForceNext=true
+    - 
+    - 
+  - list:
+    - '@event'
+    - 02
+    - MainTutorial00_0002
+    - "If this sounds when the game is playing,\nIcons are displayed in the room."
+    - NextTimer=4
+    - TimerPos=0,-144,-114
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@event'
+    - 03
+    - MainTutorial00_0003
+    - "Find an icon,\nLet's turn your head to come in the center of the screen."
+    - StopTimer=4
+    - TimerPos=0,-144,-114
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@tag'
+    - lookSelect000_end
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@fade out'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@cam pos'
+    - Pos=-2.263,1.375,-1.086
+    - Rot=0,0,0
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 1
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@event'
+    - 04
+    - MainTutorial00_0004
+    - Good job!
+    - NextTimer=0
+    - TimerPos=0,-144,-114
+    - 
+    - 
+  - list:
+    - '@fade in'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@event'
+    - 04_02
+    - MainTutorial00_0004
+    - Good job!
+    - NextTimer=3
+    - TimerPos=0,-144,-114
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@event'
+    - 05
+    - MainTutorial00_0005
+    - "Since there are cases where more than one will come out at the same time\nPlease look carefully."
+    - NextTimer=4
+    - TimerPos=0,-144,-114
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@event'
+    - 06
+    - MainTutorial00_0006
+    - Next is YES, NO selection.
+    - NextTimer=3
+    - TimerPos=0,-144,-114
+    - 
+    - 
+  - list: []
+  - list: []
+  - list: []
+  - list: []
+  - list:
+    - '@select'
+    - 1
+    - 「元の位置に戻りますか？」
+    - '"Do you want to return to the original position?"'
+    - Pos=0,-352,-114
+    - Rot=0,0,0
+    - ForceNext=true
+    - 
+  - list: []
+  - list: []
+  - list:
+    - '@event'
+    - 07
+    - MainTutorial00_0007
+    - "When this icon appears\nIn case of YES, put the neck vertically."
+    - NextTimer=4
+    - TimerPos=0,-144,-114
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@event'
+    - 08
+    - MainTutorial00_0008
+    - In case of NO, let's head the neck sideways.
+    - NextTimer=4
+    - TimerPos=0,-144,-114
+    - 
+    - 
+  - list: []
+  - list:
+    - '@event'
+    - 09
+    - MainTutorial00_0009
+    - Then, please actually wear your neck.
+    - StopTimer=4
+    - TimerPos=0,-144,-114
+    - 
+    - 
+  - list: []
+  - list: []
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@tag'
+    - Yes_1
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@fade out'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@cam pos'
+    - Pos=0.569,1.22,-1.3
+    - Rot=0,0,0
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@event'
+    - 10
+    - MainTutorial00_0010
+    - "You have selected YES\nLet's be careful not to pretend too much on your neck."
+    - NextTimer=0
+    - TimerPos=0,-144,-114
+    - 
+    - 
+  - list:
+    - '@fade in'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@event'
+    - 10_02
+    - MainTutorial00_0010
+    - "You have selected YES\nLet's be careful not to pretend too much on your neck."
+    - NextTimer=4
+    - TimerPos=0,-144,-114
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@jump'
+    - End_2
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@tag'
+    - No_1
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@fade out'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@cam pos'
+    - Pos=0.569,1.22,-1.3
+    - Rot=0,0,0
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@event'
+    - 11
+    - MainTutorial00_0011
+    - "I chose NO\nI restored it with my authority."
+    - NextTimer=0
+    - TimerPos=0,-144,-114
+    - 
+    - 
+  - list:
+    - '@fade in'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@event'
+    - 11_02
+    - MainTutorial00_0011
+    - "I chose NO\nI restored it with my authority."
+    - NextTimer=4
+    - TimerPos=0,-144,-114
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@jump'
+    - End_2
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@tag'
+    - End_2
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@event'
+    - 12
+    - MainTutorial00_0012
+    - This is the basic operation.
+    - NextTimer=4
+    - TimerPos=0,-144,-114
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@event'
+    - 13
+    - MainTutorial00_0013
+    - "Well then, goodbye\nlet's meet again."
+    - NextTimer=4
+    - TimerPos=0,-144,-114
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@fade out'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@main tutorial end'

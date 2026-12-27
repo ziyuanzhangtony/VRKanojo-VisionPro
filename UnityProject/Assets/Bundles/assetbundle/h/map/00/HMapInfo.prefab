@@ -1,0 +1,1446 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &147589
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 479954}
+  - 114: {fileID: 11409266}
+  m_Layer: 0
+  m_Name: HMapInfo
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &479954
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!114 &11409266
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7a9efc0ed9573932a311f9c6c12e0e4, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  lstMapInfo:
+  - name: ロビー
+    mapId: 0
+    camera:
+      infoColorCorrectionCurves:
+        red:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0.009007391
+            outSlope: 0.009007391
+          - time: 0.051213592
+            value: 0.00046130084
+            inSlope: 0
+            outSlope: 0
+          - time: 0.24996428
+            value: 0.13517706
+            inSlope: 1.4331937
+            outSlope: 1.4331937
+          - time: 0.34898457
+            value: 0.31563982
+            inSlope: 1.9069796
+            outSlope: 1.9069796
+          - time: 0.50035673
+            value: 0.52013963
+            inSlope: 0.5158995
+            outSlope: 0.5158995
+          - time: 0.701604
+            value: 0.7144848
+            inSlope: 1.2400252
+            outSlope: 1.2400252
+          - time: 0.8515775
+            value: 0.94159675
+            inSlope: 0.95303106
+            outSlope: 0.95303106
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+        green:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0.009007391
+            outSlope: 0.009007391
+          - time: 0.051213592
+            value: 0.00046130084
+            inSlope: 0
+            outSlope: 0
+          - time: 0.25
+            value: 0.125
+            inSlope: 1.4331937
+            outSlope: 1.4331937
+          - time: 0.5
+            value: 0.50812244
+            inSlope: 0.69066536
+            outSlope: 0.69066536
+          - time: 0.7
+            value: 0.67
+            inSlope: 1.1689768
+            outSlope: 1.1689768
+          - time: 0.8515775
+            value: 0.9016962
+            inSlope: 1.0939484
+            outSlope: 1.0939484
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+        blue:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0
+            outSlope: 0
+          - time: 0.25
+            value: 0.11
+            inSlope: 1.4331937
+            outSlope: 1.4331937
+          - time: 0.5
+            value: 0.55598354
+            inSlope: 0.69066536
+            outSlope: 0.69066536
+          - time: 0.7
+            value: 0.67
+            inSlope: 1.0492917
+            outSlope: 1.0492917
+          - time: 0.8515775
+            value: 0.90168643
+            inSlope: 1.0939488
+            outSlope: 1.0939488
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+      infoSSAOPro:
+        Downsampling: 1
+        Intensity: 2
+        Radius: 0.1
+        Distance: 3
+        Bias: 0.07
+        LightingContribution: 0.25
+        OcclusionColor: {r: 0.1254902, g: 0.07627836, b: 0.07627836, a: 1}
+      infoBloomAndFlares:
+        Intensity: 1.5
+        threshold: 0.28
+        BlurIterations: 2
+        BlurSpread: 0.6
+      infoDepthOfField:
+        focalSize: 0.045
+        aperture: 0.38
+      infoSunShafts:
+        ShaftsCaster: map_hs_00_sun
+        ThresholdColor: {r: 0.24978374, g: 0.4170773, b: 0.4852941, a: 1}
+        ShaftsColor: {r: 0.24264705, g: 0.24067831, b: 0.21410035, a: 1}
+    chara:
+      front:
+        common:
+          rot: {x: 40, y: 380, z: 0}
+          color: {r: 1, g: 0.9831237, b: 0.9529412, a: 1}
+        initIntensity: 0.5
+        minIntensity: 0.4
+        maxIntensity: 1.4
+      back:
+        common:
+          rot: {x: 43.5, y: 525, z: 326}
+          color: {r: 0.657113, g: 0.65882355, b: 0.6278201, a: 1}
+  - name: 和室
+    mapId: 1
+    camera:
+      infoColorCorrectionCurves:
+        red:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0.009007391
+            outSlope: 0.009007391
+          - time: 0.051213592
+            value: 0.00046130084
+            inSlope: 0
+            outSlope: 0
+          - time: 0.24996428
+            value: 0.12080337
+            inSlope: 1.4331937
+            outSlope: 1.4331937
+          - time: 0.5
+            value: 0.5246407
+            inSlope: 0.69066536
+            outSlope: 0.69066536
+          - time: 0.701604
+            value: 0.701825
+            inSlope: 1.2029512
+            outSlope: 1.2029512
+          - time: 0.8515775
+            value: 0.93083894
+            inSlope: 0.9954488
+            outSlope: 0.9954488
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+        green:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0.009007391
+            outSlope: 0.009007391
+          - time: 0.051213592
+            value: 0.00046130084
+            inSlope: 0
+            outSlope: 0
+          - time: 0.24996428
+            value: 0.12080332
+            inSlope: 1.4331937
+            outSlope: 1.4331937
+          - time: 0.5
+            value: 0.60133463
+            inSlope: 0.69066536
+            outSlope: 0.69066536
+          - time: 0.701604
+            value: 0.80654776
+            inSlope: 1.0123241
+            outSlope: 1.0123241
+          - time: 0.8515775
+            value: 0.957533
+            inSlope: 0.6457877
+            outSlope: 0.6457877
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+        blue:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0.009007391
+            outSlope: 0.009007391
+          - time: 0.051213592
+            value: 0.00046130084
+            inSlope: 0
+            outSlope: 0
+          - time: 0.24996428
+            value: 0.12080335
+            inSlope: 1.4331937
+            outSlope: 1.4331937
+          - time: 0.50035673
+            value: 0.60022175
+            inSlope: 0.69066536
+            outSlope: 0.69066536
+          - time: 0.701604
+            value: 0.79217404
+            inSlope: 1.0282004
+            outSlope: 1.0282004
+          - time: 0.8515775
+            value: 0.957533
+            inSlope: 0.6937086
+            outSlope: 0.6937086
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+      infoSSAOPro:
+        Downsampling: 1
+        Intensity: 2
+        Radius: 0.1
+        Distance: 3
+        Bias: 0.07
+        LightingContribution: 0.25
+        OcclusionColor: {r: 0.1254902, g: 0.07627836, b: 0.07627836, a: 1}
+      infoBloomAndFlares:
+        Intensity: 1.8
+        threshold: 0.3
+        BlurIterations: 2
+        BlurSpread: 0.6
+      infoDepthOfField:
+        focalSize: 0.04
+        aperture: 0.4
+      infoSunShafts:
+        ShaftsCaster: map_hs_01_sun
+        ThresholdColor: {r: 0.64705884, g: 0.46855983, b: 0, a: 1}
+        ShaftsColor: {r: 0.603, g: 0.42368022, b: 0.23155199, a: 1}
+    chara:
+      front:
+        common:
+          rot: {x: 20, y: 345, z: 0}
+          color: {r: 1, g: 1, b: 1, a: 1}
+        initIntensity: 0.5
+        minIntensity: 0.2
+        maxIntensity: 1.6
+      back:
+        common:
+          rot: {x: 348, y: 135, z: 0}
+          color: {r: 0.691, g: 0.691, b: 0.691, a: 1}
+  - name: 自室
+    mapId: 2
+    camera:
+      infoColorCorrectionCurves:
+        red:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0.009007391
+            outSlope: 0.009007391
+          - time: 0.051213592
+            value: 0.00046130084
+            inSlope: 0
+            outSlope: 0
+          - time: 0.24996428
+            value: 0.12080337
+            inSlope: 1.4331937
+            outSlope: 1.4331937
+          - time: 0.5
+            value: 0.5246407
+            inSlope: 0.69066536
+            outSlope: 0.69066536
+          - time: 0.701604
+            value: 0.701825
+            inSlope: 1.2029512
+            outSlope: 1.2029512
+          - time: 0.8515775
+            value: 0.93083894
+            inSlope: 0.9954488
+            outSlope: 0.9954488
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+        green:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0.009007391
+            outSlope: 0.009007391
+          - time: 0.051213592
+            value: 0.00046130084
+            inSlope: 0
+            outSlope: 0
+          - time: 0.24996428
+            value: 0.12080332
+            inSlope: 1.4331937
+            outSlope: 1.4331937
+          - time: 0.5
+            value: 0.60133463
+            inSlope: 0.69066536
+            outSlope: 0.69066536
+          - time: 0.701604
+            value: 0.80654776
+            inSlope: 1.0123241
+            outSlope: 1.0123241
+          - time: 0.8515775
+            value: 0.957533
+            inSlope: 0.6457877
+            outSlope: 0.6457877
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+        blue:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0.009007391
+            outSlope: 0.009007391
+          - time: 0.051213592
+            value: 0.00046130084
+            inSlope: 0
+            outSlope: 0
+          - time: 0.24996428
+            value: 0.12080335
+            inSlope: 1.4331937
+            outSlope: 1.4331937
+          - time: 0.50035673
+            value: 0.60022175
+            inSlope: 0.69066536
+            outSlope: 0.69066536
+          - time: 0.701604
+            value: 0.79217404
+            inSlope: 1.0282004
+            outSlope: 1.0282004
+          - time: 0.8515775
+            value: 0.957533
+            inSlope: 0.6937086
+            outSlope: 0.6937086
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+      infoSSAOPro:
+        Downsampling: 1
+        Intensity: 2
+        Radius: 0.1
+        Distance: 3
+        Bias: 0.07
+        LightingContribution: 0.25
+        OcclusionColor: {r: 0.1254902, g: 0.07627836, b: 0.07627836, a: 1}
+      infoBloomAndFlares:
+        Intensity: 1.8
+        threshold: 0.33
+        BlurIterations: 2
+        BlurSpread: 0.6
+      infoDepthOfField:
+        focalSize: 0.04
+        aperture: 0.4
+      infoSunShafts:
+        ShaftsCaster: map_hs_02_sun
+        ThresholdColor: {r: 0.64705884, g: 0.46855983, b: 0, a: 1}
+        ShaftsColor: {r: 0.15686275, g: 0.15686275, b: 0.15686275, a: 1}
+    chara:
+      front:
+        common:
+          rot: {x: 20, y: 345, z: 0}
+          color: {r: 1, g: 1, b: 1, a: 1}
+        initIntensity: 0.5
+        minIntensity: 0.4
+        maxIntensity: 1.4
+      back:
+        common:
+          rot: {x: 348, y: 135, z: 0}
+          color: {r: 0.6862745, g: 0.6862745, b: 0.6862745, a: 1}
+  - name: 女の子の部屋
+    mapId: 3
+    camera:
+      infoColorCorrectionCurves:
+        red:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0
+            outSlope: 0
+          - time: 0.075771764
+            value: 0.003
+            inSlope: 0
+            outSlope: 0
+          - time: 0.25
+            value: 0.115
+            inSlope: 1.4672292
+            outSlope: 1.4672292
+          - time: 0.35
+            value: 0.31
+            inSlope: 2.3822875
+            outSlope: 2.3822875
+          - time: 0.5
+            value: 0.56
+            inSlope: 0.76889795
+            outSlope: 0.76889795
+          - time: 0.7
+            value: 0.70000005
+            inSlope: 1.1193358
+            outSlope: 1.1193358
+          - time: 0.85
+            value: 0.9308008
+            inSlope: 0.99896824
+            outSlope: 0.99896824
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+        green:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0
+            outSlope: 0
+          - time: 0.08029793
+            value: 0.003
+            inSlope: 0
+            outSlope: 0
+          - time: 0.25084162
+            value: 0.11705339
+            inSlope: 1.5217336
+            outSlope: 1.5217336
+          - time: 0.35
+            value: 0.32562628
+            inSlope: 2.085688
+            outSlope: 2.085688
+          - time: 0.5
+            value: 0.52151954
+            inSlope: 0.56246865
+            outSlope: 0.56246865
+          - time: 0.7
+            value: 0.70000005
+            inSlope: 1.2086923
+            outSlope: 1.2086923
+          - time: 0.85
+            value: 0.9287474
+            inSlope: 0.9989376
+            outSlope: 0.9989376
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+        blue:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0
+            outSlope: 0
+          - time: 0.07559333
+            value: 0.003
+            inSlope: 0
+            outSlope: 0
+          - time: 0.25
+            value: 0.115
+            inSlope: 1.4985943
+            outSlope: 1.4985943
+          - time: 0.35
+            value: 0.35464066
+            inSlope: 2.292676
+            outSlope: 2.292676
+          - time: 0.5
+            value: 0.53
+            inSlope: 0.61194664
+            outSlope: 0.61194664
+          - time: 0.7
+            value: 0.70000005
+            inSlope: 1.1806467
+            outSlope: 1.1806467
+          - time: 0.85
+            value: 0.92669404
+            inSlope: 0.998907
+            outSlope: 0.998907
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+      infoSSAOPro:
+        Downsampling: 1
+        Intensity: 2
+        Radius: 0.1
+        Distance: 3
+        Bias: 0.07
+        LightingContribution: 0.25
+        OcclusionColor: {r: 0.1254902, g: 0.07627836, b: 0.07627836, a: 1}
+      infoBloomAndFlares:
+        Intensity: 1.7
+        threshold: 0.3
+        BlurIterations: 2
+        BlurSpread: 0.6
+      infoDepthOfField:
+        focalSize: 0.1
+        aperture: 0.4
+      infoSunShafts:
+        ShaftsCaster: map_hs_03_sun
+        ThresholdColor: {r: 0.28676468, g: 0.22103563, b: 0.04849696, a: 1}
+        ShaftsColor: {r: 0.1764706, g: 0.14611623, b: 0.107698955, a: 1}
+    chara:
+      front:
+        common:
+          rot: {x: 26, y: 397, z: 0}
+          color: {r: 1, g: 1, b: 1, a: 1}
+        initIntensity: 0.55
+        minIntensity: 0.2
+        maxIntensity: 1.8
+      back:
+        common:
+          rot: {x: 354, y: 187, z: 0}
+          color: {r: 0.6862745, g: 0.6862745, b: 0.6862745, a: 1}
+  - name: 混浴浴場
+    mapId: 4
+    camera:
+      infoColorCorrectionCurves:
+        red:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0.009007391
+            outSlope: 0.009007391
+          - time: 0.051213592
+            value: 0.00046130084
+            inSlope: 0
+            outSlope: 0
+          - time: 0.24996428
+            value: 0.12080337
+            inSlope: 1.4331937
+            outSlope: 1.4331937
+          - time: 0.5
+            value: 0.5246407
+            inSlope: 0.69066536
+            outSlope: 0.69066536
+          - time: 0.701604
+            value: 0.701825
+            inSlope: 1.2029512
+            outSlope: 1.2029512
+          - time: 0.8515775
+            value: 0.93083894
+            inSlope: 0.9954488
+            outSlope: 0.9954488
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+        green:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0.009007391
+            outSlope: 0.009007391
+          - time: 0.051213592
+            value: 0.00046130084
+            inSlope: 0
+            outSlope: 0
+          - time: 0.24996428
+            value: 0.12080332
+            inSlope: 1.4331937
+            outSlope: 1.4331937
+          - time: 0.5
+            value: 0.60133463
+            inSlope: 0.69066536
+            outSlope: 0.69066536
+          - time: 0.701604
+            value: 0.80654776
+            inSlope: 1.0123241
+            outSlope: 1.0123241
+          - time: 0.8515775
+            value: 0.957533
+            inSlope: 0.6457877
+            outSlope: 0.6457877
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+        blue:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0.009007391
+            outSlope: 0.009007391
+          - time: 0.051213592
+            value: 0.00046130084
+            inSlope: 0
+            outSlope: 0
+          - time: 0.24996428
+            value: 0.12080335
+            inSlope: 1.4331937
+            outSlope: 1.4331937
+          - time: 0.50035673
+            value: 0.60022175
+            inSlope: 0.69066536
+            outSlope: 0.69066536
+          - time: 0.701604
+            value: 0.79217404
+            inSlope: 1.0282004
+            outSlope: 1.0282004
+          - time: 0.8515775
+            value: 0.957533
+            inSlope: 0.6937086
+            outSlope: 0.6937086
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+      infoSSAOPro:
+        Downsampling: 1
+        Intensity: 2
+        Radius: 0.1
+        Distance: 3
+        Bias: 0.07
+        LightingContribution: 0.25
+        OcclusionColor: {r: 0.1254902, g: 0.07627836, b: 0.07627836, a: 1}
+      infoBloomAndFlares:
+        Intensity: 1.5
+        threshold: 0.26
+        BlurIterations: 2
+        BlurSpread: 0.6
+      infoDepthOfField:
+        focalSize: 0.04
+        aperture: 0.4
+      infoSunShafts:
+        ShaftsCaster: map_hs_04_sun
+        ThresholdColor: {r: 0.64705884, g: 0.46855983, b: 0, a: 1}
+        ShaftsColor: {r: 0.6862745, g: 0.6862745, b: 0.6862745, a: 1}
+    chara:
+      front:
+        common:
+          rot: {x: 26, y: 405, z: 0}
+          color: {r: 1, g: 1, b: 1, a: 1}
+        initIntensity: 0.5
+        minIntensity: 0.2
+        maxIntensity: 1.5
+      back:
+        common:
+          rot: {x: 348, y: 195, z: 0}
+          color: {r: 0.6862745, g: 0.6862745, b: 0.6862745, a: 1}
+  - name: 中庭
+    mapId: 5
+    camera:
+      infoColorCorrectionCurves:
+        red:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0.009007391
+            outSlope: 0.009007391
+          - time: 0.051213592
+            value: 0.00046130084
+            inSlope: 0
+            outSlope: 0
+          - time: 0.24996428
+            value: 0.13517706
+            inSlope: 1.4331937
+            outSlope: 1.4331937
+          - time: 0.50035673
+            value: 0.52013963
+            inSlope: 0.69066536
+            outSlope: 0.69066536
+          - time: 0.701604
+            value: 0.79217404
+            inSlope: 1.227165
+            outSlope: 1.227165
+          - time: 0.8515775
+            value: 0.957533
+            inSlope: 0.6937086
+            outSlope: 0.6937086
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+        green:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0.009007391
+            outSlope: 0.009007391
+          - time: 0.051213592
+            value: 0.00046130084
+            inSlope: 0
+            outSlope: 0
+          - time: 0.25
+            value: 0.125
+            inSlope: 1.4331937
+            outSlope: 1.4331937
+          - time: 0.5
+            value: 0.55
+            inSlope: 0.69066536
+            outSlope: 0.69066536
+          - time: 0.7
+            value: 0.67
+            inSlope: 1.2484684
+            outSlope: 1.2484684
+          - time: 0.8515775
+            value: 0.957533
+            inSlope: 1.090883
+            outSlope: 1.090883
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+        blue:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0
+            outSlope: 0
+          - time: 0.25
+            value: 0.11
+            inSlope: 1.4331937
+            outSlope: 1.4331937
+          - time: 0.5
+            value: 0.55
+            inSlope: 0.69066536
+            outSlope: 0.69066536
+          - time: 0.7
+            value: 0.67
+            inSlope: 1.2484684
+            outSlope: 1.2484684
+          - time: 0.8515775
+            value: 0.957533
+            inSlope: 1.090883
+            outSlope: 1.090883
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+      infoSSAOPro:
+        Downsampling: 1
+        Intensity: 2
+        Radius: 0.1
+        Distance: 3
+        Bias: 0.07
+        LightingContribution: 0.25
+        OcclusionColor: {r: 0.1254902, g: 0.07627836, b: 0.07627836, a: 1}
+      infoBloomAndFlares:
+        Intensity: 1.8
+        threshold: 0.28
+        BlurIterations: 2
+        BlurSpread: 0.6
+      infoDepthOfField:
+        focalSize: 0.04
+        aperture: 0.44
+      infoSunShafts:
+        ShaftsCaster: map_hs_06_sun
+        ThresholdColor: {r: 0.2352941, g: 0.30507097, b: 0.4705882, a: 1}
+        ShaftsColor: {r: 0.39215687, g: 0.39215687, b: 0.39215687, a: 1}
+    chara:
+      front:
+        common:
+          rot: {x: 22, y: 25, z: 0}
+          color: {r: 1, g: 1, b: 1, a: 1}
+        initIntensity: 0.55
+        minIntensity: 0.2
+        maxIntensity: 1.6
+      back:
+        common:
+          rot: {x: 337, y: 120, z: 0}
+          color: {r: 0.6862745, g: 0.6862745, b: 0.6862745, a: 1}
+  - name: 裏庭
+    mapId: 6
+    camera:
+      infoColorCorrectionCurves:
+        red:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0.009007391
+            outSlope: 0.009007391
+          - time: 0.051213592
+            value: 0.00046130084
+            inSlope: 0
+            outSlope: 0
+          - time: 0.24996428
+            value: 0.12080337
+            inSlope: 1.4331937
+            outSlope: 1.4331937
+          - time: 0.5
+            value: 0.5246407
+            inSlope: 0.69066536
+            outSlope: 0.69066536
+          - time: 0.701604
+            value: 0.701825
+            inSlope: 1.2029512
+            outSlope: 1.2029512
+          - time: 0.8515775
+            value: 0.93083894
+            inSlope: 0.9954488
+            outSlope: 0.9954488
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+        green:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0.009007391
+            outSlope: 0.009007391
+          - time: 0.051213592
+            value: 0.00046130084
+            inSlope: 0
+            outSlope: 0
+          - time: 0.24996428
+            value: 0.12080332
+            inSlope: 1.4331937
+            outSlope: 1.4331937
+          - time: 0.5
+            value: 0.60133463
+            inSlope: 0.69066536
+            outSlope: 0.69066536
+          - time: 0.701604
+            value: 0.80654776
+            inSlope: 1.0123241
+            outSlope: 1.0123241
+          - time: 0.8515775
+            value: 0.957533
+            inSlope: 0.6457877
+            outSlope: 0.6457877
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+        blue:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0.009007391
+            outSlope: 0.009007391
+          - time: 0.051213592
+            value: 0.00046130084
+            inSlope: 0
+            outSlope: 0
+          - time: 0.24996428
+            value: 0.12080335
+            inSlope: 1.4331937
+            outSlope: 1.4331937
+          - time: 0.50035673
+            value: 0.60022175
+            inSlope: 0.69066536
+            outSlope: 0.69066536
+          - time: 0.701604
+            value: 0.79217404
+            inSlope: 1.0282004
+            outSlope: 1.0282004
+          - time: 0.8515775
+            value: 0.957533
+            inSlope: 0.6937086
+            outSlope: 0.6937086
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+      infoSSAOPro:
+        Downsampling: 1
+        Intensity: 2
+        Radius: 0.1
+        Distance: 3
+        Bias: 0.07
+        LightingContribution: 0.25
+        OcclusionColor: {r: 0.1254902, g: 0.07627836, b: 0.07627836, a: 1}
+      infoBloomAndFlares:
+        Intensity: 1.5
+        threshold: 0.28
+        BlurIterations: 2
+        BlurSpread: 0.4
+      infoDepthOfField:
+        focalSize: 0.1
+        aperture: 0.35
+      infoSunShafts:
+        ShaftsCaster: map_hs_05_sun
+        ThresholdColor: {r: 0.64705884, g: 0.64705884, b: 0.64705884, a: 1}
+        ShaftsColor: {r: 0.175, g: 0.1701686, b: 0.154175, a: 1}
+    chara:
+      front:
+        common:
+          rot: {x: 20, y: 345, z: 0}
+          color: {r: 1, g: 1, b: 1, a: 1}
+        initIntensity: 0.5
+        minIntensity: 0.2
+        maxIntensity: 1.7
+      back:
+        common:
+          rot: {x: 348, y: 135, z: 0}
+          color: {r: 0.6862745, g: 0.6862745, b: 0.6862745, a: 1}
+  - name: SM部屋
+    mapId: 7
+    camera:
+      infoColorCorrectionCurves:
+        red:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0.009007391
+            outSlope: 0.009007391
+          - time: 0.051213592
+            value: 0.00046130084
+            inSlope: 0
+            outSlope: 0
+          - time: 0.24996428
+            value: 0.10437627
+            inSlope: 1.4331937
+            outSlope: 1.4331937
+          - time: 0.5
+            value: 0.48562628
+            inSlope: 0.35832042
+            outSlope: 0.35832042
+          - time: 0.701604
+            value: 0.69361144
+            inSlope: 1.3751823
+            outSlope: 1.3751823
+          - time: 0.8515775
+            value: 0.9513728
+            inSlope: 1.0224295
+            outSlope: 1.0224295
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+        green:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0
+            outSlope: 0
+          - time: 0.08029793
+            value: 0.003
+            inSlope: 0
+            outSlope: 0
+          - time: 0.25084162
+            value: 0.12502152
+            inSlope: 1.5217336
+            outSlope: 1.5217336
+          - time: 0.35
+            value: 0.33757848
+            inSlope: 2.085688
+            outSlope: 2.085688
+          - time: 0.5
+            value: 0.52151954
+            inSlope: 0.56246865
+            outSlope: 0.56246865
+          - time: 0.7
+            value: 0.70000005
+            inSlope: 1.2086923
+            outSlope: 1.2086923
+          - time: 0.85
+            value: 0.9287474
+            inSlope: 0.9989376
+            outSlope: 0.9989376
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+        blue:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0.009007391
+            outSlope: 0.009007391
+          - time: 0.051213592
+            value: 0.00046130084
+            inSlope: 0
+            outSlope: 0
+          - time: 0.24996428
+            value: 0.13309895
+            inSlope: 1.4331937
+            outSlope: 1.4331937
+          - time: 0.50035673
+            value: 0.50986445
+            inSlope: 0.69066536
+            outSlope: 0.69066536
+          - time: 0.701604
+            value: 0.70181674
+            inSlope: 1.3294446
+            outSlope: 1.3294446
+          - time: 0.8515775
+            value: 0.957533
+            inSlope: 0.9949528
+            outSlope: 0.9949528
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+      infoSSAOPro:
+        Downsampling: 1
+        Intensity: 2.25
+        Radius: 0.1
+        Distance: 2
+        Bias: 0.07
+        LightingContribution: 0.25
+        OcclusionColor: {r: 0.1254902, g: 0.07627836, b: 0.07627836, a: 1}
+      infoBloomAndFlares:
+        Intensity: 2
+        threshold: 0.26
+        BlurIterations: 2
+        BlurSpread: 0.6
+      infoDepthOfField:
+        focalSize: 0.04
+        aperture: 0.4
+      infoSunShafts:
+        ShaftsCaster: map_hs_09_sun
+        ThresholdColor: {r: 0.64705884, g: 0.46855983, b: 0, a: 1}
+        ShaftsColor: {r: 0.3137255, g: 0.3137255, b: 0.3137255, a: 1}
+    chara:
+      front:
+        common:
+          rot: {x: 25, y: 395, z: 0}
+          color: {r: 1, g: 0.9692159, b: 0.9338235, a: 1}
+        initIntensity: 0.5
+        minIntensity: 0.2
+        maxIntensity: 1.7
+      back:
+        common:
+          rot: {x: 353, y: 185, z: 0}
+          color: {r: 0.6862745, g: 0.5429399, b: 0.47097272, a: 1}
+  - name: トイレ
+    mapId: 8
+    camera:
+      infoColorCorrectionCurves:
+        red:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0.009007391
+            outSlope: 0.009007391
+          - time: 0.051213592
+            value: 0.00046130084
+            inSlope: 0
+            outSlope: 0
+          - time: 0.24996428
+            value: 0.12080337
+            inSlope: 1.4331937
+            outSlope: 1.4331937
+          - time: 0.5
+            value: 0.5246407
+            inSlope: 0.69066536
+            outSlope: 0.69066536
+          - time: 0.701604
+            value: 0.701825
+            inSlope: 1.2029512
+            outSlope: 1.2029512
+          - time: 0.8515775
+            value: 0.93083894
+            inSlope: 0.9954488
+            outSlope: 0.9954488
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+        green:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0.009007391
+            outSlope: 0.009007391
+          - time: 0.051213592
+            value: 0.00046130084
+            inSlope: 0
+            outSlope: 0
+          - time: 0.24996428
+            value: 0.12080332
+            inSlope: 1.4331937
+            outSlope: 1.4331937
+          - time: 0.5
+            value: 0.60133463
+            inSlope: 0.69066536
+            outSlope: 0.69066536
+          - time: 0.701604
+            value: 0.80654776
+            inSlope: 1.0123241
+            outSlope: 1.0123241
+          - time: 0.8515775
+            value: 0.957533
+            inSlope: 0.6457877
+            outSlope: 0.6457877
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+        blue:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0.009007391
+            outSlope: 0.009007391
+          - time: 0.051213592
+            value: 0.00046130084
+            inSlope: 0
+            outSlope: 0
+          - time: 0.24996428
+            value: 0.12080335
+            inSlope: 1.4331937
+            outSlope: 1.4331937
+          - time: 0.50035673
+            value: 0.60022175
+            inSlope: 0.69066536
+            outSlope: 0.69066536
+          - time: 0.701604
+            value: 0.79217404
+            inSlope: 1.0282004
+            outSlope: 1.0282004
+          - time: 0.8515775
+            value: 0.957533
+            inSlope: 0.6937086
+            outSlope: 0.6937086
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+      infoSSAOPro:
+        Downsampling: 1
+        Intensity: 2
+        Radius: 0.1
+        Distance: 3
+        Bias: 0.07
+        LightingContribution: 0.25
+        OcclusionColor: {r: 0.1254902, g: 0.07627836, b: 0.07627836, a: 1}
+      infoBloomAndFlares:
+        Intensity: 1.75
+        threshold: 0.33
+        BlurIterations: 2
+        BlurSpread: 0.6
+      infoDepthOfField:
+        focalSize: 0.04
+        aperture: 0.4
+      infoSunShafts:
+        ShaftsCaster: map_hs_08_sun
+        ThresholdColor: {r: 1, g: 1, b: 1, a: 1}
+        ShaftsColor: {r: 0, g: 0, b: 0, a: 1}
+    chara:
+      front:
+        common:
+          rot: {x: 20, y: 345, z: 0}
+          color: {r: 1, g: 1, b: 1, a: 1}
+        initIntensity: 0.5
+        minIntensity: 0.4
+        maxIntensity: 1.4
+      back:
+        common:
+          rot: {x: 348, y: 135, z: 0}
+          color: {r: 0.6862745, g: 0.6862745, b: 0.6862745, a: 1}
+  - name: シャワー
+    mapId: 9
+    camera:
+      infoColorCorrectionCurves:
+        red:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0.009007391
+            outSlope: 0.009007391
+          - time: 0.051213592
+            value: 0.00046130084
+            inSlope: 0
+            outSlope: 0
+          - time: 0.24996428
+            value: 0.12080337
+            inSlope: 1.4331937
+            outSlope: 1.4331937
+          - time: 0.5
+            value: 0.5246407
+            inSlope: 0.69066536
+            outSlope: 0.69066536
+          - time: 0.701604
+            value: 0.701825
+            inSlope: 1.2029512
+            outSlope: 1.2029512
+          - time: 0.8515775
+            value: 0.93083894
+            inSlope: 0.9954488
+            outSlope: 0.9954488
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+        green:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0.009007391
+            outSlope: 0.009007391
+          - time: 0.051213592
+            value: 0.00046130084
+            inSlope: 0
+            outSlope: 0
+          - time: 0.24996428
+            value: 0.12080332
+            inSlope: 1.4331937
+            outSlope: 1.4331937
+          - time: 0.5
+            value: 0.60133463
+            inSlope: 0.69066536
+            outSlope: 0.69066536
+          - time: 0.701604
+            value: 0.80654776
+            inSlope: 1.0123241
+            outSlope: 1.0123241
+          - time: 0.8515775
+            value: 0.957533
+            inSlope: 0.6457877
+            outSlope: 0.6457877
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+        blue:
+          serializedVersion: 2
+          m_Curve:
+          - time: 0
+            value: 0
+            inSlope: 0.009007391
+            outSlope: 0.009007391
+          - time: 0.051213592
+            value: 0.00046130084
+            inSlope: 0
+            outSlope: 0
+          - time: 0.24996428
+            value: 0.12080335
+            inSlope: 1.4331937
+            outSlope: 1.4331937
+          - time: 0.50035673
+            value: 0.60022175
+            inSlope: 0.69066536
+            outSlope: 0.69066536
+          - time: 0.701604
+            value: 0.79217404
+            inSlope: 1.0282004
+            outSlope: 1.0282004
+          - time: 0.8515775
+            value: 0.957533
+            inSlope: 0.6937086
+            outSlope: 0.6937086
+          - time: 1.0006738
+            value: 1
+            inSlope: 0
+            outSlope: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 0
+      infoSSAOPro:
+        Downsampling: 1
+        Intensity: 2
+        Radius: 0.1
+        Distance: 3
+        Bias: 0.07
+        LightingContribution: 0.25
+        OcclusionColor: {r: 0.1254902, g: 0.07627836, b: 0.07627836, a: 1}
+      infoBloomAndFlares:
+        Intensity: 1.75
+        threshold: 0.33
+        BlurIterations: 2
+        BlurSpread: 0.6
+      infoDepthOfField:
+        focalSize: 0.04
+        aperture: 0.4
+      infoSunShafts:
+        ShaftsCaster: map_hs_09_sun
+        ThresholdColor: {r: 1, g: 1, b: 1, a: 1}
+        ShaftsColor: {r: 0, g: 0, b: 0, a: 1}
+    chara:
+      front:
+        common:
+          rot: {x: 20, y: 345, z: 0}
+          color: {r: 1, g: 1, b: 1, a: 1}
+        initIntensity: 0.5
+        minIntensity: 0.4
+        maxIntensity: 1.4
+      back:
+        common:
+          rot: {x: 348, y: 135, z: 0}
+          color: {r: 0.6862745, g: 0.6862745, b: 0.6862745, a: 1}
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 147589}
+  m_IsPrefabParent: 1

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7346aed6b1f0b00e300d5052bf1f0205, type: 3}
+  m_Name: Map02_LightMapData
+  m_EditorClassIdentifier:
+  lightProbes: {fileID: 0}
+  lightmapsMode: 0
+  cubemap: {fileID: 8900000, guid: cdcfaaa440e347e498579e47c010cf43, type: 3}
+  light:
+  - {fileID: 2800000, guid: d45d9a32b675de942aa80b4fab97f75d, type: 3}
+  - {fileID: 2800000, guid: dd9e019f00fd74748b4c14fdca32a648, type: 3}
+  dir:
+  - {fileID: 2800000, guid: 14cb37af6e755f04c842a8391c9d2395, type: 3}
+  - {fileID: 2800000, guid: 91154dd7166ff584c935988f71aa1c08, type: 3}

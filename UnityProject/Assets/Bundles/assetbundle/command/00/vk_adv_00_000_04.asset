@@ -1,0 +1,1600 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3dd46531893515619526290236503881, type: 3}
+  m_Name: vk_adv_00_000_04
+  m_EditorClassIdentifier:
+  list:
+  - list:
+    - '@tag'
+    - シナリオ 腹筋
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@vk init'
+    - cf_J_Hand_Ring01_R,cf_J_Root,cf_J_Hand_s_R,cf_J_Hand_s_L,cf_J_Hand_Index01_R,cf_J_LegUp00_L,cf_J_Hand_Thumb03_R,cf_J_Head,cf_J_Hand_Middle01_R,props
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@cam pos'
+    - Pos=0.569,1.22,-1.3
+    - Rot=0,0,0
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set pos'
+    - Pos=0,0.018,0
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set skirt cloth'
+    - Reset=true
+    - External=0,0,0
+    - Random=0,0,0
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 0.5
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set skirt cloth'
+    - Cloth=true
+    - External=0,0,-500
+    - Random=0,0,0
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@env'
+    - sound/data/env.unity3d
+    - env_release
+    - fade=0.0
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set facial expression'
+    - 首=3
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set anime'
+    - vk_00_026_00
+    - Cross=1
+  - list:
+    - うつ伏せ中＿ループ
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@init item anime'
+    - init
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_tray_00_001_10
+    - im_tray_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_glassF_00_001_10
+    - im_glassF_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_book_00_000_11
+    - im_book_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@play item anime'
+    - play
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set skirt cloth'
+    - Cloth=true
+    - External=0,0,500
+    - Random=0,0,0
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - vk_00_026_00
+    - FaceAnimeName=vk_face_00_026_00
+    - loop=true
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 0.5
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set skirt cloth'
+    - Cloth=true
+    - External=0,0,-100
+    - Random=0,0,0
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 0.5
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - うつ伏せお触りシーンから復帰
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@fade in'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+  - list:
+    - '@set anime'
+    - vk_00_029_00
+    - Cross=1
+  - list:
+    - 腹筋
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set skirt cloth'
+    - Cloth=true
+    - External=0,-2,-100
+    - Random=0,0,0
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@init item anime'
+    - init
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_tray_00_001_10
+    - im_tray_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_glassF_00_001_10
+    - im_glassF_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_book_00_000_11
+    - im_book_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@play item anime'
+    - play
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 1.5
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - vk_00_029_00
+    - FaceAnimeName=vk_face_00_029_00
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 4.5
+    - まだ眠い
+    - I'm still sleepy.
+    - 4
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 9.5
+    - ストレッチ、ストレッチ
+    - Streeetch...
+    - 5
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 18
+    - 腹筋できるかな、1・2・3
+    - How many sit-ups can I do? 1-2-3...
+    - 15
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 0.5
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - ベット寝返り音
+    - SEPosition=00_06
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_006_01
+    - delay=0
+    - Target=00_06
+  - list:
+    - '@set skirt cloth'
+    - Cloth=true
+    - External=0,-2,-5
+    - Random=0,0,0
+  - list:
+    - '@wait'
+    - 0.5
+  - list:
+    - ベット寝回転音
+    - SEPosition=00_06
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_006_00
+    - delay=0
+    - Target=00_06
+  - list:
+    - '@wait'
+    - 7
+  - list:
+    - ベット手置く音
+    - SEPosition=00_06
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_006_00
+    - delay=0
+    - Target=00_06
+  - list:
+    - '@set skirt cloth'
+    - Cloth=true
+    - External=0,0,-5
+    - Random=0,0,0
+  - list:
+    - '@wait'
+    - 5
+    - 
+    - 
+  - list:
+    - '@set skirt cloth'
+    - Cloth=true
+    - External=0,0,-10
+    - Random=0,0,0
+  - list:
+    - '@wait'
+    - 2.5
+  - list:
+    - ベット足を置く音
+    - SEPosition=00_06
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_006_02
+    - delay=0
+    - Target=00_06
+  - list:
+    - '@wait'
+    - 6.4
+  - list:
+    - ベット腹筋音
+    - SEPosition=00_06
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_006_00
+    - delay=0
+    - Target=00_06
+  - list:
+    - '@wait'
+    - 4.2
+  - list:
+    - ベット腹筋音
+    - SEPosition=00_06
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_006_00
+    - delay=0
+    - Target=00_06
+  - list:
+    - '@wait'
+    - 7.1
+  - list:
+    - ベット腹筋音
+    - SEPosition=00_06
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_006_02
+    - delay=0
+    - Target=00_06
+  - list:
+    - '@wait'
+    - 2.5
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice end'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set anime'
+    - vk_00_033_00
+    - Cross=1
+    - 
+    - 
+    - 
+  - list:
+    - ストレッチ
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set skirt cloth'
+    - Cloth=true
+    - External=0,-2,-5
+    - Random=0,0,0
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@init item anime'
+    - init
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_tray_00_001_10
+    - im_tray_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_glassF_00_001_10
+    - im_glassF_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_book_00_000_11
+    - im_book_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@play item anime'
+    - play
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 1
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - vk_00_033_00
+    - FaceAnimeName=vk_face_00_033_00
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 10
+    - いっぱい運動した
+    - I worked out really hard.
+    - 2.5
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 13
+    - 今日の勉強はもう終わりでいいですよね
+    - So, we're done studying for today, right?
+    - 5
+    - 
+    - 
+    - 
+  - list:
+    - ベットストレッチ音
+    - SEPosition=00_06
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_016_02
+    - delay=0
+    - Target=00_06
+  - list:
+    - '@wait'
+    - 2
+  - list:
+    - '@set skirt cloth'
+    - Cloth=true
+    - External=0,0,-20
+    - Random=0,0,0
+  - list:
+    - '@wait'
+    - 3.5
+  - list:
+    - ベット起き上がる音
+    - SEPosition=00_06
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_006_02
+    - delay=0
+    - Target=00_06
+  - list:
+    - '@wait'
+    - 2
+  - list:
+    - ベットに座る音
+    - SEPosition=00_06
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_006_00
+    - delay=0
+    - Target=00_06
+  - list:
+    - '@set skirt cloth'
+    - Cloth=true
+    - External=0,0,0
+    - Random=0,0,0
+  - list:
+    - '@wait'
+    - 5.5
+  - list:
+    - 椅子座り音
+    - SEPosition=00_02
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_002_01
+    - delay=0
+    - Target=00_02
+  - list:
+    - '@wait'
+    - 1
+  - list:
+    - 椅子音
+    - SEPosition=00_02
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_002_02
+    - delay=0
+    - Target=00_02
+  - list:
+    - '@wait'
+    - 3.5
+  - list:
+    - '@voice end'
+    - 
+  - list:
+    - 
+    - 
+  - list:
+    - 
+  - list:
+    - ///@set anime
+    - vk_00_034_00
+    - Cross=1
+  - list:
+    - ///ボッキ―を食べる
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@init item anime'
+    - init
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_tray_00_001_10
+    - im_tray_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_glassF_00_001_10
+    - im_glassF_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_book_00_000_11
+    - im_book_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_bocky_00_034_00
+    - im_bocky_hand
+    - female
+    - cf_J_Hand_Thumb03_R
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@play item anime'
+    - play
+    - anim=vk_00_034_00
+    - Cross=1
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - お腹の音
+    - SEPosition=chaF00
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_008_00
+    - delay=0
+    - Target=00_02
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 0.5
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - vk_00_034_00
+    - FaceAnimeName=vk_face_00_034_00
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 0
+    - ぐぅー（お腹の音）
+    - '*Grrrgle*'
+    - 1.8
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 2
+    - お腹空いちゃいました
+    - Oh, I'm so hungry!
+    - 3
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 6
+    - あ！いいもの見つけました、食べちゃお
+    - Oh! I found something nice. Time to eat!
+    - 8
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 20
+    - 甘くて美味しい
+    - It's so sweet and yummy!
+    - 4
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 7
+  - list:
+    - 椅子音
+    - SEPosition=00_02
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_002_00
+    - delay=0
+    - Target=00_02
+  - list:
+    - '@wait'
+    - 7.2
+  - list:
+    - ボッキ―咀嚼音
+    - SEPosition=00_07
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_007_00
+    - delay=0
+    - Target=00_07
+  - list:
+    - '@voice'
+    - vk_00_034_01
+    - FaceAnimeName=vk_face_00_034_01
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 3.5
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@init item anime'
+    - init
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_bocky_00_000_00
+    - im_bocky_hand
+    - female
+    - cf_J_Hand_Thumb03_R
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@play item anime'
+    - play
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 1
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - vk_00_034_02
+    - FaceAnimeName=vk_face_00_034_02
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 1.3
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 椅子音
+    - SEPosition=00_02
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_002_02
+    - delay=0
+    - Target=00_02
+  - list:
+    - '@wait'
+    - 1
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice end'
+    - 
+  - list:
+    - 
+    - 
+  - list:
+    - 
+  - list:
+    - ///@set anime
+    - vk_00_035_00
+    - Cross=1
+  - list:
+    - ///ポッキーを咥える
+    - 
+    - 
+  - list:
+    - '@init item anime'
+    - init
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_book_00_000_11
+    - im_book_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_tray_00_001_10
+    - im_tray_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_glassF_00_001_10
+    - im_glassF_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_bocky_00_035_11
+    - im_bocky_hand
+    - female
+    - cf_J_Hand_Thumb03_R
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_bocky_00_035_10
+    - im_bocky_head
+    - female
+    - cf_J_Head
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@play item anime'
+    - play
+    - anim=vk_00_035_00
+    - Cross=1
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 0.9
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - vk_00_035_01
+    - FaceAnimeName=vk_face_00_035_01
+  - list:
+    - '@voice add'
+    - 1
+    - もう一本
+    - One more!
+    - 4
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 8
+    - あ！いいこと思いついちゃった・・・
+    - Ah! I've got a good idea!
+    - 3
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 11.5
+    - あげる
+    - Here!
+    - 4
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 2.8
+    - 
+    - 
+  - list:
+    - 椅子音
+    - SEPosition=00_02
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_002_00
+    - delay=0
+    - Target=00_02
+  - list:
+    - '@wait'
+    - 5.4
+  - list:
+    - 椅子音
+    - SEPosition=00_02
+    - 
+    - 
+    - Target=00_02
+    - 
+    - 
+    - 
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_002_02
+    - delay=0
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 7.8
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 椅子音
+    - SEPosition=00_02
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - se00_002_01
+    - delay=0
+    - Target=00_02
+  - list:
+    - '@wait'
+    - 2.5
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice end'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+  - list:
+    - 
+  - list:
+    - ///@set anime
+    - vk_00_036_00
+    - Cross=1
+    - loop=true
+  - list:
+    - ///ボッキ―食べる＿行動待ちループ
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@init item anime'
+    - init
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_tray_00_001_10
+    - im_tray_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_glassF_00_001_10
+    - im_glassF_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_book_00_000_11
+    - im_book_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_bocky_00_036_00
+    - im_bocky_head
+    - female
+    - cf_J_Head
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@play item anime'
+    - play
+    - anim=vk_00_036_00
+    - Cross=1
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - vk_00_036_00
+    - FaceAnimeName=vk_face_00_036_00
+    - loop=true
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 1
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - ※インタラクティブ　ボッキー食べまだない
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@select'
+    - 3
+    - 「食べてください！」
+    - '"Please eat some!"'
+    - Pos=-250,0,0
+    - Rot=0,0,0
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@tag'
+    - Yes_3
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - ボッキ―インタラクティブ
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@scene change'
+    - Interactive
+    - command/00.unity3d
+    - vk_interactive_00_000
+    - 04
+    - command/00.unity3d
+    - vk_adv_00_000
+    - 05
+  - list:
+    - 
+  - list:
+    - 
+    - 
+  - list:
+    - '@tag'
+    - No_3
+  - list:
+    - '@next'
+    - command/00.unity3d
+    - vk_adv_00_000
+    - 05_01

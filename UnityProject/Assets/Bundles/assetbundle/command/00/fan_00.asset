@@ -1,0 +1,228 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3dd46531893515619526290236503881, type: 3}
+  m_Name: fan_00
+  m_EditorClassIdentifier:
+  list:
+  - list:
+    - '@tag'
+    - 扇風機
+  - list:
+    - '@fan init'
+    - se
+    - 
+  - list:
+    - '@set pos'
+    - Pos=0,0.018,0
+  - list:
+    - '@cam pos'
+    - Pos=2.083,1,-2.266
+    - Rot=0,0,0
+  - list:
+    - '@bgm load'
+    - sound/data/bgm.unity3d
+    - 04_ending
+  - list:
+    - '@wait'
+    - 0.5
+  - list:
+    - '@set map item anime'
+    - 002
+    - f_electricFan_00
+    - Pos=1.228,-0.5907773,-3.234
+    - Rot=0,-17.07,0
+    - Cross=0
+    - AssetPath=animator/mapitem/00.unity3d
+    - Controller=vp_benchmark_electricfan
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@fan start'
+    - 1
+  - list:
+    - '@cam light'
+    - FrontIntensity=1.4
+  - list:
+    - '@set anime'
+    - vk_00_026_00
+    - Cross=0
+    - AssetPath=animator/female/vb/00.unity3d
+    - Controller=vb_motion
+  - list:
+    - '@set skirt cloth'
+    - External=0,5,-15
+    - Cloth=true
+    - 
+  - list:
+    - '@env'
+    - sound/data/env.unity3d
+    - env_release
+    - fade=0.0
+  - list:
+    - '@cam light'
+    - BackIntensity=2
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 0.5
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@se'
+    - sound/data/se.unity3d
+    - fan02
+    - loop=true
+    - Trans=electricFan00
+    - 
+    - 
+  - list:
+    - '@fade in'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@bgm play'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - sound/data/pcm/vp/00.unity3d
+    - vk_01_022_01
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 1
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@fan start'
+    - 2
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+  - list:
+    - '@wait'
+    - 30
+  - list:
+    - 
+  - list:
+    - '@fade out'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@se end'
+    - fan02
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@cam pos'
+    - Pos=0.945,1.12,-0.612
+    - Rot=0,90,0
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@cam light'
+    - FrontIntensity=1
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@bgm stop'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 0.5
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@env stop'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@fan end'

@@ -1,0 +1,189 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3dd46531893515619526290236503881, type: 3}
+  m_Name: vk_interactive_00_000_05
+  m_EditorClassIdentifier:
+  list:
+  - list:
+    - '@tag'
+    - 水飲み中＿ループ
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voiceAsset'
+    - sound/data/pcm/vi/00/000/05.unity3d
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set anime'
+    - vk_00_043_00
+    - Cross=1
+    - Loop=true
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@init item anime'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set item anime'
+    - im_tray_00_001_10
+    - im_tray_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_book_00_000_11
+    - im_book_map
+    - female
+    - cf_J_Root
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@set item anime'
+    - im_glassF_00_039_00
+    - im_glassF_hand
+    - female
+    - cf_J_Hand_Middle01_R
+    - setpos=0,0,0
+    - setrot=0,0,0
+    - setscale=1,1,1
+  - list:
+    - '@play item anime'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@cam pos'
+    - 0.715
+    - 1.22
+    - -0.284
+  - list:
+    - '@cam rot'
+    - 0
+    - 0
+    - 0
+    - 1
+  - list:
+    - '@exit icon pos'
+    - -0.199
+    - 0.89
+    - -0.321
+  - list:
+    - '@exit icon rot'
+    - 0
+    - 0.7071068
+    - 0
+    - 0.7071068
+  - list:
+    - 
+    - 
+  - list:
+    - '@motion'
+    - vk_00_044_00
+  - list:
+    - '@motion'
+    - vk_00_044_01
+  - list:
+    - '@motion'
+    - vk_00_044_02
+  - list:
+    - '@motion'
+    - vk_00_044_03
+  - list:
+    - '@motion'
+    - vk_00_045_00
+  - list:
+    - 
+    - 
+  - list:
+    - '@voice'
+    - vk_00_044_00
+  - list:
+    - '@voice'
+    - vk_00_044_01
+  - list:
+    - '@voice'
+    - vk_00_044_02
+  - list:
+    - '@voice'
+    - vk_00_044_03
+  - list:
+    - '@voice'
+    - vk_00_045_00
+  - list:
+    - '@voice'
+    - vk_00_045_01
+  - list:
+    - '@voice'
+    - vk_00_045_02
+  - list:
+    - '@voice'
+    - vk_00_045_03

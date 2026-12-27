@@ -1,0 +1,273 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3dd46531893515619526290236503881, type: 3}
+  m_Name: ForTouch_00
+  m_EditorClassIdentifier:
+  list:
+  - list:
+    - '@tag'
+    - ForTouch
+  - list:
+    - '@Massage init'
+    - se
+  - list:
+    - '@set pos'
+    - Pos=2.13,0.018,0
+    - Rot=0,180,0
+  - list:
+    - '@cam pos'
+    - Pos=2.13,1.3,-0.531
+    - Rot=0,0,0
+  - list:
+    - 
+  - list:
+    - '@wait'
+    - 0.5
+  - list:
+    - '@Massage start'
+    - 1
+    - Pos=-0.0714,-0.052,0.0054
+    - Rot=248.939,36.14699,-109.867
+    - Scale=1.041666,1.041666,1.041666
+    - Parent=N_Hand_L
+  - list:
+    - 
+  - list:
+    - '@set anime'
+    - Idle
+    - Cross=0
+    - AssetPath=animator/female/vm/00.unity3d
+    - Controller=vm_motion
+  - list:
+    - '@set skirt cloth'
+    - External=0,-50,-50
+    - Cloth=true
+    - 
+  - list:
+    - '@env'
+    - sound/data/env.unity3d
+    - env_release
+    - fade=0.0
+  - list:
+    - '@set face'
+    - Face00
+  - list:
+    - '@set facial expression'
+    - 首=1
+    - 首対象=3
+    - 視線=1
+    - 視線対象=-1
+    - OverRide=true
+    - 
+  - list:
+    - '@wait'
+    - 0.5
+  - list:
+    - '@fade in'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 1
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - sound/data/pcm/vm/00.unity3d
+    - vm_00_000_00
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - //「最近、肩がこっちゃって、よかったらこれでマッサージしてください」
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@Massage Event'
+    - 0
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 1
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@fade out'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set anime'
+    - vm_00_001_00
+    - Cross=0
+    - AssetPath=animator/female/vm/00.unity3d
+    - Controller=vm_motion
+    - 
+    - 
+  - list:
+    - '@set facial expression'
+    - 首=3
+    - 首対象=3
+    - 視線=1
+    - 視線対象=-1
+    - OverRide=false
+    - 
+  - list:
+    - '@set pos'
+    - Pos=2.13,0.018,-0.248
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set skirt cloth'
+    - External=0,-50,-100
+    - Cloth=true
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set skirt cloth'
+    - Reset=true
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 0.5
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@fade in'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@Massage Event'
+    - 3
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+  - list:
+    - '@@fade out'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 0.5
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@env stop'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list: []
+  - list:
+    - 
+  - list:
+    - 
+  - list:
+    - 
+  - list:
+    - '@Massage end'

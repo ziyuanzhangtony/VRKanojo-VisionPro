@@ -1,0 +1,453 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3dd46531893515619526290236503881, type: 3}
+  m_Name: vk_adv_00_001_00
+  m_EditorClassIdentifier:
+  list:
+  - list:
+    - '@tag'
+    - 追加シナリオ　導入
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@vk init'
+    - cf_J_Hand_Ring01
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@cam pos'
+    - Pos=0.397,1.61,0.267
+    - Rot=0,180,0
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set pos'
+    - Pos=0,0,-0.614
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set skirt cloth'
+    - Reset=true
+    - External=0,0,0
+    - Random=0,0,0
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set anime'
+    - vk_01_001_00_start
+    - Cross=0
+    - Loop=true
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@env'
+    - sound/data/env.unity3d
+    - env_release
+    - fade=0.0
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 1
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set skirt cloth'
+    - Cloth=true
+    - External=0,0,0
+    - Random=0,0,0
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@DynamicBonePtn'
+    - BreastL
+    - 1
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@DynamicBonePtn'
+    - BreastR
+    - 1
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@load map'
+    - 3
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@cloth state'
+    - 3
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 1
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 0
+    - お風呂に入ろうっと・・・
+    - 0
+    - 2
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - h_i_01_000_00_00
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 3
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 0
+    - そうだ！ねえ、ねえ、どうせなら一緒に入ろうよ！
+    - 0
+    - 4
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - h_i_01_000_00_01
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 4
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@env stop'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 2
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice end'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@env'
+    - sound/data/env.unity3d
+    - env_bathroom
+    - fade=0.0
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 1
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@set anime'
+    - vk_01_001_00
+    - Cross=1
+  - list:
+    - '@wait'
+    - 0.3
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@fade in'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 挨拶
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice'
+    - h_i_01_001_00_00
+    - FaceAnimeName=vk_face_01_001_00_00
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice add'
+    - 0
+    - 一緒にお風呂・・・ちょっとドキドキするね！
+    - Together with a bath ... I am a bit nervous!
+    - 4
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 3.5
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@voice end'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@fade out'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list: []
+  - list:
+    - '@wait'
+    - 2
+  - list:
+    - '@voice add'
+    - 0
+    - まずは・・・体を洗おうかな
+    - 0
+    - 4
+  - list:
+    - '@voice'
+    - h_i_01_001_01_00
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 4
+  - list:
+    - '@voice add'
+    - 0
+    - そうだ、私の体・・・洗うの手伝って！
+    - 0
+    - 4
+  - list:
+    - '@voice'
+    - h_i_01_001_01_01
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@wait'
+    - 6
+  - list:
+    - '@voice end'
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - //洗いインタラクティブへ
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+  - list:
+    - '@scene change'
+    - Interactive
+    - command/01.unity3d
+    - vk_interactive_00_001
+    - 00
+    - command/01.unity3d
+    - vk_adv_00_001
+    - 01
+  - list: []
+  - list: []
+  - list: []
+  - list: []
+  - list: []
+  - list: []
+  - list: []
+  - list: []
+  - list: []
+  - list: []
+  - list:
+    - 
