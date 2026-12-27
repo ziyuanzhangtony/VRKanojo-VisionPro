@@ -1,0 +1,133 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: WaterSurface
+  m_Shader: {fileID: 4800000, guid: 4c3f386fe1ca4b84ea7ba6ca1e7f8e34, type: 3}
+  m_ShaderKeywords:
+  m_LightmapFlags: 5
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  m_SavedProperties:
+    serializedVersion: 2
+    m_TexEnvs:
+    - first:
+        name: _BumpMap
+      second:
+        m_Texture: {fileID: 2800000, guid: 8e1778a9890b2664c9797d356e6e3157, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _MainTex
+      second:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - first:
+        name: _ShoreTex
+      second:
+        m_Texture: {fileID: 2800000, guid: fb3aa78d3950cd446b3cac17f8b6d287, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+    - first:
+        name: _FresnelScale
+      second: 0.65
+    - first:
+        name: _GerstnerIntensity
+      second: 1.6
+    - first:
+        name: _HeightDisplacement
+      second: 2.3370318
+    - first:
+        name: _NormalsDisplacement
+      second: 72.72728
+    - first:
+        name: _ReflDistort
+      second: 0.44
+    - first:
+        name: _RefrDistort
+      second: 0.4
+    - first:
+        name: _Shininess
+      second: 313
+    - first:
+        name: _WaveScale
+      second: 0.063
+    m_Colors:
+    - first:
+        name: WaveSpeed
+      second: {r: 19, g: 9, b: -16, a: -7}
+    - first:
+        name: _AnimationDirection
+      second: {r: 2, g: 4, b: 2, a: -1}
+    - first:
+        name: _AnimationTiling
+      second: {r: 0.4, g: 0.39, b: 0.56, a: 0.7}
+    - first:
+        name: _BaseColor
+      second: {r: 0.98039216, g: 0.98039216, b: 0.98039216, a: 0.019607844}
+    - first:
+        name: _BumpDirection
+      second: {r: 2, g: 2, b: 2, a: -2}
+    - first:
+        name: _BumpTiling
+      second: {r: 2, g: 2, b: 2, a: 2}
+    - first:
+        name: _Color
+      second: {r: 1, g: 1, b: 1, a: 1}
+    - first:
+        name: _DepthColor
+      second: {r: 0.29811764, g: 0.36611718, b: 0.39552242, a: 0.34509805}
+    - first:
+        name: _DistortParams
+      second: {r: 0.5, g: 0.005, b: 1.1, a: -2.5}
+    - first:
+        name: _Foam
+      second: {r: 0.14, g: 0.01, b: 0, a: 0}
+    - first:
+        name: _GAmplitude
+      second: {r: 0.14, g: 0.76, b: 0.175, a: 0.225}
+    - first:
+        name: _GDirectionAB
+      second: {r: 0.4, g: 0.3, b: -0.2, a: 0.1}
+    - first:
+        name: _GDirectionCD
+      second: {r: 0.7, g: -0.6, b: 0.7, a: -0.2}
+    - first:
+        name: _GFrequency
+      second: {r: 0.5, g: 0.38, b: 0.59, a: 0.6}
+    - first:
+        name: _GSpeed
+      second: {r: 0, g: 0, b: 0, a: 0}
+    - first:
+        name: _GSteepness
+      second: {r: 7, g: 2, b: 6, a: 2}
+    - first:
+        name: _HorizonColor
+      second: {r: 0.17199996, g: 0.46299994, b: 0.43499997, a: 1}
+    - first:
+        name: _InvFadeParemeter
+      second: {r: 255, g: 60, b: 10, a: 10}
+    - first:
+        name: _InvFadeParemeter2
+      second: {r: 0.15, g: 0.15, b: 0.5, a: 1}
+    - first:
+        name: _ReflectionColor
+      second: {r: 1, g: 1, b: 1, a: 0.172}
+    - first:
+        name: _RefrColor
+      second: {r: 0.33999997, g: 0.85, b: 0.92, a: 1}
+    - first:
+        name: _RefractionFog
+      second: {r: 0.8681778, g: 0.8797176, b: 0.8880597, a: 1}
+    - first:
+        name: _SpecularColor
+      second: {r: 0.81960785, g: 0.8039216, b: 0.77254903, a: 1}
+    - first:
+        name: _WorldLightDir
+      second: {r: -0.33573645, g: -0.19080894, b: -0.9224281, a: 0}

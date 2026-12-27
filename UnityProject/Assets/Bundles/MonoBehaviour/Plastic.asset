@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19b65d56f8d1bf44f319c8a4c1cfca0c, type: 3}
+  m_Name: Plastic
+  m_EditorClassIdentifier:
+  MaterialTypeKey: 0
+  FallbackTypeIndex: 1
+  FallbackTypeKey: 0
+  RelativeVelocityThreshold:
+    Min: 2
+    Max: 10
+  PitchRandomness: 0.25
+  SlidePitchMod: 0.01
+  SlideVolMultiplier: 1
+  ImpactNormalBias: 0.75
+  ScaleMod: 0.5
+  CollisionMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  UseCollisionVelocity: 1
+  ScaleImpactVolume: 1
+  AudioSets:
+  - Key: 0
+    Impacts:
+    - {fileID: 8300000, guid: e8cb501b929995d43b3ba2d558cb8ad7, type: 3}
+    - {fileID: 8300000, guid: 42d02443d558b7b419878cd58e8977b9, type: 3}
+    - {fileID: 8300000, guid: 7c3197c6ec53d6146b41a14acf5754d8, type: 3}
+    - {fileID: 8300000, guid: aa92cc5114e45ca4da0a81d44b23f3e3, type: 3}
+    - {fileID: 8300000, guid: bc07ce5e6d712c4408626bf973de3e5a, type: 3}
+    Slide: {fileID: 8300000, guid: 723bd36105794104da5e1124a7d1b36f, type: 3}
+  - Key: 1
+    Impacts:
+    - {fileID: 8300000, guid: ae8cfb92f245cf646b87a6ef72828046, type: 3}
+    - {fileID: 8300000, guid: 0ab789335d00c14439401f23756e4bfd, type: 3}
+    - {fileID: 8300000, guid: d5609b711399f3049ae0e07fb411a1e8, type: 3}
+    - {fileID: 8300000, guid: 6e669cfe0ed1f7d4485c1579cf51d8f5, type: 3}
+    Slide: {fileID: 8300000, guid: c5ab2951a2927c240bcbc3708eadef28, type: 3}
