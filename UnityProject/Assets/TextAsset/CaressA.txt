@@ -1,0 +1,41 @@
+<Caress name="立ち愛撫">
+
+	<Action name="手マン">
+		<!-- 女 -->
+		<IK chara="Female" chain="LeftArm"	targetChara="Female" targetName="k_f_spine01_00"	poleVector="f_pv_elbo_L"/>
+		<IK chara="Female" chain="RightArm" targetChara="Female" targetName="k_f_kosi01_00"		poleVector="f_pv_elbo_R"/>
+		<IK chara="Female" chain="LeftLeg"	targetChara="Female" targetName="f_k_leg_L"				poleVector="f_pv_knee_L"/>
+		<IK chara="Female" chain="RightLeg" targetChara="Female" targetName="f_k_leg_R"				poleVector="f_pv_knee_R"/>
+
+		<!-- 男 -->
+		<IK chara="Male" chain="LeftArm"	targetChara="Female" targetName="k_f_legupR_00"		poleVector="m_pv_elbo_L"/>
+		<IK chara="Male" chain="RightArm" targetChara="Female" targetName="k_f_kokan_00"		poleVector="m_pv_elbo_R"/>
+		
+	</Action>
+	
+	<Action name="クンニ">
+		<!-- 女 -->
+		<IK chara="Female" chain="LeftArm"	targetChara="Female" targetName="k_f_spine01_00"	poleVector="f_pv_elbo_L"/>
+		<IK chara="Female" chain="RightArm" targetChara="Female" targetName="k_f_kosi01_00"		poleVector="f_pv_elbo_R"/>
+		<IK chara="Female" chain="LeftLeg"	targetChara="Female" targetName="f_k_leg_L"				poleVector="f_pv_knee_L"/>
+		<IK chara="Female" chain="RightLeg" targetChara="Female" targetName="f_k_leg_R"				poleVector="f_pv_knee_R"/>
+
+			<!-- 男 -->
+		<IK chara="Male" chain="LeftArm"	targetChara="Female" targetName="k_f_legupR_00"		poleVector="m_pv_elbo_L"/>
+		<IK chara="Male" chain="RightArm" targetChara="Female" targetName="k_f_legupL_00"		poleVector="m_pv_elbo_R"/>
+	</Action>
+	
+	<Action name="ローター">
+		<Item name="rotor" file="ha_i_00_002_00" attachChara="Male" attachParent="k_m_handR_00"/>
+		<!-- 女 -->
+		<IK chara="Female" chain="LeftArm"	targetChara="Female" targetName="k_f_spine01_00"	poleVector="f_pv_elbo_L"/>
+		<IK chara="Female" chain="RightArm" targetChara="Female" targetName="k_f_kosi01_00"		poleVector="f_pv_elbo_R"/>
+		<IK chara="Female" chain="LeftLeg"	targetChara="Female" targetName="f_k_leg_L"				poleVector="f_pv_knee_L"/>
+		<IK chara="Female" chain="RightLeg" targetChara="Female" targetName="f_k_leg_R"				poleVector="f_pv_knee_R"/>
+
+			<!-- 男 -->
+		<IK chara="Male" chain="LeftArm"	targetChara="Female" targetName="k_f_legupR_00"		poleVector="m_pv_elbo_L"/>
+		<IK chara="Male" chain="RightArm" targetChara="Female" targetName="k_f_kokan_00"		poleVector="m_pv_elbo_R"/>
+	</Action>
+	
+</Caress>

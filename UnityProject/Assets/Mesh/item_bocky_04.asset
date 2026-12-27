@@ -1,0 +1,2530 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!43 &4300000
+Mesh:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: item_bocky_04
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 1500
+    topology: 0
+    firstVertex: 0
+    vertexCount: 296
+    localAABB:
+      m_Center: {x: -3.2770913E-08, y: 0.008691084, z: -4.4703484E-08}
+      m_Extent: {x: 0.0014370813, y: 0.008778727, z: 0.0014370637}
+  m_Shapes:
+    vertices: []
+    shapes: []
+    channels: []
+    fullWeights: []
+  m_BindPose:
+  - e00: 1
+    e01: 0
+    e02: 0
+    e03: 0
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: 0
+    e20: 0
+    e21: 0
+    e22: 1
+    e23: 0
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: 0
+    e03: 0
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.017248198
+    e20: 0
+    e21: 0
+    e22: 1
+    e23: 0
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  m_BoneNameHashes: 25e8b5908c644e1a
+  m_RootBoneNameHash: 2427840549
+  m_MeshCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 1
+  m_KeepIndices: 1
+  m_IndexBuffer: 0000010002000000020003000300020004000300040005000500040006000500060007000700060008000700080009000a00010000000a000b0001000c000b000a000c000d000b000e000d000c000e000f000d0010000f000e00100011000f001200110010001200130011001400130012001400150013001600150014001600170015001800170016001800190017001a00190018001a001b0019001c001b001a001c001d001b001e001d001c001e001f001d0020001f001e00200021001f002200210020002200230021002400230022002400250023002600250024002600270025002800270026002800290027002a00280026002a0026002b002b00260024002b0024002c002c00240022002c0022002d002d00220020002d0020002e002e0020001e002e001e002f002f001e001c002f001c00300030001c001a0030001a00310031001a001800310018003200320018001600320016003300330016001400330014003400340014001200340012003500350012001000350010003600360010000e0036000e00370037000e000c0037000c00380038000c000a0038000a00390039000a000000390000003a003a00000003003a0003003b003b00030005003b0005003c003c00050007003c0007003d003d00070009003d0009003e003f00400041003f0041004200420041004300420043004400440043004500440045004600460045004700460047004800490040003f0049004a0040004b004a0049004b004c004a004d004c004b004d004e004c004f004e004d004f0050004e00510050004f0051005200500053005200510053005400520055005400530055005600540057005600550057005800560059005800570059005a0058005b005a0059005b005c005a005d005c005b005d005e005c005f005e005d005f0060005e00610060005f00610062006000630062006100630064006200650064006300650066006400670066006500670068006600290067006500290065002700270065006300270063002500250063006100250061002300230061005f0023005f00210021005f005d0021005d001f001f005d005b001f005b001d001d005b0059001d0059001b001b00590057001b0057001900190057005500190055001700170055005300170053001500150053005100150051001300130051004f0013004f00110011004f004d0011004d000f000f004d004b000f004b000d000d004b0049000d0049000b000b0049003f000b003f00010001003f00420001004200020002004200440002004400040004004400460004004600060006004600480006004800080069006a006b0069006b006c006c006b006d006c006d006e006e006d006f006e006f00700070006f00710070007100720073006a006900730074006a0075007400730075007600740077007600750077007800760079007800770079007a0078007b007a0079007b007c007a007d007c007b007d007e007c007f007e007d007f0080007e00810080007f0081008200800083008200810083008400820085008400830085008600840087008600850087008800860089008800870089008a0088008b008a0089008b008c008a008d008c008b008d008e008c008f008e008d008f0090008e00910090008f00910092009000920093009000920094009300900093009500900095008e008e00950096008e0096008c008c00960097008c0097008a008a00970098008a0098008800880098009900880099008600860099009a0086009a00840084009a009b0084009b00820082009b009c0082009c00800080009c009d0080009d007e007e009d009e007e009e007c007c009e009f007c009f007a007a009f00a0007a00a00078007800a000a1007800a10076007600a100a2007600a20074007400a200a3007400a3006a006a00a300a4006a00a4006b006b00a400a5006b00a5006d006d00a500a6006d00a6006f006f00a600a7006f00a7007100a300a800a400a300a900a800a200a900a300a400a800aa00a400aa00a500a500aa00ab00a500ab00a600a600ab00ac00a600ac00a700a900ad00a800a900ae00ad00a800ad00af00a800af00aa00aa00af00b000aa00b000ab00ab00b000b100ab00b100ac00b200ae00a900a200b200a900a100b200a200a100b300b200a000b300a100a000b400b3009f00b400a0009f00b500b4009e00b5009f009e00b600b5009d00b6009e009d00b700b6009c00b7009d009c00b800b7009b00b8009c009b00b900b8009a00b9009b009a00ba00b9009900ba009a009900bb00ba009800bb0099009800bc00bb009700bc0098009700bd00bc009600bd0097009600be00bd009500be0096009500bf00be009300bf0095009300c000bf009400c00093009400c100c000c100c200c000c100c300c200c000c200c400c000c400bf00bf00c400c500bf00c500be00be00c500c600be00c600bd00bd00c600c700bd00c700bc00bc00c700c800bc00c800bb00bb00c800c900bb00c900ba00ba00c900ca00ba00ca00b900b900ca00cb00b900cb00b800b800cb00cc00b800cc00b700b700cc00cd00b700cd00b600b600cd00ce00b600ce00b500b500ce00cf00b500cf00b400b400cf00d000b400d000b300b300d000d100b300d100b200b200d100ae00cb00d200cc00cb00d300d200cc00d200d400cc00d400cd00cd00d400d500cd00d500ce00ce00d500d600ce00d600cf00cf00d600d700cf00d700d000d000d700d800d000d800d100d100d800d900d100d900ae00ae00d900da00ae00da00ad00ad00da00db00ad00db00af00af00db00dc00af00dc00b000b000dc00dd00b000dd00b100d900de00da00d900df00de00d800df00d900da00de00e000da00e000db00db00e000e100db00e100dc00dc00e100e200dc00e200dd00d700e300d800d800e300df00df00e400de00df00e500e400e300e500df00e500e600e400e500e700e600e400e600e800e400e800e900de00e400e900de00e900e000e900e800ea00e900ea00eb00e000e900eb00e000eb00e100eb00ea00ec00eb00ec00ed00e100eb00ed00e100ed00e200ee00e700e500e300ee00e500ee00ef00e700f000ef00ee00f000f100ef00f200f100f000f200f300f100f400f300f200f400f500f300f600f500f400f600f700f500f800f700f600f800f900f700fa00f900f800fa00fb00f900fc00fb00fa00fc00fd00fb00fe00fd00fc00fe00ff00fd000001ff00fe0000010101ff000201010100010201030101010401030102010401050103010601050104010601070105010801070106010801090107010a01090108010a010b0109010c010b010a010c010d010b010e010c010a010e010a010f010f010a01080110010e010f0110010f011101c30010011101c3001101c200c20011011201c2001201c400c40012011301c4001301c500c50013011401c5001401c600c60014011501c6001501c700c70015011601c7001601c800c80016011701c8001701c900c90017011801c9001801ca00ca001801d300ca00d300cb00120119011301130119011a0113011a01140114011a011b0114011b01150115011b011c0115011c01160116011c011d0116011d01170117011d011e0117011e01180118011e011f0118011f01d300d3001f012001d3002001d200d20020012101d2002101d400d40021012201d4002201d500d50022012301d5002301d600d60023012401d6002401d700d7002401e3001b0100011c011c010001fe001c01fe001d011d01fe00fc001d01fc001e011e01fc00fa001e01fa001f011f01fa00f8001f01f80020012001f800f6002001f60021012101f600f4002101f40022012201f400f2002201f20023012301f200f0002301f00024012401f000ee002401ee00e30011010f0125011101250112011201250119010f0108012501250108010601250106011901190106010401190104011a011a01040102011a0102011b011b01020100016c00260169006e0026016c00690026017300730026017500750026017700770026017900790026017b007b0026017d007d0026017f007f0026018100810026018300830026018500850026018700870026018900890026018b008b0026018d00700027016e007200270170008d0026018f008f0026019100
+  m_Skin:
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  - weight[0]: 1
+    weight[1]: 0
+    weight[2]: 0
+    weight[3]: 0
+    boneIndex[0]: 0
+    boneIndex[1]: 0
+    boneIndex[2]: 0
+    boneIndex[3]: 0
+  m_VertexData:
+    m_CurrentChannels: 139
+    m_VertexCount: 296
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 12
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 1
+      offset: 0
+      format: 0
+      dimension: 2
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 24
+      format: 0
+      dimension: 4
+    m_DataSize: 14208
+    _typelessdata: 7adf61ba1275893c94c892b9998d143e581a4b3fde5817bf96298c3eb63b1bbffe1e3fbf000080bf116830baff4a893c044865b9c5bd273fc6c63c3f6beb27be9510383ee3dfb9bec50d6abf000080bf000f16bab30d873cfa0adab9e23cd33eecc5443fa049fabee17cee3e56a223bfa9a71cbf000080bf642340ba1275893c5d980bba791a813d37f82d3f2a1c3bbfbe37e43e15a72cbf93af16bf000080bfb60ddab9b30d873c8b0f16ba8e2a383d73b23e3fe3672abf5e69463f5d91e4be09fbe4be000080bfa8990bba43f8823c892240bac2d61dbe7eeb183f097b49bf74b2583ff17ba9bed183d5be000080bf473d65b9a25f853c9a6530bade1c45be6b17493fb29016bffc85683fdb7eacbdaeccd1be000080bf43c392b9a25f853c92dc61baad91d1bed796483f7755efbe0561683faf91983eab3797be000080bfefcc2eb1a25f853c9b7939bae8b9f13e4c5f403f8ef9ebbe08d45e3f7ad3f5be0ad9de3d000080bf5154ceb0a25f853c7a7c6dbab588a33e7d7c703f900fffbdbf21703f4907aabe7338cbbd000080bf417e6dba5fb28b3c94e2fbb179a7df3ee85a573f5c21a3be868478bdb8d3a6bec88771bf000080bfae7a39baff4a893c19cd3ab2a030373f3902303f52c7fcbd2549b6bd2020afbde40a7ebf000080bf86df61ba5fb28b3c13c392390c0b153f56234b3f836b353e7d2763bed7b5ba3e018267bf000080bfdb6730baff4a893cd93c65394dc64d3f37be173f58ad4e3d485054be11a0b73e120069bf000080bf1a2440ba1275893cfa950b3a8c372a3f945f2c3f4e86a53e2b86d4beab64313fd2ea16bf000080bf830f16bab30d873ce607da3985300c3f3f28533f3ef90f3ec165f7be9dd9e53e746c40bf000080bfba990bbab20d873c5620403a10bb753e1cda743f7b272a3ef60548bfa370953ecb380dbf000080bf020edab9b30d873c170c163ab1ab0a3d4ada7f3fd76009bb93534bbf1cf9d13c28681bbf000080bf4ac392b906d0873c19dc613a4598ecbd8a7d753f209a843eee7375bf4bea21bdd90890be000080bf073e65b906d0873cd364303aec960fbe6e787d3f2dfbb03a4ddc70bfc90208be14939fbe000080bfb2cf63b106d0873c9d796d3ad1ead13ddaf36b3f8a8fbf3e269b7ebfbe0cd13d7613ac3c000080bf31e886b106d0873cbe76393acb69533e3b587a3f82f105bd047c7abf2c55533e2a0abebb000080bfe5c79239b20d873c2adb613aa947203e6f69773f6c87503eec5b74bf2aabc23d21ac903e000080bf3e446539b30d873cd364303ad3da3c3ea3957b3f7e935e3c4f9e6fbf4d852f3ef9659d3e000080bf01960b3ab20d873c8e20403ab67e043edbd67d3f64a206bc0b434dbfdd3fe03d6764163f000080bf7407da39b30d873c3f0c163a43222a3e2f6d7c3f6763323cfe4f4dbfb0c8033eaf52153f000080bfe220403a5e4b863c38960b3a711219bc6ca57f3f59d9533d437315bfff5042bd137e4f3f000080bff70c163a5e4b863c4208da39a0db0f3e33607b3f14c9013ee7f015bf6548aabcf36c4f3f000080bf74dd613a9185873c8fc392394409b13d800f7d3f0cd2fd3da5508dbed622c4bdd9d4743f000080bf6866303a9fe3863c943d653954e75fbd1ab27b3f9869323eeecf9dbeb0f73abe27026f3f000080bf627d6d3a9185873c94e2fbb15567923ea270743fdb3ba5bd670b27bceea1b23dd0027f3f000080bfd079393a9fe3863c19cd3ab2c858d7bc00b97f3f9e481dbd825a84bab13a1d3daacf7f3f000080bf74dd613ab20d873c94c792b9609a963e71b7643f12d5adbe6866953eca36823e610b6c3f000080bf6866303a9fe3863c714665b90ca079bc378f793f03b763beb1e19c3e13725d3e81506d3f000080bfce20403a5e4b863c11990bba1046513eae6e393f3b9028bfd90ee93e2a72063f9511383f000080bfcc0c163a5e4b863cdf0fdab9b4c6183e278f5b3fccf5fbbe702c2b3ff2ea8e3e4d6f303f000080bf01960b3a43f8823c6f2440ba053a7fbc19e12f3f85f939bff0c9503f89abdb3e91cac63e000080bf7407da39b30d873cf30e16bad9dc10bd0324323f3fa137bfbcab303fb640093fd4e0f83e000080bf43c8923943f8823c29dc61ba0a91e43e98745b3f2f5f83be8bce5c3f34faabbe0fc4c13e000080bfd643653943f8823c626530baf0f2983ebb13363fc3e522bfc236733f325522be27a3893e000080bf5154ceb0a25f853c7a7c6dbab588a33e7d7c703f900fffbd1a96723fcdb7a1be7dc2433d000080bfefcc2eb1a25f853c9b7939bae8b9f13e4c5f403f8ef9ebbe1abb553fda890cbf423523bd000080bf804d17b0a25f853c7b768ebae717233e4b69723ffef88ebe481e7b3f4e1d3cbee6f681bd000080bf281bb03943f8823cef7c87ba38b1023f2b1f5c3f7157b2bbb7eb513f3949f8bedda99b3e000080bf5978273aef35823ced8666ba26c9f73c394d4e3f156117bf74534d3fb4bcaa3e3ab0fd3e000080bff181663a4e9d843c5e7a27ba87edb93d6122263fe66041bf6a85043f39031e3f86ad173f000080bfb47d873ad0c9853ca818b0b9196e0a3fff23393fdcf6dbbe82e79b3e4f989d3eb1c2663f000080bf40778e3a1262863ceadd8cb1cef31b3fafa9493f2219bbbd332dad3b54aae33de3687e3f000080bfb47d873a1262863c0215b03960abca3e63e2683f6282003e64ea87be0c248fbc50c6763f000080bff181663ab20d873c6378273a3b4b073d00147f3f82ed9f3de6db1bbff9a22bbd79cd4a3f000080bf5978273a5d4b863cfa81663a0c49fd3db9307d3f678ea53d1ab04cbfb730513d4431193f000080bf441ab039b20d873c3d7c873ad9340b3e0a956c3f1eccb63eb5e976bf6c5e283d3a8e853e000080bf2b803db14108863c0d758e3a162d2e3d2acc4c3f9237193fbb557fbf610765baeb85933d000080bf4b14b0b9b20d873c207d873a436299bd2e1d603f2f78f43e47d872bffe3eae3d140d9cbe000080bf7b7c27bab20d873cb181663a363a463eabbc673f5caec13e177342bf2dc0c33eceb406bf000080bfc58566ba1275893c1778273ae9a7ca3e0e7b3e3fefc9093f3f81e0bee1082b3f2be419bf000080bf067f87ba5fb28b3c6a14b0396b903c3e16fe693fc20db93ea2cc86bee2e0cc3e8eb860bf000080bfaf778eba5fb28b3ceadd8cb1fdef813d26fe693f4021cdbe6ac9b4bcfad5ccbe518d6abf000080bfe37e87ba1275893cda19b0b96ebf7abeda40263f964c38bf33db9b3e954a27bfc56a31bf000080bfe18466baa25f853c3f7b27ba754e63bb1c0ce33e5d7365bfdaf5923e0baf5bbf91f3d9be000080bf7b7c27ba43f8823cc18266babd4d1ebead7d143f85be4cbf1e6d673fda6179be2ee6b3be000080bf9614b0b943f8823c3a7d87ba3f0606bf5ff93a3f1ea0e0be3c7c533f2c4c9e3e8035f1be000080bf804d17b0a25f853c7b768ebae717233e4b69723ffef88ebe62267b3f6b30f6bdc4921b3e000080bf47cfe4b99185873cb1b114b9c8e5d63e10e8603fa78169be539a763ef035b3bee7be67bf000080bf8b53a7b6e447883c46d0dab58a4603bebe22763fd60879bef6fcad3e314c40bec8ea6bbf0000803f4c5a8eb6e447883ca2754fb66686a3bec18d713f035eb3bd3fac0b3f163adc3d49c454bf0000803fdfa2c2b9b30d873c60698db900c5253de6f7793f5f0d59bee933163f759d47be4d3549bf000080bf9fe74eb6e447883cc19e8eb66a9ca2be66d4713f0989a83d3a91403f7f909b3ecaad15bf0000803f036a8db907d0873c32a3c2b942d92fbeac1b743f32717dbee32a583f2d0f563c9b1909bf000080bf2ab8d9b5e447883c9299a7b6fb311ebdddfd7d3f9281f3bd297a733f09d98b34e22c9ebe0000803fd6ab14b907d0873c42cde4b9671bc9bc4936503f39cf14bf6275713f3b0a32be44f390be000080bf19724eb1e447883cd031b0b651579c3e6cd3713f9601f6bd827c703f3b92a3be9facfebd0000803fd28449b107d0873ca292f0b9df2a973e3ba03e3f6b3f19bfa871723fa5299fbe70ada43d000080bfc493f0b99185873c244d37b2d426d73ee24c683fd04789b6044e3ab7991f2a35000080bf000080bf29edafb6e447883c567040b2d0f04cbe11d27a3f00000000cb45f9b607adcbb5000080bf0000803f06cfe4b99185873c86aa1439cab4b03e98ca6e3ff7ecd43d8f1096be0472593ee2a46ebf000080bf5953a7b6e447883cd2d4d735182453be427b7a3f4a563d3c26c999be9e3055bdbed073bf0000803f5da3c2b9f4a5873c73658d39bbddc2bd4a017c3fe895173e495f20bfa8d5663de50447bf000080bf4c5a8eb6e447883ce2ee4d3610519dbe007c703f15c01bbe4e9e06bf9f049abeccac4bbf0000803f286a8db9e547883c5e9ec2397d5161be8e79783ff1b7c73d81b751bfd7b104bece040fbf000080bf9fe74eb6e447883c53de8d36a53b6bbd28607f3f8f8022bd58964ebf6ae98ebde72016bf0000803f4bac14b907d0873c32cae43910a87bbcde8f7d3f411b0c3e9e1c72bfb9f1f53cc9a2a5be000080bfc1b8d9b5e447883c7dd6a6360b6b163e352f793fce2d343e93c170bfc02e453eda6b8fbe0000803f5e9383b107d0873c528ef03910b68a3e885a763f192dbf3cfd6476bff0d98a3e7b8e1abc000080bf64264fb1e447883c1671af36e8569c3e75d3713fc103f63d2ec473bf63949b3e646ffd3c0000803fa9af1439b30d873c32cae439d34c373e171a793f2bd3143e07b170bfc8b0003ebd17a23e000080bf6ff1d835e447883c7dd6a6366c13233e73b2723f76068d3e713570bfc813703d427aae3e0000803faf658d39f4a5873c949ec2399ee4b23d5c7c783f2076653e806349bffcfa90bdf6001d3f000080bf547b4e36e447883c53de8d36184bccbda8d1743f80ad8c3e6d164fbf977674beb088093f0000803fc89fc239f4a5873caa658d3906149e3e7de76d3fd6794f3e40f710bff8530a3c1cfd523f000080bfef248e36e447883ce2ee4d3662040b3e995e7c3ffd07ca3dce7c16bff1e56f350b194f3f0000803fe6cce439f4a5873c06ab1439a7248f3efa62723f0615233ebfe5a7be81dd7cbdc753713f000080bfdf1ea736e447883c9ad5d735386d233ea05e7c3f0f71543d5b3b9ebee35786b6cf77733f0000803f8492f039f4a5873c244d37b2a3b5913e106a753f8bc706369ed98eb56bc7eeb50000803f000080bfaab9af36e447883c567040b200d72b3ea05e7c3f000000003be618b64e38d0340000803f0000803fe6cce439f4a5873cb8b214b962393d3eafb7713ff9948bbe344b963ed6c9583e38a56e3f000080bfdf1ea736e447883c47dadab5877ca53dcad1743f90d38fbeab9da93eaacd753ec098693f0000803fb69fc239b30d873c946b8db9c7e0393eda11713f2b1491be5afb133f7712063e64304e3f000080bfef248e36e447883c11744fb65966de3d33686c3fbf69bcbedf74213f7478633e195a3e3f0000803faf658d39b30d873ca0a3c2b9a94b6cbd17bc5e3ffca7fabecfef473fdd87b03e5d4e053f000080bf547b4e36e447883cb3a18eb612c03c3ec315733f6ce881bee31a4f3f1973b337447a163f0000803f6baf1439b30d873cfecce4b94c85893e815f2a3fb84532bf050d763f21aa6ebe9a85173e000080bf6ff1d835e447883c9299a7b6ac37be3ed274683fca2a46be9cdb623ffabc91bef934bb3e0000803fd28449b107d0873ca292f0b9df2a973e3ba03e3f6b3f19bf9f2f6d3f7f92c0be546b32bc000080bf19724eb1e447883cd031b0b651579c3e6cd3713f9601f6bdde91703f3b9e8ebe78104b3e0000803fa83996b943f6a4b85b28c3b8fdca90bda94a7fbf3a40bcbc444e9e3e7a2dc5b6bc7473bf0000803f085d14bab1825eb8debe40b96b3ac3bdf6b57ebf73c4fdbca83c9e3eede498b4997773bf000080bfd76bfcb9b1825eb81b62b7b9e515a6bdf8b57ebf804671bd2a6c163fadfe503721254fbf000080bff98f7fb943f6a4b8329c39b9035276bdb54a7fbf3df132bdcf7f163fae6660b7dc164fbf000080bf6566b7b9b1825eb88469fcb94c5771bd0fb67ebf3e06a6bd11174f3f45c7d4b6857f16bf000080bfd6ab39b943f6a4b8b1827fb966f832bdbb4a7fbfa34776bd57194f3f3abe3bb6657c16bf0000803fd2d240b9b1825eb85d6114ba4dabfdbc19b67ebf9730c3bde076733fd1951f3719419ebe000080bf0d3cc3b843f6a4b8133096b9c522bcbcc14a7fbf21c290bda77a733fcbbd01b7dc299ebe0000803f77000831b1825eb832021cba0000000013b67ebfe03dcdbd88e27c3f9f5d7f3c55751ebe000080bf7700083143f6a4b80ee89db900000000c74a7fbf1b3398bdf7df7c3f0eac3d3cc1121fbe0000803f2bf59db943f6a4b8eb481130503e98bdab4a7fbf000000008d7f8d37e3c3a8b5000080bf0000803f9b001cbab1825eb8eb4811301746cdbdf8b57ebf00000000322a8eb7d424e535000080bf000080bf0c3a96b943f6a4b8ac3ac33844ca90bdab4a7fbfe435bc3c88429ebedd2f5236a57673bf0000803fa35c14bab1825eb8d1d24039f439c3bdf8b57ebfc2c0fd3cd3379ebe059314b6627873bf000080bf948f7fb943f6a4b8b7b139396c5376bdaf4a7fbfa0f7323d047b16bf36322736571a4fbf0000803f0d6bfcb9b1825eb87d61b7393512a6bdfcb57ebfc24c713d267516bfc86193b69b1e4fbf000080bf07ac39b943f6a4b877957f39ecf732bdad4a7fbf6056763d9e1f4fbf0bf4d236c17316bf0000803fce65b7b9b1825eb81c68fc39725271bdfab57ebfeb10a63d081a4fbf51b1e4b5727b16bf000080bfae3ac3b843f6a4b852369639e435bcbcb54a7fbf30c6903d077873bf28949236053a9ebe0000803f04d340b9b1825eb8175f143a68cdfdbcfab57ebf3e38c33d1c7673bf122e1bb6d0459ebe000080bf846e273143f6a4b8c7f49d3900000000b54a7fbfac3a983d000080bf79e8ea331ef9c4350000803f6f164631b1825eb8dd021c3a00000000feb57ebf8144cd3d000080bf9e3f94b51df537b7000080bf8a3dc33843f6a4b884369639822dbc3cb94a7fbf69c5903d087a73bf37b90cb7b12d9e3e0000803f7edc4039b1825eb84a5f143a64c9fd3cfab57ebf6238c33dbb7573bf5977cd3629489e3e000080bfaeb6393943f6a4b8dc957f3933f7323dab4a7fbf9057763d57224fbf545d2db70170163f0000803f9e66b739b1825eb88168fc396250713dfeb57ebfce0fa63d48194fbfb08586367a7c163f000080bfa19a7f3943f6a4b8eab139399d55763dab4a7fbf79f9323d4f7216bf2ee82637ab204f3f0000803f756cfc39b1825eb8e161b7394e0ea63d02b67ebf3b51713d697f16bfb8def2b626174f3f000080bf143a963943f6a4b8433bc33897c4903db94a7fbf7230bc3c292d9ebe3c9130371d7a733f0000803fa861143ab1825eb868d340391236c33d02b67ebf5bcafd3c89489ebe4aeb9ab6ab75733f000080bf65f59d3943f6a4b8eb481130f636983dbd4a7fbf0000000022fe07b6ff2a22b40000803f0000803fa0051c3ab1825eb8eb4811300843cd3d02b67ebf0000000072452937c46888350000803f000080bf143a963943f6a4b86027c3b8d9c5903db54a7fbfca3dbcbc3e3b9e3e7b4ef9b6d477733f0000803fa861143ab1825eb8e2bd40b94a36c33d00b67ebf60cdfdbc07499e3e67f87c369675733f000080bfa19a7f3943f6a4b86a9b39b9ec54763db14a7fbf98f332bdee76163f03a93d35501d4f3f0000803fda6cfc39b1825eb88561b7b9d710a63d04b67ebf9d4771bd7a79163f768dd236761b4f3f000080bf46b7393943f6a4b8e9817fb9eff8323db94a7fbf4b4976bd9e1d4f3fc70f31378276163f0000803f0367b739b1825eb8bc68fcb96b52713d17b67ebf4905a6bd8b104f3f0c1761b77f88163f000080bf223ec33843f6a4b8e02f96b96e1dbc3cc54a7fbf4bc190bd6a7b733fd54710372d259e3e000080bf15dd4039b1825eb82b6114ba66acfd3c19b67ebf8d30c3bda078733f2e8ba2b459369e3e000080bf7700083143f6a4b80ee89db900000000c74a7fbf1b3398bdbcdf7c3f04b33dbc98181f3e000080bf77000831b1825eb832021cba0000000013b67ebfe03dcdbd4be27c3f5b677fbc607b1e3e000080bfe6a88d39625bc0b7b1fd59baacc1423d2af37cbf09e415beea7a733f5e08da3640289e3e000080bf77000831625bc0b72c3465bab01e933523f37cbf819a1dbe3eec7c3fd9e4c2bc3b681c3e000080bfa8ba063a625bc0b7417139ba1a46b93d48f37cbfcff8febd78184f3f391a40b6987d163f000080bf326f393a625bc0b783b206baf001ff3d51f37cbfea35b9bd436c163f1b3950b70f254f3f000080bf01fd593a625bc0b744a08db93ce5153e13f37cbfc1d042bdde3c9e3e3fe8e5369077733f000080bf0936653a625bc0b7eb481130349f1d3ef4f27cbf000000002438bd37b0d16b360000803f000080bf01fd593a625bc0b71aa78d391be6153e0bf37cbf9bd0423dd6369ebe7c9003b58b78733f000080bfff6e393a625bc0b74eb7063a9bfffe3d38f37cbf2142b93d5a7a16bf9c66f3b6d31a4f3f000080bfa8ba063a625bc0b7416b393ac341b93d38f37cbfc1fffe3d361d4fbfc85bddb51177163f000080bf18a98d39625bc0b70cfa593a12d1423d1ff37cbfe4e3153efe7773bfebf4df353c3a9e3e000080bff99c2eb1625bc0b77933653a0000000013f37cbf069c1d3e000080bf82e776364821c637000080bf15a88db9625bc0b7daf9593aacd742bd1ff37cbf5ee3153edb7673bfe98479b639419ebe000080bf6cb606ba625bc0b70e6b393afe43b9bd2af37cbf4201ff3dc91b4fbf8af61cb6087916bf000080bf5f6a39ba625bc0b73fba063a1afcfebd36f37cbf5a47b93da07c16bf638df1352c194fbf000080bfc6f859ba625bc0b7e7a68d390fde15be57f37cbf5ed1423d8e3a9ebeb240adb6f17773bf000080bfce3165ba625bc0b7eb4811303a941dbe61f37cbf00000000e7a3e1b7cb908c36000080bf000080bff7f859ba625bc0b70da18db920dd15be5ff37cbf33d342bd21459e3e8a5cb0b6397673bf000080bf5f6a39ba625bc0b71bb306bab5fdfebd57f37cbf0f3ab9bd6e74163fb948a3b4211f4fbf000080bf08b606ba625bc0b7d77139bace49b9bd3ef37cbf78f8febd54134f3fd0a19237ab8416bf000080bf47a88db9625bc0b7e4fd59ba2ac542bd2af37cbfc7e315be8779733fec9b2f35c9309ebe000080bf77000831625bc0b72c3465bab01e933523f37cbf819a1dbec7ec7c3f8ed8c23cad5a1cbe000080bf184d83ba118f2d381ace3eba3db082be8dec72bf44e83dbe917f163f3aad15b809174fbf000080bf1a5d9aba118f2d38a999c8b979a399be45ec72bf79b8c7bde7389e3e1c818337357873bf000080bf2ec93eba118f2d383e5083bae5ed3dbe6feb72bf89b682be0f1a4f3f7979b037677b16bf000080bf659bc8b9118f2d38bc5b9aba4fb1c7bd50eb72bf0caa99bef479733fede16fb72a2e9ebe000080bf77000831118f2d38344da2bae9c01a369ceb72bf4f90a1be37287d3fe918403d436810be000080bffc6890baf94efd38ccd951ba6e860dbff7e53abf18adcdbee57c163fb2b0d1b6fa184fbf000080bf0fc3a9baf94efd384797dcb9945f26bfe3e73abf1c3a58be58359e3e535b2337c97873bf000080bfbed151baf94efd38086790ba7ea7cdbe53e63abffc870dbfb71b4f3fa825cf36207916bf000080bf0aa2dcb9f94efd38dfc2a9ba524258be7bea3abffe5b26bf6f77733fe6fc3bb7ab3d9ebe000080bf77000831f94efd38377fb2ba070fa236dbed3abff5e82ebf1c4e7e3fc4c1a03d03caabbd000080bf604ea2ba118f2d38eb481130ae8ba1be60ec72bfb2c725362f96b037781b21b7000080bf000080bf1a5d9aba118f2d38d898c839c3a499be13ec72bfb3b7c73d17449ebea2149e37647673bf000080bf4a4d83ba118f2d38a2cb3e3a34b282bed7eb72bf59f13d3e6d7c16bf9d098fb651194fbf000080bf61c93eba118f2d383e4d833aeeec3dbe6beb72bffdb6823ef41c4fbf35ecb4b56c7716bf000080bf979bc8b9118f2d38805a9a3a08b7c7bd39eb72bf2faa993e257973bf67a8423726339ebe000080bf60bb13b1118f2d38c74ba23a0000000039eb72bfa292a13e000080bfd0d93db788b70eb8000080bf319dc839118f2d38805a9a3ab7b1c73d47eb72bf3faa993ec77873bfda919d3663359e3e000080bf65ce3e3a118f2d38574d833a4cee3d3e3ceb72bfd2b7823e871e4fbfc33256b74175163f000080bf4f4f833a118f2d38d4cb3e3a89bc823e83ea72bf26f03d3e8d7116bf549aa53738214f3f000080bf835a9a3a118f2d383c99c83941ad993ec2ea72bf71b5c73df6309ebe5f0ee3367f79733f000080bfc84ba23a118f2d38eb4811306f94a13eebea72bf000000000f1234b8708d6fb70000803f000080bf835a9a3a118f2d38ae98c8b9e7ac993ecbea72bff7b6c7bd94349e3ea8d472b5e978733f000080bf364f833a118f2d3851cd3ebaafbb823e2ceb72bffae43dbe5a6e163f228ffbb68b234f3f000080bf97ce3e3a118f2d38d94f83ba50ed3d3eb5eb72bfb1b482be1d1d4f3ffcf34b373377163f000080bf319dc839118f2d388a5b9aba17a7c73dbbeb72bf47a899beec79733f5186b5b55b2e9e3e000080bf77000831118f2d38344da2bae9c01a369ceb72bf4f90a1be16287d3fb31840bde56b103e000080bf11a2dc39f94efd38acc2a9ba9335583e2eea3abf5e5d26bf6078733f381e93b7e1379e3e000080bf77000831f94efd38377fb2ba070fa236dbed3abff5e82ebf2c4e7e3f29bba0bd50caab3d000080bf8fd6513af94efd38c76990ba6cadcd3e0de23abf7a8b0dbf721c4f3f67a39d371f78163f000080bf6566903af94efd3804d951ba588f0d3f27e03abfb2a9cdbe1075163f690fd036ab1e4f3f000080bf13c0a93af94efd381996dcb9ca61263fd3e53abf403b58be4f349e3e302915b7f478733f000080bf627eb23af94efd38eb4811305eee2e3fcce83abf00000000a29f943554198b350000803f000080bf13c0a93af94efd38279cdc39de60263f4be63abf4240583e9f3b9ebe5a6e7eb7c477733f000080bf6566903af94efd3804d3513a188d0d3fe6e13abf82a9cd3e027516bf6cc7ae37b51e4f3f000080bfc1d6513af94efd382b67903accabcd3e5ae33abf588a0d3fb41b4fbf165580b52479163f000080bfdfa1dc39f94efd38dfbfa93a3a3a583e85e73abffa5f263fd77873bf60d22cb701359e3e000080bf6284f7b0f94efd38c97db23a00000000aee73abf8fef2e3f000080bf59251737c47c2137000080bfd7a1dcb9f94efd38dfbfa93a384158be6fe73abf825f263f947773bf547f2bb7c53c9ebe000080bf54d251baf94efd38f966903ae3a5cdbe0de63abfee880d3f631d4fbf90701b37d37616bf000080bffc6890baf94efd38d1d2513a61850dbf60e73abfd8aacd3eb87b16bf6b8b0db7d5194fbf000080bf78c2a9baf94efd38c29bdc39305e26bfb6e83abfb23f583e4f3c9ebe8ac0c236a87773bf000080bf6380b2baf94efd38eb4811300ef02ebf38e73abfaad4ee360a9700b799d12cb6000080bf000080bf1791ceb0340167395b5abc3a733a63b6d5c887bb70ff7f3f34ff7fbf1094a1bb56cfc7b7000080bf51d2e83934016739fd22b33a7ff79d3e5f3688bb3b82733fa18173bf41d09e3be2f99d3e000080bfb7d0e8b934016739fd22b33abc139ebe280488bba77d733f277e73bf8652493b4d129ebe000080bfbc695dba340167397861983a02f516bfd83586bbcfc04e3ff3c04ebfa8f0f53b9ef216bf000080bf766498ba340167393e695d3a9a624fbf5e8d82bb7c16163fca1616bf1ad7013705634fbf000080bfce24b3ba3401673925cfe8396b8373bfdf7180bb94f09d3ea1f29dbeb8608e3bf78273bf000080bf8b5dbcba34016739eb48113080ff7fbfb6e37fbb40bbdf36b81c3137d78c90bb5dff7fbf000080bfce24b3ba34016739aacae8b9af9a73bf2e6381bbbc609dbe67639d3e125ed5bb559973bf000080bf446498ba340167397f6c5dba956c4fbf46ab84bba90816bf9209163f5a5bc8bb136b4fbf000080bfee695dba34016739e76298babaca16bfdedf87bba3df4ebf4ae04e3f14588dbbc0c916bf000080bf59cfe8b9340167392f26b3ba62849ebe18b989bb536b73bfe06b733f2db41cb6bd849ebe000080bf77000831340167395b5dbcba5c856036ac3e8abb6cff7fbffcff7f3f311d2f3a81341435000080bfa03298ba1cca883c64295dba9f9b58bf81f51e3ced6b08bf67cabc3e2f1736bfca3119bf000080bf7aedb2ba8bdf8c3c5988e8b9624778bf6ecc233ca36279be37413f3ee98b1cbf20d544bf000080bfbc2b5dbaa15f853c703298ba428a21bf22bc0f3c9c9546bf225c1e3ff60419bfb78c02bf000080bf0184e8b9c765833c26eab2bac585a8bef319f13b68ba71bfb9c2693ff12681be6df9a3be000080bffbef1730c765833c5121bcba51c55f367a86233cbcfc7fbfebff7f3fde62cfba8d1e51b7000080bf7d22bcbad91c8f3cd3d71e31ecf97fbf631d5f3c49e1e83650c526b9e3fb36bce9fb7fbf000080bfee9885baa25f853c7e2142ba45a34f3f584e133fc82ed7bd480db13e60d81dbf4b1035bf000080bfab0e9dba8bdf8c3cc31dccb94813493fd800033fcb3eb2be16c43a3ef2973abf27ef28bf000080bfe18466baa25f853c3f7b27ba71b64b3f355c0f3fc3226cbefc11d13e47fe46bf0308f5be000080bfe37e87ba1275893cda19b0b9fe64573f01c0ca3e0a4dbcbeb2c00d3e97d350bfbac60fbf000080bf7b7c27ba43f8823cc18266bafec3fe3e2c291b3fbeda1e3f9e33513f9390b3bde8d411bf000080bf452342baa25f853c4d9885badc7d0d3fe58b4b3f8ba77f3e3f933b3f1c4ca4be18a219bf000080bf9614b0b943f8823c3a7d87ba5b1b103e13cf083f835b553fc2c6673f5ed58a3ee04ba7be000080bff518ccb99035853c2f0c9dba561849be18b3793f9f50cdbdba14713f5cf6223e29bd97be000080bf804d17b0a25f853c7b768eba662d0db71c7b013f45d75c3f5a5b4b3f3826063f424d9dbe000080bf999d42acef9c873c5b22a5bae8729237d68e703f0022afbefab17f3fa8d388bc93bb3bbd000080bf8b23a5bad91c8f3c2f0b7cb0bb051a3fa6524c3f6c4701bd4c3821bc8c8003bd0bdb7fbf000080bfaf778eba5fb28b3ceadd8cb1f6ff673f1ec9d53eb24a87bdf323f93c018b61be7c9779bf000080bf8b0e9dba8bdf8c3c801bcc39897b2f3fb066333f88454a3e9bb380be1cfdf63ed4cf56bf000080bf067f87ba5fb28b3c6a14b039c5e43d3f81041f3f2975813e975524be9fcc073fa51655bf000080bf0f9985ba1175893c7a1e423a9bdf243fd5dc3b3f52485d3e8c0a05bf9882203f7b9114bf000080bfc58566ba1275893c1778273a590f243fd700423f54d4fa3d47bbf8be2b1e063ffe1c33bf000080bf452342ba1175893c2097853af0170d3f8cab403f1377b83e685e0fbf3f5b273f054802bf000080bf7b7c27bab20d873cb181663aedfe163fe88d433f1b16863e6ed926bfb44c243ff4e8cebe000080bf3219ccb9e0a0833c7f0c9d3a23888abde891693f2fb3ce3eb30675bf1acb603dee9c91be000080bf4b14b0b9b20d873c207d873a50de053e22c1413fbdef233f31b57cbf6722233e5ad2583c000080bf7c5730b182a0863c0621a53adaadbc37be017f3f313ab4bdecff7fbffd99efb84802cbba000080bf2b803db14108863c0d758e3a53ec043834d9393fcd0e303f2e107abf73ce163e91251fbe000080bf6920cc39e0a0833c250c9d3a40e2513e9940723f6902803e2e3e6fbfb605e83d36b7ac3e000080bf441ab039b20d873c3d7c873af4ff7a3e445e273f0644373f76f054bf593473bee26f003f000080bf3a1e423a5d4b863c4c97853adb166c3d4f175c3f87ea013f12db3cbfe7939cbe3e141a3f000080bf5978273a5d4b863cfa81663a1b2c1e3d8fef503f2d98133f5ab85dbf5f5785bed075da3e000080bf3297853ab20d873c041f423a52e08a3ed956713fe8c8463e75ca12bfedf973bb68bb513f000080bff181663ab20d873c6378273a9e77a03d5d357f3fb383c2bb895116bf0bbc503d39cf4e3f000080bf780d9d3acfc9853cfe1bcc39c839cc3dce5d783f0d38623e6694a6be9c4c36be36be6d3f000080bfb47d873a1262863c0215b039239517bdbc767f3f4452593de3119cbe4f477dbd5d4d733f000080bf1c23a53a1e07883c2f0b7cb04c197abe6c3b783fc9072fbc95db31bb304c293c43fc7f3f000080bf40778e3a1262863ceadd8cb12852f5be2972603f1a292bbda0fecc3d2aa4d03d2a607d3f000080bf780d9d3acfc9853c621cccb90dcb00bd0e86543fcb7e0ebf842c833e37840b3f3b604c3f000080bfb47d873ad0c9853ca818b0b96fabbabee83d603f3ebea1be4f1e783e9f68d53e3f48603f000080bf3297853a4e9d843c762042ba95a8703d5d8a583f64b807bfb1881f3f6082c43ed6712e3f000080bff181663a4e9d843c5e7a27ba963da3be19cd5c3fbf34c9beb827ff3ebb56013f605d343f000080bf6c1e423aef35823c0f9985ba36efdabc9d697c3f519f283e60fe593f5bb982bd8038053f000080bf5978273aef35823ced8666ba9b4233be45fd753f2db45b3e9df4503f3e0da23c7dcf133f000080bfaa20cc399035853c090c9dbaaab0d83eca88673f85155cbda3ba633f2b9ecebe7d305b3e000080bf281bb03943f8823cef7c87ba7c60473e81aa1c3f993b443f12e9543f116e04bff4964e3e000080bf999d42acef9c873c5b22a5bae8729237d68e703f0022afbe8e647e3fefd01cbd8a4bd7bd000080bf804d17b0a25f853c7b768eba662d0db71c7b013f45d75c3f4fa0443ff86a0dbf33d5a53e000080bffbef1730c765833c5121bcba51c55f367a86233cbcfc7fbf35917f3fc70f6ebd353317ba000080bfdc8ce839c765833c26eab2bab6dea53eb850053c4a2f72bff38f703f42a1e73dc141a53e000080bf77000831340167395b5dbcba5c856036ac3e8abb6cff7fbffcff7f3ff21d2fbab1ffcd36000080bf51d2e83934016739fd25b3ba086b9e3ed0e089bb736f73bffe6f733fa699393bbe699e3e000080bff76d5d3a34016739826298ba9861163f52f989bb172c4fbfc22a4f3f8bacbbbb9562163f000080bfac61983a34016739846b5dba20294f3f25368abba96516bfa466163f6425da3b58274f3f000080bfcd22b33a340167397dc9e8b9cc9b733f686488bb7d599dbecb5b9d3ec30c963b4d9b733f000080bf585bbc3a34016739eb48113072ff7f3f67d086bb00000000706ca0b7565098bb4bff7f3f000080bfcd22b33a34016739efcfe8396683733f675987bb50f09d3ea9f09dbeb2972ab6ef83733f000080bf7a61983a34016739a2695d3ad51f4f3fbdf487bb8072163f137316bfa7fea2ba0c204f3f000080bf296e5d3a34016739ab61983af38c163f185488bb9c0c4f3f3e0d4fbfde51bbbaed8c163f000080bf9f30983a60b4813c37285dba7ce04f3fe9b57e3bfb6715bf4077143f36ceda3d2cc04e3f000080bf42ecb23acfc9853cc786e8b90860783f67782a3c43d477beae84413ed5af173f3c77483f000080bf0e22bc3a1d07883cd3d71e3142f97f3f7ef66a3ce102bf35148e2b397f853cbca9fb7f3f000080bf42ecb23acfc9853cb189e839b622753f0e28023ca684933e722a8cbe424a93bed1f26a3f000080bf9f30983acfc9853c51275d3a6026503f8320283c7a01153f487514bf26ce95bd0cb74f3f000080bfc2255d3aeb45853ccf30983a1b1f193f1b5c1d3cad244d3f225949bffe343dbe12db163f000080bf418de839abae843c13ebb23a16a3963eab0a123ca4a8743f14576cbf91ce853e6c44903e000080bf94fe22b10a16873c1520bc3a16e91e3695ad5a3c2afa7f3f5df17fbf311eadbc3d229539000080bfc984e8b9abae843ce0eab23a42d599be604c0f3c5829743fae5873bf62ddadbdc0eb98be000080bfbc2b5dba4008863c9d30983a524b21bf5522cf3b4dca463f6ed909bf5f8a373f2eafe2be000080bf6e3298ba8bdf8c3c89265d3a0c105abf0dd0233c1e15063f386efdbef6bc9f3e169b4fbf000080bf15edb2ba8bdf8c3c4c89e839a30a75bf47cff83b8425943e55a18bbe91639f3ee40b69bf000080bf27265d3a4d9d843cd93198ba5272113f95c92b3ccda652bfeba6523f284da2bcdb61113f000080bf7700083193ccb7b8eb48113000000000000080bfa8dc97b57b7a73bf4ca7bbb4ec2a9e3e0000803f7700083193ccb7b8eb48113000000000000080bfa8dc97b5577b733f02a1bb349f259ebe0000803fb486673f7c450f3cb486673fa84b0f3c2c426a3fa84b0f3c30426a3f7c450f3cb5fd6c3fa84b0f3caefd6c3f7c450f3c4cb96f3fa84b0f3c4ab96f3f7c450f3cc174723fa84b0f3cc174723f7c450f3c32cb643f7c450f3c33cb643fa84b0f3cc20f623f7c450f3cc10f623fa84b0f3c46545f3f7c450f3c42545f3fa84b0f3cc7985c3f7c450f3cc9985c3fa84b0f3c26dd593f7c450f3c25dd593fa84b0f3cb621573f7c450f3cb621573fa84b0f3c2d66543f7c450f3c3166543fa84b0f3cc1aa513f7c450f3cc1aa513fa84b0f3c3aef4e3f7c450f3c3cef4e3fa84b0f3cb4334c3f7c450f3cb4334c3fa84b0f3c3e78493f7c450f3c3e78493fa84b0f3cbebc463f7c450f3cbebc463fa84b0f3c2f01443f7c450f3c2401443fa84b0f3ca545413f7c450f3cab45413fa84b0f3c458a3e3f7c450f3c438a3e3fa84b0f3cb6ce3b3f7c450f3cb7ce3b3fa84b0f3cb6ce3b3fc03f0f3c488a3e3fc03f0f3ca045413fc03f0f3c3801443fc03f0f3cbfbc463fc03f0f3c3f78493fc03f0f3cb4334c3fc03f0f3c39ef4e3fc03f0f3cc0aa513fc03f0f3c2966543fc03f0f3cb621573fc03f0f3c27dd593fc03f0f3cc7985c3fc03f0f3c49545f3fc03f0f3cc40f623fc03f0f3c32cb643fc03f0f3cb386673fc03f0f3c35426a3fc03f0f3ca9fd6c3fc03f0f3c49b96f3fc03f0f3cc174723fc03f0f3ca986673f9c758c3d9e86673f6017583d3b426a3f6017583d34426a3f9c758c3db3fd6c3f6017583db4fd6c3f9c758c3d4eb96f3f6017583d4db96f3f9c758c3dc174723f6017583dc274723f9c758c3d33cb643f9c758c3d33cb643f6017583dba0f623f9c758c3db40f623f6017583d46545f3f9c758c3d4a545f3f6017583dc3985c3f9c758c3dbe985c3f6017583d2bdd593f9c758c3d30dd593f6017583db621573f9c758c3db621573f6017583d2b66543f9c758c3d2666543f6017583dc4aa513f9c758c3dc8aa513f6017583d36ef4e3f9c758c3d31ef4e3f6017583dba334c3f9c758c3dbf334c3f6017583d3e78493f9c758c3d3e78493f6017583db8bc463f9c758c3db2bc463f6017583d2c01443f9c758c3d3201443f6017583da245413f9c758c3d9a45413f6017583d438a3e3f9c758c3d428a3e3f6017583db7ce3b3f9c758c3db7ce3b3f6017583d8c2d683f9ea9993da62d683ffeaa993d4e346b3ffeaa993de6336b3f9ea9993dbc3a6e3ffeaa993d943a6e3f9ea9993d5841713ffeaa993d1c41713f9ea9993db447743ffeaa993dbc47743f9ea9993d7027653f9ea9993d8627653ffeaa993d1421623f9ea9993d1921623ffeaa993d7f1a5f3f9ea9993dc51a5f3ffeaa993d1a145c3f9ea9993d64145c3ffeaa993dde0d593f9ea9993dde0d593ffeaa993d7c07563f9ea9993d8407563ffeaa993d1a01533f9ea9993d0c01533ffeaa993daafa4f3f9ea9993da9fa4f3ffeaa993d5af44c3f9ea9993d4af44c3ffeaa993d00ee493f9ea9993de6ed493ffeaa993dade7463f9ea9993d96e7463ffeaa993d9ce1433f9ea9993d94e1433ffeaa993d7adb403f9ea9993ddeda403ffeaa993de9d43d3f9ea9993d72d43d3ffeaa993d22ce3a3f9ea9993df9cd3a3ffeaa993d82c7373f9ea9993d7ac7373ffeaa993de4cd3a3f3eb9993d76c7373f3eb9993d4ad43d3f3eb9993dfbda403f3eb9993d4fe1433f3eb9993d90e7463f3eb9993df0ed493f3eb9993d47f44c3f3eb9993da0fa4f3f3eb9993d1601533f3eb9993d8c07563f3eb9993df60d593f3eb9993d50145c3f3eb9993d971a5f3f3eb9993d1b21623f3eb9993d8c27653f3eb9993de02d683f3eb9993d48346b3f3eb9993d043b6e3f3eb9993d4441713f3eb9993db147743f3eb9993d7c346b3f4ecd9a3de62d683f4ecd9a3dfa3a6e3f4ecd9a3d4a41713f4ecd9a3daf47743f4ecd9a3d78346b3fd1669f3dd62d683fd1669f3de23a6e3fd1669f3d4441713fd1669f3daf47743fd1669f3d9227653f4ecd9a3d3f21623f4ecd9a3dba1a5f3f4ecd9a3d4e145c3f4ecd9a3dee0d593f4ecd9a3d8c07563f4ecd9a3d2001533f4ecd9a3daafa4f3f4ecd9a3d4cf44c3f4ecd9a3de7ed493f4ecd9a3d8ae7463f4ecd9a3d2de1433f4ecd9a3dbada403f4ecd9a3d4bd43d3f4ecd9a3ddfcd3a3f4ecd9a3d74c7373f4ecd9a3ddfcd3a3fd1669f3d75c7373fd1669f3d42d43d3fd1669f3d96da403fd1669f3d3de1433fd1669f3d8ae7463fd1669f3de8ed493fd1669f3d56f44c3fd1669f3db2fa4f3fd1669f3d1a01533fd1669f3d8c07563fd1669f3dfa0d593fd1669f3d4e145c3fd1669f3dd71a5f3fd1669f3d3c21623fd1669f3d9227653fd1669f3d8c07563f812aa53d2201533f812aa53dee0d593f812aa53d4c145c3f812aa53de51a5f3f812aa53d3821623f812aa53d9227653f812aa53de02d683f812aa53d56346b3f812aa53dea3a6e3f812aa53d5641713f812aa53dae47743f812aa53d70346b3fe4db093ff02d683fe4db093fc03a6e3fe4db093f4e41713fe4db093fae47743fe4db093f9227653fe4db093f6b346b3f4ea41f3ff42d683f4ea41f3f66346b3f416c243ffa2d683f416c243fc03a6e3f416c243fc03a6e3f4ea41f3f4e41713f416c243f4e41713f4ea41f3fae47743f416c243fae47743f4ea41f3f9227653f4ea41f3f9227653f416c243f3621623f4ea41f3f3c21623f416c243fd01a5f3f4ea41f3fd81a5f3f416c243f75145c3f4ea41f3f6e145c3f416c243fe30d593f4ea41f3fe20d593f416c243f8c07563f4ea41f3f8c07563f416c243f1601533f4ea41f3f1401533f416c243fc1fa4f3f4ea41f3fc6fa4f3f416c243f5cf44c3f4ea41f3f54f44c3f416c243feaed493f4ea41f3fe6ed493f416c243f89e7463f4ea41f3f88e7463f416c243f26e1433f4ea41f3f21e1433f416c243fabda403f4ea41f3fb1da403f416c243f3ad43d3f4ea41f3f2ed43d3f416c243ff0cd3a3f4ea41f3ff0cd3a3f416c243f74c7373f4ea41f3f75c7373f416c243f74c7373fe4db093fefcd3a3fe4db093f73c7373f812aa53dd4cd3a3f812aa53d4ed43d3f812aa53dbada403f812aa53d39e1433f812aa53d89e7463f812aa53deaed493f812aa53d4af44c3f812aa53db5fa4f3f812aa53da5da403fe4db093f2ce1433fe4db093f8ae7463fe4db093feded493fe4db093f63f44c3fe4db093fbcfa4f3fe4db093f1801533fe4db093f8c07563fe4db093fe40d593fe4db093f7c145c3fe4db093fc61a5f3fe4db093f3021623fe4db093f47d43d3fe4db093fca79523ffaad993d2647743ffaad993d
+  m_CompressedMesh:
+    m_Vertices:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_UV:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_Normals:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_Tangents:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_Weights:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_NormalSigns:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_TangentSigns:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_FloatColors:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_BoneIndices:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_Triangles:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_UVInfo: 0
+  m_LocalAABB:
+    m_Center: {x: -3.2770913E-08, y: 0.008691084, z: -4.4703484E-08}
+    m_Extent: {x: 0.0014370813, y: 0.008778727, z: 0.0014370637}
+  m_MeshUsageFlags: 1
+  m_BakedConvexCollisionMesh:
+  m_BakedTriangleCollisionMesh:
+  m_MeshOptimized: 1

@@ -1,0 +1,24 @@
+// Metal-compatible implementation of the project's EyeAdaptationComponent contract.
+#pragma kernel KEyeHistogram
+
+Texture2D<float4> _Source;
+RWStructuredBuffer<uint> _Histogram;
+float4 _ScaleOffsetRes;
+
+groupshared uint bins[64];
+
+[numthreads(16, 16, 1)]
+void KEyeHistogram(uint3 pixel : SV_DispatchThreadID, uint lane : SV_GroupIndex)
+{
+    if (lane < 64) bins[lane] = 0;
+    GroupMemoryBarrierWithGroupSync();
+    if (pixel.x < (uint)_ScaleOffsetRes.z && pixel.y < (uint)_ScaleOffsetRes.w)
+    {
+        float3 rgb = _Source.Load(int3(pixel.xy, 0)).rgb;
+        float luminance = max(dot(rgb, float3(0.2126, 0.7152, 0.0722)), 1e-6);
+        float scaled = saturate(log2(luminance) * _ScaleOffsetRes.x + _ScaleOffsetRes.y);
+        InterlockedAdd(bins[min((uint)(scaled * 64), 63u)], 1u);
+    }
+    GroupMemoryBarrierWithGroupSync();
+    if (lane < 64) InterlockedAdd(_Histogram[lane], bins[lane]);
+}
