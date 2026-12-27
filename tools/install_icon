@@ -1,0 +1,77 @@
+#!/usr/bin/swift
+// Usage: install_icon <Unity visionOS export folder> [preview.png]
+// Keep VR_Kanojo.ico alongside this script. The PC art stays unchanged.
+import Foundation
+import CoreGraphics
+import ImageIO
+
+func fail(_ message: String) -> Never {
+    FileHandle.standardError.write(Data((message + "\n").utf8))
+    exit(1)
+}
+let args = CommandLine.arguments
+guard (2...3).contains(args.count) else { fail("Usage: install_icon <Unity visionOS export folder> [preview.png]") }
+let folder = URL(fileURLWithPath: args[1], isDirectory: true)
+let original = URL(fileURLWithPath: #filePath).resolvingSymlinksInPath()
+    .deletingLastPathComponent().appendingPathComponent("VR_Kanojo.ico")
+let stack = folder.appendingPathComponent("Unity-VisionOS/Images.xcassets/AppIcon.solidimagestack")
+let fm = FileManager.default
+guard fm.fileExists(atPath: stack.appendingPathComponent("Contents.json").path) else {
+    fail("Unity AppIcon.solidimagestack missing in \(folder.path)")
+}
+guard let source = CGImageSourceCreateWithURL(original as CFURL, nil),
+      let icon = (0..<CGImageSourceGetCount(source)).compactMap({CGImageSourceCreateImageAtIndex(source,$0,nil)})
+        .max(by: { $0.width < $1.width }), icon.width == 256, icon.height == 256
+else { fail("Missing original 256-pixel image in \(original.path)") }
+
+let size = 1024
+let frame = CGRect(x: 0, y: 0, width: size, height: size)
+// 696 * sqrt(2) < 1024. All four PC corners stay within the system's circle.
+let inner = frame.insetBy(dx: 164, dy: 164)
+let srgb = CGColorSpace(name: CGColorSpace.sRGB)!
+func pixels(underlay: Bool, portrait: Bool) -> CGImage {
+    let alpha: CGImageAlphaInfo = underlay ? .noneSkipLast : .premultipliedLast
+    guard let ctx = CGContext(data: nil, width: size, height: size, bitsPerComponent: 8,
+                              bytesPerRow: size*4, space: srgb, bitmapInfo: alpha.rawValue)
+        else { fail("Could not allocate icon bitmap") }
+    if underlay {
+        // Extend the exact RGB sampled at the PC icon's four edge midpoints.
+        ctx.setFillColor(red: 41.0/255, green: 180.0/255, blue: 233.0/255, alpha: 1)
+        ctx.fill(frame)
+    } else { ctx.clear(frame) }
+    if portrait {
+        ctx.interpolationQuality = .high
+        ctx.draw(icon, in: inner)
+    }
+    return ctx.makeImage()!
+}
+
+func save(_ image: CGImage, to url: URL) {
+    let buffer = NSMutableData()
+    guard let target = CGImageDestinationCreateWithData(buffer, "public.png" as CFString, 1, nil)
+        else { fail("PNG generator unavailable") }
+    CGImageDestinationAddImage(target, image, nil)
+    guard CGImageDestinationFinalize(target) else { fail("Could not encode PNG") }
+    do { try (buffer as Data).write(to: url, options: .atomic) }
+    catch { fail(error.localizedDescription) }
+}
+for layer in ["Front", "Back"] {
+    let dst = stack.appendingPathComponent("\(layer).solidimagestacklayer/Content.imageset")
+    let name = "Windows\(layer).png"
+    let json = dst.appendingPathComponent("Contents.json")
+    guard fm.fileExists(atPath: json.path) else { fail("Missing Unity layer \(json.path)") }
+    let content = try JSONSerialization.jsonObject(with: Data(contentsOf: json)) as? [String: Any]
+    let prior = (content?["images"] as? [[String:Any]])?.compactMap { $0["filename"] as? String } ?? []
+    guard prior.allSatisfy({ $0 == name }) else { fail("Preserving existing custom artwork in \(json.path)") }
+    save(pixels(underlay: layer == "Back", portrait: layer == "Front"), to: dst.appendingPathComponent(name))
+    let catalog: [String: Any] = [
+        "images": [["filename":name, "idiom":"vision", "scale":"2x"]],
+        "info": ["author":"xcode", "version":1],
+    ]
+    try JSONSerialization.data(withJSONObject: catalog, options: [.prettyPrinted,.sortedKeys])
+        .write(to: json, options: .atomic)
+}
+if args.count == 3 {
+    save(pixels(underlay: true, portrait: true), to: URL(fileURLWithPath: args[2]))
+}
+print("WINDOWS_ICON source=256x256 size=1024x1024 layers=Front,Back")

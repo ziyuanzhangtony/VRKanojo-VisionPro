@@ -1,0 +1,18 @@
+internal struct IndexRect
+{
+	public int j0;
+
+	public int i0;
+
+	public int j1;
+
+	public int i1;
+
+	public IndexRect(int j0, int i0, int j1, int i1)
+	{
+		this.j0 = j0;
+		this.i0 = i0;
+		this.j1 = j1;
+		this.i1 = i1;
+	}
+}

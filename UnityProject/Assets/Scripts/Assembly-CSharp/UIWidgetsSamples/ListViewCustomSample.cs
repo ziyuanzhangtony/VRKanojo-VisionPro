@@ -1,0 +1,47 @@
+using System;
+using UIWidgets;
+
+namespace UIWidgetsSamples
+{
+	public class ListViewCustomSample : ListViewCustom<ListViewCustomSampleComponent, ListViewCustomSampleItemDescription>
+	{
+		private bool isStartedListViewCustomSample;
+
+		private Comparison<ListViewCustomSampleItemDescription> itemsComparison = (ListViewCustomSampleItemDescription x, ListViewCustomSampleItemDescription y) => x.Name.CompareTo(y.Name);
+
+		protected override void Awake()
+		{
+			Start();
+		}
+
+		public override void Start()
+		{
+			if (!isStartedListViewCustomSample)
+			{
+				isStartedListViewCustomSample = true;
+				base.Start();
+				DataSource.Comparison = itemsComparison;
+			}
+		}
+
+		protected override void SetData(ListViewCustomSampleComponent component, ListViewCustomSampleItemDescription item)
+		{
+			component.SetData(item);
+		}
+
+		protected override void HighlightColoring(ListViewCustomSampleComponent component)
+		{
+			component.Coloring(HighlightedColor, HighlightedBackgroundColor, FadeDuration);
+		}
+
+		protected override void SelectColoring(ListViewCustomSampleComponent component)
+		{
+			component.Coloring(base.SelectedColor, base.SelectedBackgroundColor, FadeDuration);
+		}
+
+		protected override void DefaultColoring(ListViewCustomSampleComponent component)
+		{
+			component.Coloring(base.DefaultColor, base.DefaultBackgroundColor, FadeDuration);
+		}
+	}
+}
