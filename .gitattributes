@@ -1,0 +1,14 @@
+# Keep serialized Unity data and the original Windows resources byte-for-byte.
+* -text
+*.cs diff=csharp
+*.unity3d binary
+*.resS binary
+*.resource binary
+*.dll binary
+*.png binary
+*.jpg binary
+*.bmp binary
+*.ico binary
+*.mp4 binary
+*.xz binary
+*.dat binary
