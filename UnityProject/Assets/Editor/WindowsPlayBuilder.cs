@@ -142,6 +142,7 @@ public static class WindowsPlayBuilder
         p.body.transform.SetPositionAndRotation(src.body,Quaternion.Euler(0,src.yaw,0));
         src.reference.SampleAnimation(p.body,0);
         UnityEngine.Debug.Log($"PC_PLAY_BUILD {index} graph={src.controller.name} actions={list.Count} head={p.head.position:F3} nose={a.nose.position:F3} camera={src.camera:F3}");
+        WindowsContactBuilder.Attach(a,index);
         return a;
     }
 }

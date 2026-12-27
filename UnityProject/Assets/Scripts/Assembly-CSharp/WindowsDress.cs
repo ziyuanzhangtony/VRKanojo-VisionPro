@@ -35,17 +35,30 @@ public sealed class WindowsDress : MonoBehaviour
         Debug.Log($"PC_DRESS start auto={autoPlay} pose={pose.name} eye={player.eye.transform.position:F3}");
     }
 
+    internal void SpatialMenu()
+    {
+        WindowsSpatialMenu.Begin(status.text, (open ? 10 : 0) + worn + 1);
+        WindowsSpatialMenu.Add(drawerText.text, () => Choose(0));
+        for (int i = 0; i < Styles.Length; i++)
+        {
+            int style = i;
+            WindowsSpatialMenu.Add((worn == style ? "摘下" : "") + Styles[style], () => Choose(style + 1));
+        }
+        WindowsSpatialMenu.Add("摘下眼镜", () => Choose(5));
+        WindowsSpatialMenu.Add("返回标题", () => Choose(6));
+    }
+
     void Update()
     {
         if (done) return;
         float t = Time.unscaledTime - started;
         pose.SampleAnimation(player.body, Mathf.Repeat(t * .5f,pose.length));
-        if (autoPlay)
+        if (!WindowsSpatialMenu.Active && autoPlay)
         {
             while (!done && step < DemoTimes.Length && t >= DemoTimes[step])
                 Choose(DemoActions[step++]);
         }
-        else
+        else if (!WindowsSpatialMenu.Active)
         {
             bool click = Input.GetMouseButtonDown(0);
             var eye = player.eye;

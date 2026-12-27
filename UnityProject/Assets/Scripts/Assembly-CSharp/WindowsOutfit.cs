@@ -25,8 +25,17 @@ public sealed class WindowsOutfit : MonoBehaviour
     {
         return requested==2 ? scene!="VR_Houshi" && scene!="VR_Sonyu" && scene!="aibu" : requested==0;
     }
+    // Keep this independent of outfit state so toggling clothes cannot
+    // re-enable an overlay on the eight paired actions.
+    public static bool UsesOverlay(string scene) =>
+        scene!="VR_Houshi" && scene!="VR_Sonyu" && scene!="aibu" && scene!="aibu 3rd";
     void Awake()
     {
+        if(!UsesOverlay(gameObject.scene.name))
+        {
+            if(cover) cover.SetActive(false);
+            return;
+        }
         // LessonSkin owns skin instances. Only the animated overlay belongs here.
         var block=new Material(overlay);
         block.mainTexture=tiles[0];
@@ -77,13 +86,14 @@ public sealed class WindowsOutfit : MonoBehaviour
         socks.SetActive(S(10)==0);
         ribbon.SetActive(A(4) && !story);
         watch.SetActive(A(10) && !story);
-        cover.SetActive(l!=0);
-        if(t==2 && (!mask || !mask.sharedMaterial || !mask.sharedMaterial.shader.isSupported))
+        bool allowOverlay=UsesOverlay(scene);
+        if(cover) cover.SetActive(allowOverlay && l!=0);
+        if(allowOverlay && t==2 && (!mask || !mask.sharedMaterial || !mask.sharedMaterial.shader.isSupported))
         {
             gameObject.SetActive(false);
             UnityEngine.Debug.LogError("PC_OUTFIT original overlay unavailable");
             return;
         }
-        UnityEngine.Debug.Log($"PC_OUTFIT scene={scene} setting={(mode==1?"auto":"saved")} top={t} bottom={b} inner={u},{l} socks={S(10)} accessories={ribbon.activeSelf},{watch.activeSelf} overlay={cover.activeSelf} bath={isBath}");
+        UnityEngine.Debug.Log($"PC_OUTFIT scene={scene} setting={(mode==1?"auto":"saved")} top={t} bottom={b} inner={u},{l} socks={S(10)} accessories={ribbon.activeSelf},{watch.activeSelf} overlay={cover && cover.activeSelf} bath={isBath}");
     }
 }

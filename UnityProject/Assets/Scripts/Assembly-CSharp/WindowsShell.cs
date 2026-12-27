@@ -35,7 +35,31 @@ public sealed class WindowsShell : MonoBehaviour
     static bool night,fromLesson;
     // Explicit test launch only. Keep the device's tracked XR camera and inputs.
     static bool pairRun;
-    bool autoPath => pairRun || simulator && (Check=="scenes" || Check=="overview" || Check=="hscene" || Check=="showcase");
+    // Existing pairs launchers must not replay synthetic input on hardware.
+    public bool HandTest => Check=="hands" || (!simulator && Check=="pairs");
+    public bool UseNativeMenus => !simulator || HandTest || Check=="menu" ||
+        (string.IsNullOrEmpty(Check) && Environment.GetEnvironmentVariable("VRK_SIM_PAD")!="1");
+    static bool visitAll;
+    float activeSeconds;
+    bool paused;
+    void OnApplicationPause(bool value) { paused=value; }
+    void OnDisable() { if(UseNativeMenus && !play) WindowsSpatialMenu.Clear(); }
+    public int HandPage => Id==15 ? action : Id==16 ? action+3 : 7;
+    public void SelectHandPage(int delta)
+    {
+        if(!HandTest || changing || !play || !play.ready || (delta!=-1 && delta!=1)) return;
+        visitAll=false; // Explicit navigation always takes priority.
+        int n=(HandPage+delta+8)%8;
+        UnityEngine.Debug.Log($"PC_HAND_PAGE page={n+1} manual=1");
+        EnterHandPage(n);
+    }
+
+    void EnterHandPage(int n)
+    {
+        action=n<3?n:n<7?n-3:0;
+        Go(n<3?"VR_Houshi":n<7?"VR_Sonyu":"aibu 3rd");
+    }
+    bool autoPath => simulator && (pairRun || Check=="scenes" || Check=="overview" || Check=="hscene" || Check=="showcase");
     bool runChapter;
     int Id => gameObject.scene.buildIndex;
     public bool Ready => card ? fade && fade.isActiveAndEnabled && !string.IsNullOrEmpty(nextScene) :
@@ -73,7 +97,7 @@ public sealed class WindowsShell : MonoBehaviour
         if(activity) activity.autoPlay=autoPath;
         if(dress) dress.autoPlay=autoPath;
         if(play) { play.autoPlay=autoPath; play.action=action; play.night=night; play.selectedLesson=fromLesson; }
-        AutoInput=simulator && Environment.GetEnvironmentVariable("VRK_MANUAL")!="1";
+        AutoInput=simulator && !UseNativeMenus && Environment.GetEnvironmentVariable("VRK_MANUAL")!="1";
     }
     public static int Replay(LessonGesture detector,float time,bool no)
     {
@@ -103,7 +127,19 @@ public sealed class WindowsShell : MonoBehaviour
         UnityEngine.Debug.Log($"PC_SCENE {level} index={gameObject.scene.buildIndex} scenes={SceneManager.sceneCountInBuildSettings} product={Application.productName}");
         if(level=="Init2")
         {
-            if(Check=="pairs")
+            if(HandTest)
+            {
+                pairRun=night=fromLesson=false;
+                entry=null;
+                visitAll=Environment.GetEnvironmentVariable("VRK_VISIT_EIGHT")=="1";
+                int page=1;
+                if(!visitAll && int.TryParse(Environment.GetEnvironmentVariable("VRK_HAND_PAGE"),out int startPage)
+                    && startPage>=1 && startPage<=8) page=startPage;
+                UnityEngine.Debug.Log($"PC_HAND_RUN auto=0 replay=0 pad=0 page={page}");
+                EnterHandPage(page-1);
+                return;
+            }
+            if(simulator && Check=="pairs" && Environment.GetEnvironmentVariable("VRK_MANUAL")!="1")
             {
                 pairRun=true;
                 action=0;
@@ -121,6 +157,7 @@ public sealed class WindowsShell : MonoBehaviour
                 if(Check=="touch") { Go("InteractiveRoute"); return; }
                 if(Check.StartsWith("entry-")) { Go(Check.Substring(6)); return; }
             }
+            if(simulator && Check=="menu") { Go("Title"); return; }
             // visionOS provides the headset itself, no OVR hardware prompt.
             if (Check=="question" || Check=="question-no" || Check=="arrival" || Check=="arrival-no" || Check=="reading" || Check=="intro" ||
                 !string.IsNullOrEmpty(Environment.GetEnvironmentVariable("VRK_LESSON_TEST")))
@@ -133,7 +170,7 @@ public sealed class WindowsShell : MonoBehaviour
             else Go("Logo");
             return;
         }
-        if(level=="Title") { pairRun=false; action=0; night=fromLesson=false; entry=null; }
+        if(level=="Title") { visitAll=false; pairRun=false; action=0; night=fromLesson=false; entry=null; }
         if(WindowsOverview.Contains(Id))
         {
             if(activity)
@@ -194,6 +231,10 @@ public sealed class WindowsShell : MonoBehaviour
         for(int i=0;i<buttons.Length;i++)
         {
             var dest=routes[i];
+            // Enable the existing free-lesson button in the manual menu at
+            // runtime. It is the path back to the paired scenes from Title.
+            if(UseNativeMenus && level=="Title" && dest=="TrueLesson")
+                buttons[i].gameObject.SetActive(true);
             buttons[i].interactable=!string.IsNullOrEmpty(dest) && dest!="Config";
             buttons[i].onClick.AddListener(()=>Go(dest));
         }
@@ -225,6 +266,7 @@ public sealed class WindowsShell : MonoBehaviour
         if(Check=="showcase" && level=="SetHMD") where="Logo";
         if(where=="Quit") { if(Check=="devices" || Check=="showcase") where="Title"; else { Application.Quit(); return; } }
         changing=true;
+        if(UseNativeMenus && !play) WindowsSpatialMenu.Clear();
         if(play) play.PrepareForTransition();
         if(where.StartsWith("VK_Adv:") || where.StartsWith("Interactive:")) entry=where;
         string target=where.Split(':')[0];
@@ -235,6 +277,32 @@ public sealed class WindowsShell : MonoBehaviour
     void Update()
     {
         if(changing) return;
+        if(play && play.HandMode)
+        {
+            // The optional headset tour changes scenes only. It never synthesizes
+            // a gesture, invokes a panel command or records lesson progress.
+            if(visitAll && HandTest && play.HandActive && !paused)
+            {
+                activeSeconds+=Mathf.Min(Time.unscaledDeltaTime,.10f);
+                if(activeSeconds>=14f)
+                {
+                    int page=HandPage;
+                    UnityEngine.Debug.Log($"PC_HAND_VISITED page={page+1} index={Id} action={action} manual=1");
+                    if(page==7)
+                    {
+                        visitAll=false;
+                        UnityEngine.Debug.Log("PC_PAIR_DONE count=8");
+                        Go("Title");
+                    }
+                    else
+                    {
+                        EnterHandPage(page+1);
+                    }
+                }
+            }
+            return;
+        }
+        if(UseNativeMenus && WindowsSpatialMenu.Tick(this)) return;
         if(simulator && level=="Title" && (Input.GetKeyDown(KeyCode.V) || Input.GetKeyDown(KeyCode.H) || Input.GetKeyDown(KeyCode.B)))
         {
             Go(Input.GetKeyDown(KeyCode.V) ? "CharaViewer" : Input.GetKeyDown(KeyCode.H) ? "TrueLesson" : "VK_Adv_Bathroom"); return;

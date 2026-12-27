@@ -26,7 +26,7 @@ public sealed partial class WindowsPlay
     }
     void ActionTick()
     {
-        if(!autoPlay && phase!=3)
+        if(!HandMode && !autoPlay && phase!=3)
         {
             bool next=Input.GetKeyDown(KeyCode.RightArrow) || Input.GetMouseButtonDown(2) || Input.GetKeyDown(KeyCode.JoystickButton3);
             bool prev=Input.GetKeyDown(KeyCode.LeftArrow) || Input.GetKeyDown(KeyCode.JoystickButton2);
@@ -37,9 +37,9 @@ public sealed partial class WindowsPlay
         float dt=Time.deltaTime;
         if(loop)
         {
-            var wheel=Input.GetAxis("Mouse ScrollWheel")*.8f;
-            if(Input.GetKeyDown(KeyCode.UpArrow)) wheel+=.25f;
-            if(Input.GetKeyDown(KeyCode.DownArrow)) wheel-=.25f;
+            var wheel=HandMode ? 0 : Input.GetAxis("Mouse ScrollWheel")*.8f;
+            if(!HandMode && Input.GetKeyDown(KeyCode.UpArrow)) wheel+=.25f;
+            if(!HandMode && Input.GetKeyDown(KeyCode.DownArrow)) wheel-=.25f;
             loopRate=Mathf.Clamp(loopRate+wheel,.75f,5);
             progress+=dt*Mathf.Lerp(.025f,.10f,Mathf.InverseLerp(.75f,5,loopRate));
             if(progress>=1)

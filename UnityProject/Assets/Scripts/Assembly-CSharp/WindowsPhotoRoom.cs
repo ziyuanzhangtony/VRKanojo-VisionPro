@@ -141,8 +141,25 @@ public sealed class WindowsPhotoRoom : MonoBehaviour
             button.GetComponent<RawImage>().color = active ? new Color(.78f, .93f, 1) : Color.white;
     }
 
+    internal void SpatialMenu()
+    {
+        int pages = Mathf.Max(1, (files.Count + photos.Length - 1) / photos.Length);
+        WindowsSpatialMenu.Begin(files.Count == 0 ? "相册 · 暂无照片" : $"相册 · {page+1} / {pages}", page + 1);
+        WindowsSpatialMenu.Add("上一页", previous);
+        WindowsSpatialMenu.Add("下一页", next);
+        for (int i = 0; i < photos.Length; i++)
+        {
+            var slot = photos[i];
+            if (!slot.gameObject.activeInHierarchy || !slot.texture) continue;
+            bool enlarged = selected.gameObject.activeSelf && printMaterial.mainTexture == slot.texture;
+            WindowsSpatialMenu.Add((enlarged ? "收起照片 " : "照片 ") + (page * photos.Length + i + 1), slot.GetComponent<Button>());
+        }
+        WindowsSpatialMenu.Add("返回标题", back);
+    }
+
     void Update()
     {
+        if (WindowsSpatialMenu.Active) return;
         float now = Time.unscaledTime;
         if (tour)
         {

@@ -73,9 +73,14 @@ public static class WindowsOutfitBuilder
         o.automaticByDefault=string.Equals(Environment.GetEnvironmentVariable("VRK_SDK")?.Trim(),"device",StringComparison.OrdinalIgnoreCase);
         o.configured=Slots(cfg,"FemaleClothesState",3);
         o.accessories=Slots(cfg,"FemaleAccessoryState",2);
-        o.overlay=Shader.Find("Unlit/Texture");
-        if(!o.overlay) throw new BuildFailedException("No original mask texture pass");
-        o.tiles=Enumerable.Range(0,4).Select(i=>(Texture)Load<Texture2D>(Chara+$"etc/cf_t_mnpb_00_{i:D2}.bmp")).ToArray();
+        bool withOverlay=WindowsOutfit.UsesOverlay(p.gameObject.scene.name);
+        if(withOverlay)
+        {
+            o.overlay=Shader.Find("Unlit/Texture");
+            if(!o.overlay) throw new BuildFailedException("No original mask texture pass");
+            o.tiles=Enumerable.Range(0,4).Select(i=>(Texture)Load<Texture2D>(Chara+$"etc/cf_t_mnpb_00_{i:D2}.bmp")).ToArray();
+        }
+        else o.tiles=Array.Empty<Texture>();
         var skins=root.GetComponentsInChildren<SkinnedMeshRenderer>(true);
         o.full=skins.Single(s=>s.name=="cf_O_body_01").gameObject;
         o.detail=skins.Single(s=>s.name=="cf_O_body_00").gameObject;
@@ -108,7 +113,8 @@ public static class WindowsOutfitBuilder
         o.bottom=Group("N_bot_d");o.bottomAlt=Group("N_bot_n");
         o.upper=Group("bra_d");o.upperAlt=Group("bra_n");
         o.lower=Group("shorts_d");o.lowerAlt=Group("shorts_n");
-        o.socks=Group("N_socks");o.cover=Group("N_mnpb");
+        o.socks=Group("N_socks");
+        if(withOverlay) o.cover=Group("N_mnpb");
         int countBones=0;
         // Some extracted prefabs have duplicate transform IDs. Reference the
         // original mesh and material GUIDs and resolve ordered bone path hashes.
@@ -171,8 +177,8 @@ public static class WindowsOutfitBuilder
         Import(Lookup("bra",207000,2),n=>n.EndsWith("_d")?o.upper:o.upperAlt);
         Import(Lookup("shorts",208000,3),n=>n.EndsWith("_d")?o.lower:o.lowerAlt);
         Import(Lookup("socks",214000,9),n=>o.socks);
-        Import(Chara+"female/cf_base/p_cf_body_mnpb.prefab",n=>n=="cf_O_mnpb"?o.cover:null);
-        if(!o.mask || o.top.transform.childCount<2 || o.bottom.transform.childCount<1) throw new BuildFailedException("Incomplete Windows dress");
+        if(withOverlay) Import(Chara+"female/cf_base/p_cf_body_mnpb.prefab",n=>n=="cf_O_mnpb"?o.cover:null);
+        if((withOverlay && !o.mask) || o.top.transform.childCount<2 || o.bottom.transform.childCount<1) throw new BuildFailedException("Incomplete Windows dress");
         // Keep the original PC material on each mesh. Collect even the hidden
         // variants at export so changing outfit never changes the light model.
         var skin=p.body.GetComponent<LessonSkin>();

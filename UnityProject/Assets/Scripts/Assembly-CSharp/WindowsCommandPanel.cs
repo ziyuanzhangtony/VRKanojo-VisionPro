@@ -115,7 +115,7 @@ public sealed class WindowsCommandPanel : MonoBehaviour
         }
     }
 
-    void Hover(int target)
+    public void Hover(int target)
     {
         if (target==hovered) return;
         hovered=target;
@@ -142,6 +142,18 @@ public sealed class WindowsCommandPanel : MonoBehaviour
         Emit(value);
     }
 
+    public void HandPress(int value,float axisStep)
+    {
+        if(!host || !host.HandActive || leaving || command==null) return;
+        if(value==Faster || value==Slower)
+        {
+            wheelDelta=axisStep;
+            command(value);
+            wheelDelta=0;
+        }
+        else SelectCommand(value);
+    }
+
     void Emit(int value)
     {
         if (leaving || command==null) return;
@@ -165,7 +177,7 @@ public sealed class WindowsCommandPanel : MonoBehaviour
         panel.SetPositionAndRotation(commandPose.position,commandPose.rotation);
         panel.localScale=Vector3.one*.001f;
         if (gauge) gauge.transform.SetPositionAndRotation(heartPose.position,heartPose.rotation);
-        bool adapt=recenter || WindowsShell.AutoInput || !Fits();
+        bool adapt=recenter || (host && host.HandMode) || WindowsShell.AutoInput || !Fits();
         if (adapt)
         {
             // Derive a fixed room-space surface. A head-locked surface
@@ -173,9 +185,14 @@ public sealed class WindowsCommandPanel : MonoBehaviour
             var eyeTr=eye.transform;
             float height=2*Mathf.Tan(Mathf.Clamp(eye.fieldOfView,40,100)*Mathf.Deg2Rad*.5f);
             float width=height*Mathf.Clamp(eye.aspect,.75f,2);
-            float distance=.56f;
+            float distance=host && host.HandMode?.50f:.56f;
             float size=Mathf.Min(.00072f,distance*width*.23f/300,distance*height*.55f/panel.rect.height);
             var offset=new Vector3(Mathf.Min(.31f,distance*width*.285f),-distance*height*.04f,distance);
+            if(host && host.HandMode)
+            {
+                offset=new Vector3(.196f,-.068f,distance);
+                size=.00056f;
+            }
             panel.SetPositionAndRotation(eyeTr.TransformPoint(offset),eyeTr.rotation*Quaternion.Euler(0,14,0));
             panel.localScale=Vector3.one*size;
             if (gauge)
@@ -211,7 +228,7 @@ public sealed class WindowsCommandPanel : MonoBehaviour
     }
 
     // -2 consumes clicks on the frame without passing them to the scene.
-    int Hit(Ray ray)
+    public int Hit(Ray ray)
     {
         if (!visible) return -1;
         if (!new Plane(panel.forward,panel.position).Raycast(ray,out float d)) return -1;
@@ -231,6 +248,7 @@ public sealed class WindowsCommandPanel : MonoBehaviour
         float now=Time.unscaledTime;
         if (now-started<.18f) return;
         if (!placed || (host && host.action!=action)) Place(false);
+        if (host && host.HandMode) return;
         if (Input.GetKeyDown(KeyCode.Tab))
         {
             TogglePanel();

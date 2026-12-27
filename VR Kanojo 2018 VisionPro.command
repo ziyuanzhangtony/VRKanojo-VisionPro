@@ -19,9 +19,17 @@ case "${1:-}" in
         [[ "${2:-}" =~ ^(11|12|1[5-9]|2[2-5]|2[7-9])$ ]] || { echo '请选择 11、12、15–19、22–25 或 27–29'; exit 2; }
         export SIMCTL_CHILD_VRK_PC_CHECK="scene-$2"; shift 2 ;;
     --bootcheck) export SIMCTL_CHILD_VRK_PC_CHECK=cold; shift ;;
+    --hands|--group)
+        if [[ "$1" == --group ]]; then
+            [[ "${2:-}" = [1-8] ]] || { echo '请选择动作组 1–8'; exit 2; }
+            export SIMCTL_CHILD_VRK_HAND_PAGE="$2" SIMCTL_CHILD_VRK_VISIT_EIGHT=0
+            shift
+        fi
+        export SIMCTL_CHILD_VRK_PC_CHECK=hands SIMCTL_CHILD_VRK_MANUAL=1 SIMCTL_CHILD_VRK_SIM_PAD=0 SIMCTL_CHILD_VRK_OUTFIT=auto
+        shift ;;
     --manual) export SIMCTL_CHILD_VRK_MANUAL=1; shift ;;
     --tour|--tour-no|--showcase|--pairs|--scenes|--hscene|--overview|--route|--touch|--scan|--question|--question-no|--tutorial|--devices|--photo|--credits) export SIMCTL_CHILD_VRK_PC_CHECK="${1#--}"; shift ;;
-    --help|-h) echo 'VR Kanojo 2018 VisionPro.command [--scene ID|--page 1..9|--build|--device|--tour|--tour-no|--showcase|--pairs|--scenes|--hscene|--overview|--route|--touch|--scan|--auto-outfit|--manual|--question|--question-no|--tutorial|--devices|--photo|--credits|--bootcheck] [1|2|3]'; exit ;;
+    --help|-h) echo 'VR Kanojo 2018 VisionPro.command [--hands|--group 1..8|--scene ID|--page 1..9|--build|--device|--tour|--tour-no|--showcase|--pairs|--scenes|--hscene|--overview|--route|--touch|--scan|--auto-outfit|--manual|--question|--question-no|--tutorial|--devices|--photo|--credits|--bootcheck] [1|2|3]'; exit ;;
 esac
 if (( $# )); then
     [[ "$1" = [123] ]] || { echo '机位可选 1、2 或 3'; exit 2; }
@@ -40,6 +48,7 @@ if [[ "$sdk" == xrsimulator ]]; then
 fi
 if $rebuild; then
     echo "正在导出 $product $target"
+    python3 -B ../tools/vision-input/isolate.py pre "$project"
     python3 -B ../tools/restore_ugui.py --project "$project" --output "$project/Assets/WindowsScenes" >"$logs/ui.log"
     unity='/Applications/Unity/Hub/Editor/6000.0.0f1/Unity.app/Contents/MacOS/Unity'
     export VRK_SDK=$target
@@ -48,6 +57,11 @@ if $rebuild; then
         grep -E 'error CS|BuildFailedException|Exception:|^STEPMSG' "$logs/unity-$sdk.log" | tail -20 || true; exit 1
     }
     grep '^BUILD_RESULT=Succeeded errors=0' "$logs/unity-$sdk.log"
+    # This Unity exporter replaces non-ASCII privacy strings with question marks.
+    # Write the UTF-8 description on the generated plist before either Xcode build.
+    plutil -replace NSHandsTrackingUsageDescription -string '使用左右手的位置和捏合动作来操作场景和菜单。手部坐标只在设备上实时处理。' "$out/Info.plist"
+    python3 -B ../tools/vision-input/isolate.py post "$out"
+    python3 -B ../tools/vision-input/install.py "$out"
     ../tools/install_icon "$out"
     xcodebuild -project "$out/Unity-VisionOS.xcodeproj" -scheme Unity-VisionOS -configuration Debug \
       -sdk "$sdk" -destination "$destination" -derivedDataPath "$dd" CODE_SIGNING_ALLOWED=NO build > "$logs/xcode-$sdk.log" 2>&1 || {
@@ -63,7 +77,7 @@ done
 [[ -s "$app/Assets.car" && ! -e "$app/Data/level30" ]]
 if [[ "$sdk" == xros ]]; then echo "未签名的真机工程 $out/Unity-VisionOS.xcodeproj"; exit; fi
 if [[ "${VRK_COMPILE_ONLY:-}" == 1 ]]; then echo "编译完成，保留当前运行中的模拟器会话"; exit; fi
-if $rebuild || [[ ! -d "$installed" ]] || ! cmp -s "$app/Assets.car" "$installed/Assets.car" || ! cmp -s "$app/Frameworks/UnityFramework.framework/UnityFramework" "$installed/Frameworks/UnityFramework.framework/UnityFramework" || ! cmp -s "$app/Data/level0" "$installed/Data/level0" || ! cmp -s "$app/Info.plist" "$installed/Info.plist" || ! cmp -s "$app/Data/Managed/Metadata/global-metadata.dat" "$installed/Data/Managed/Metadata/global-metadata.dat"; then
+if $rebuild || [[ ! -d "$installed" ]] || ! cmp -s "$app/Assets.car" "$installed/Assets.car" || ! cmp -s "$app/Frameworks/UnityFramework.framework/UnityFramework" "$installed/Frameworks/UnityFramework.framework/UnityFramework" || ! cmp -s "$app/Data/level19" "$installed/Data/level19" || ! cmp -s "$app/Data/level0" "$installed/Data/level0" || ! cmp -s "$app/Info.plist" "$installed/Info.plist" || ! cmp -s "$app/Data/Managed/Metadata/global-metadata.dat" "$installed/Data/Managed/Metadata/global-metadata.dat"; then
     xcrun simctl install "$sim" "$app"
 fi
 base="${VRK_LOG_BASE:-$logs/session-$(date +%Y%m%d-%H%M%S)}"

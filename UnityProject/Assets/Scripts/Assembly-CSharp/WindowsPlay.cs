@@ -33,6 +33,32 @@ public sealed partial class WindowsPlay : MonoBehaviour
     public Font font;
     public int id,action;
     public bool night,autoPlay,ready;
+    public bool HandMode {get;private set;}
+    public bool HandActive => HandMode && ready && !exiting && !settling;
+    public bool HandBusy => (feedback && feedback.speaking && drive==0) || anim.IsInTransition(0) || Age-change<duration;
+    public bool HandLoop => phase==1 || phase==2;
+    public float HandRate => loopRate;
+    public int SpatialSpeed => Mathf.RoundToInt((id==19?loopRate:speed)*100);
+    public int SpatialFlags => (HandBusy?1:0) | ((panel?drive==4:HandLoop)?2:0) | ((panel && phase!=0)?4:0);
+    // A physical press may only invoke the same command as its desktop counterpart.
+    public void HandCommand(int code,float axisStep)
+    {
+        if(!HandActive) return;
+        if(panel) { panel.HandPress(code,axisStep); return; }
+        if(code==WindowsCommandPanel.Exit) { Exit(); return; }
+        if(phase==3) return;
+        switch(code)
+        {
+            case WindowsCommandPanel.Primary: Respond("hand"); break;
+            case WindowsCommandPanel.Secondary: if(HandLoop) Respond("hand"); break;
+            case WindowsCommandPanel.Pose: CycleAction(true); break;
+            case WindowsHandInput.PreviousAction: CycleAction(false); break;
+            case WindowsCommandPanel.Faster:
+            case WindowsCommandPanel.Slower:
+                if(id==19 && HandLoop) loopRate=Mathf.Clamp(loopRate+axisStep,.75f,5);
+                break;
+        }
+    }
     public Action finished;
     public Transform left,right,nose,mouth;
     public GameObject defaultRoom,alternateRoom,extraRoom;
@@ -175,8 +201,19 @@ public sealed partial class WindowsPlay : MonoBehaviour
         if(id==28 && lines.Length>0) sound.PlayOneShot(lines[0]);
         head0=player.head.position; hand0=left.position;
         ready=true;
-        if(panel) panel.command=Command; else AddHint();
-        OpenPad();
+        var shell=GetComponent<WindowsShell>();
+        HandMode=shell.UseNativeMenus && (H || id==18 || id==19);
+        if(panel) panel.command=Command;
+        if(HandMode)
+        {
+            autoPlay=false;
+            gameObject.AddComponent<WindowsHandInput>().Begin(this,shell);
+        }
+        else
+        {
+            if(!panel) AddHint();
+            OpenPad();
+        }
         UnityEngine.Debug.Log($"PC_PLAY index={id} graph={src.controller.name} action={choice} state={src.idle} head={head0:F3} nose={nose.position:F3} eye={player.eye.transform.position:F3}");
     }
 
@@ -319,14 +356,14 @@ public sealed partial class WindowsPlay : MonoBehaviour
             if(t-settleStart>.5f && !feedback.speaking) Exit();
             return;
         }
-        PollPad();
+        if(!HandMode) PollPad();
         if(exiting || settling) return;
-        if(Input.GetKeyDown(KeyCode.C)) outfit.Toggle();
+        if(!HandMode && Input.GetKeyDown(KeyCode.C)) outfit.Toggle();
         if(H) MotionTick(t);
         if(exiting) return;
         if(id==17) KissTick(t);
         else if(id==18 || id==19) ActionTick();
-        if(!panel && t>nextInput)
+        if(!HandMode && !panel && t>nextInput)
         {
             var e=player.eye.transform.localEulerAngles;
             int input=gesture.Push(t,e.x,e.y);
@@ -340,7 +377,7 @@ public sealed partial class WindowsPlay : MonoBehaviour
             }
         }
         if(id==28 && phase==0 && t>=3.1f) Respond("ADV");
-        if(autoPlay)
+        if(!HandMode && autoPlay)
         {
             if(id!=28 && step<2 && t>=2.2f+step*2.6f)
             {

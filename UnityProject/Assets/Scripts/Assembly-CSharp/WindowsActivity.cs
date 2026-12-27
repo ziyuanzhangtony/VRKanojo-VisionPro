@@ -131,6 +131,17 @@ public sealed class WindowsActivity : MonoBehaviour
         }
     }
 
+    internal void SpatialMenu()
+    {
+        string position = $"{page+1} / {(viewer ? poses.Length : titles.Length)}";
+        WindowsSpatialMenu.Begin($"{(viewer ? "动作查看" : "自由课程")} · {line.text}   {position}", page + 1);
+        WindowsSpatialMenu.Add(viewer ? "上一个" : "上一页", previous);
+        if (!viewer) WindowsSpatialMenu.Add("选择", choose);
+        WindowsSpatialMenu.Add(viewer ? "下一个" : "下一页", next);
+        if (!viewer && daySwitch.activeInHierarchy) WindowsSpatialMenu.Add(night ? "切换到白天" : "切换到夜晚", day);
+        WindowsSpatialMenu.Add("返回标题", leave);
+    }
+
     void Update()
     {
         float now = Time.unscaledTime;
@@ -141,6 +152,7 @@ public sealed class WindowsActivity : MonoBehaviour
             UnityEngine.Debug.Log($"PC_ACTIVITY sampled={Motion.name} page={page+1} head={player.head.position:F3} " +
                 $"eye={player.eye.transform.position:F3} canvas={canvas.transform.position:F3}");
         }
+        if (WindowsSpatialMenu.Active) { hint.enabled = false; return; }
         if (testPage>0 && !viewer && now-start>1.35f)
         {
             testPage=0;

@@ -15,6 +15,7 @@ public static class WindowsRig
     {
         if (!body || EditorUtility.IsPersistent(body) || !body.scene.IsValid())
             throw new BuildFailedException("WindowsRig requires a scene instance");
+        ValidateBodyBones(body);
         var data = AssetDatabase.LoadAssetAtPath<ExcelData>(Table);
         if (!data || data.list == null || data.list.Count < 2 || data[0, 0] != "Transform")
             throw new BuildFailedException("Missing or invalid PC scale table: " + Table);
@@ -64,6 +65,33 @@ public static class WindowsRig
         CheckScale("world face", face.lossyScale, .9888f);
         UnityEngine.Debug.Log($"WINDOWS_RIG applied={applied} changed={changed} absent={absent} " +
             $"height={height.localScale:F5} socket={socket.localScale:F5} faceWorld={face.lossyScale:F5}");
+    }
+
+    // Two different transforms shared a file ID in the original extraction.
+    // Check the renderer tables against each mesh, including the left elbow.
+    static void ValidateBodyBones(GameObject body)
+    {
+        foreach(var skin in body.GetComponentsInChildren<SkinnedMeshRenderer>(true))
+        {
+            if(skin.name!="cf_O_body_00" && skin.name!="cf_O_body_01") continue;
+            var joints=skin.bones;
+            var mesh=skin.sharedMesh;
+            string path=AssetDatabase.GetAssetPath(mesh);
+            const string key="  m_BoneNameHashes:";
+            string table=null;
+            foreach(var line in System.IO.File.ReadLines(path))
+                if(line.StartsWith(key,StringComparison.Ordinal)) { table=line.Substring(key.Length).Trim(); break; }
+            if(string.IsNullOrEmpty(table) || table.Length!=8*joints.Length || mesh.bindposes.Length!=joints.Length)
+                throw new BuildFailedException("Incomplete body joint table " + path);
+            for(int i=0;i<joints.Length;i++)
+            {
+                uint expected=0;
+                for(int j=0;j<4;j++) expected|=(uint)Convert.ToByte(table.Substring(i*8+j*2,2),16)<<(8*j);
+                var joint=joints[i];
+                if(!joint || unchecked((uint)Animator.StringToHash(AnimationUtility.CalculateTransformPath(joint,body.transform)))!=expected)
+                    throw new BuildFailedException($"Invalid body joint {skin.name} index={i} expected={expected:x8}");
+            }
+        }
     }
 
     static void CheckScale(string name, Vector3 actual, float expected)

@@ -6,7 +6,7 @@ public sealed partial class WindowsPlay
     float SpeedW => (drive==2 || drive==4 ? speed : 0)*2-1;
     float SpeedS => (drive==3 ? speed : 0)*2-1;
     float MotionValue => motion*2-1;
-    float motion,nextMotion,startedMotion;
+    float motion,nextMotion,startedMotion,nextHandLog;
     bool alternate,forced,inside,achieved,second;
     int demoWheel,externalCount;
     bool Waiting => playing.EndsWith("_A",System.StringComparison.Ordinal);
@@ -87,6 +87,8 @@ public sealed partial class WindowsPlay
             else return;
         }
         else return;
+        if(HandMode && (command==HUD.Faster || command==HUD.Slower) && Time.unscaledTime<nextHandLog) return;
+        if(HandMode) nextHandLog=Time.unscaledTime+.25f;
         events++;
         UnityEngine.Debug.Log($"PC_INPUT index={id} command={command} state={playing} speed={speed:F2} event={events}");
     }
@@ -100,7 +102,7 @@ public sealed partial class WindowsPlay
     }
     void Adjust(float delta)
     {
-        if(drive==4 && id==15) speed=delta;
+        if(drive==4 && id==15 && !HandMode) speed=delta;
         else speed+=delta;
         if(speed>1 && drive<4) { speed=0; Drive(drive+1); }
         if(speed<0 && drive>2) { speed=1; Drive(drive-1); }
