@@ -1,0 +1,87 @@
+PC_SCENE Init2 index=1 scenes=30 product=VR Kanojo 2018 VisionPro
+PC_SCENE CheckHMD index=2 scenes=30 product=VR Kanojo 2018 VisionPro
+PC_SCENE SetHMD index=3 scenes=30 product=VR Kanojo 2018 VisionPro
+PC_SCENE Exit index=9 scenes=30 product=VR Kanojo 2018 VisionPro
+PC_SCENE Title index=7 scenes=30 product=VR Kanojo 2018 VisionPro
+PC_PROBE index=0 scene=Init roots=1 components=2 missing=0
+PC_PROBE index=1 scene=Init2 roots=3 components=13 missing=0
+PC_PROBE index=2 scene=CheckHMD roots=4 components=33 missing=0
+PC_PROBE index=3 scene=SetHMD roots=4 components=33 missing=0
+PC_PROBE index=4 scene=Logo2 roots=4 components=44 missing=0
+PC_PROBE index=5 scene=Logo roots=4 components=44 missing=0
+PC_PROBE index=6 scene=Attention roots=4 components=65 missing=0
+PC_PROBE index=7 scene=Title roots=11 components=718 missing=0
+PC_PROBE index=8 scene=VK_Adv roots=24 components=2148 missing=0
+PC_PROBE index=9 scene=Exit roots=5 components=49 missing=0
+PC_PROBE index=10 scene=Interactive roots=20 components=2021 missing=0
+PC_PROBE index=11 scene=DressRoom roots=9 components=823 missing=0
+PC_PROBE index=12 scene=TrueLesson roots=14 components=110 missing=0
+PC_PROBE index=13 scene=Route roots=12 components=836 missing=0
+PC_PROBE index=14 scene=InteractiveRoute roots=12 components=776 missing=0
+PC_PROBE index=15 scene=VR_Houshi roots=10 components=612 missing=0
+PC_PROBE index=16 scene=VR_Sonyu roots=10 components=611 missing=0
+PC_PROBE index=17 scene=kiss roots=7 components=206 missing=0
+PC_PROBE index=18 scene=aibu roots=10 components=404 missing=0
+PC_PROBE index=19 scene=aibu 3rd roots=7 components=207 missing=0
+PC_PROBE index=20 scene=MainTutorial roots=15 components=812 missing=0
+PC_PROBE index=21 scene=Ending roots=8 components=56 missing=0
+PC_PROBE index=22 scene=beforeAibu roots=5 components=40 missing=0
+PC_PROBE index=23 scene=beforeHoushi roots=5 components=40 missing=0
+PC_PROBE index=24 scene=beforeSonyu roots=5 components=40 missing=0
+PC_PROBE index=25 scene=beforeKiss roots=5 components=40 missing=0
+PC_PROBE index=26 scene=PhotoRoom roots=12 components=671 missing=0
+PC_PROBE index=27 scene=CharaViewer roots=16 components=25 missing=0
+PC_PROBE index=28 scene=VK_Adv_Bathroom roots=15 components=445 missing=0
+PC_PROBE index=29 scene=BathRoom roots=13 components=551 missing=0
+PC_PROBE_DONE count=30
+PC_LAYOUT 11 scene=DressRoom source=Map00 camera=(-2.135, 1.120, -1.810) yaw=-90 static=true
+PC_LAYOUT 12 scene=TrueLesson source=Map00 camera=(2.475, 1.007, 0.697) yaw=180 static=true
+PC_LAYOUT 15 scene=VR_Houshi source=Map00 camera=(2.000, 0.970, -1.400) yaw=0 static=true
+PC_LAYOUT 16 scene=VR_Sonyu source=Map01 camera=(2.000, 1.500, -1.000) yaw=0 static=true
+PC_LAYOUT 17 scene=kiss source=Map00 camera=(0.000, 1.486, -0.750) yaw=90 static=true
+PC_LAYOUT 18 scene=aibu source=Map01 camera=(0.600, 1.200, -0.900) yaw=90 static=true
+PC_LAYOUT 19 scene=aibu 3rd source=Map00 camera=(0.639, 1.200, -1.413) yaw=25.34 static=true
+PC_LAYOUT 22 scene=beforeAibu source=Canvas camera=(0.000, 0.000, 0.000) yaw=0 static=true
+PC_LAYOUT 23 scene=beforeHoushi source=Canvas camera=(0.000, 0.000, 0.000) yaw=0 static=true
+PC_LAYOUT 24 scene=beforeSonyu source=Canvas camera=(0.000, 0.000, 0.000) yaw=0 static=true
+PC_LAYOUT 25 scene=beforeKiss source=Canvas camera=(0.000, 0.000, 0.000) yaw=0 static=true
+PC_LAYOUT 27 scene=CharaViewer source=Map00 camera=(0.351, 1.550, -0.737) yaw=0 static=true
+PC_LAYOUT 28 scene=VK_Adv_Bathroom source=Map02 camera=(0.397, 1.610, 0.267) yaw=180 static=true
+PC_LAYOUT 29 scene=BathRoom source=Map02 camera=(0.300, 1.200, -0.650) yaw=0 static=true
+PC_LAYOUT_DONE count=14
+PC_SCENE Title index=7 scenes=30 product=VR Kanojo 2018 VisionPro
+PC_SCENE Init2 index=1 scenes=30 product=VR Kanojo 2018 VisionPro
+PC_SCENE Ending index=21 scenes=30 product=VR Kanojo 2018 VisionPro
+PC_ENDING credits test, text only
+PC_ENDING credits finished
+PC_SCENE Title index=7 scenes=30 product=VR Kanojo 2018 VisionPro
+PC_SCENE Init2 index=1 scenes=30 product=VR Kanojo 2018 VisionPro
+PC_SCENE Logo index=5 scenes=30 product=VR Kanojo 2018 VisionPro
+PC_SCENE Logo2 index=4 scenes=30 product=VR Kanojo 2018 VisionPro
+PC_SCENE Attention index=6 scenes=30 product=VR Kanojo 2018 VisionPro
+PC_SCENE Title index=7 scenes=30 product=VR Kanojo 2018 VisionPro
+PC_SCENE MainTutorial index=20 scenes=30 product=VR Kanojo 2018 VisionPro
+PC_TUTORIAL branch=lookSelect000_end
+PC_TUTORIAL branch=No_1
+PC_TUTORIAL finished
+PC_SCENE Title index=7 scenes=30 product=VR Kanojo 2018 VisionPro
+PC_SCENE PhotoRoom index=26 scenes=30 product=VR Kanojo 2018 VisionPro
+PC_PHOTO count=0 tour=True
+PC_SCENE Title index=7 scenes=30 product=VR Kanojo 2018 VisionPro
+PC_SCENE Route index=13 scenes=30 product=VR Kanojo 2018 VisionPro
+PC_SCENE Title index=7 scenes=30 product=VR Kanojo 2018 VisionPro
+PC_SCENE InteractiveRoute index=14 scenes=30 product=VR Kanojo 2018 VisionPro
+PC_SCENE Title index=7 scenes=30 product=VR Kanojo 2018 VisionPro
+PC_SCENE VK_Adv index=8 scenes=30 product=VR Kanojo 2018 VisionPro
+PC_ARRIVAL hit lookSelect000_end
+PC_ARRIVAL hit lookSelect001_end
+PC_ARRIVAL hit lookSelect002_end
+PC_ARRIVAL answer -1
+PC_EYE command=21 gaze=0 time=6.17
+PC_EYE command=20 gaze=1 time=7.68
+LESSON_CHOICE NO pitch=0.0 yaw=0.0
+LESSON_END 7 -> Interactive
+PC_SCENE Interactive index=10 scenes=30 product=VR Kanojo 2018 VisionPro
+PC_INTERACTIVE file=01
+PC_SCENE Title index=7 scenes=30 product=VR Kanojo 2018 VisionPro
+PC_TOUR_DONE tour-no
